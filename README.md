@@ -36,4 +36,4 @@ Wen-Jen Lin, Education Center, National Cheng Kung University Hospital, College 
 
 ## Web refinement 2
 
-This source snapshot accompanies production revision lcm-analysis-00011-pr7. Human-facing QC labels use “QC not met”; immutable API/status enums retain `failed`. Scientific version 1.0.0rc3, cohorts and numerical engine are unchanged. The source archive DOI is reserved as https://doi.org/10.5281/zenodo.25571744; its public availability must be verified from Zenodo. This software DOI does not provide or license the excluded numerical catalog.
+This source snapshot accompanies production revision lcm-analysis-00011-pr7. Human-facing QC labels use “QC not met”; immutable API/status enums retain `failed`. Scientific version 1.0.0rc3, cohorts and numerical engine are unchanged. The source-only archive is published at https://doi.org/10.5281/zenodo.25571744; its anonymous download was verified against SHA-256 `15d31609f7e58c7073b8e27118f26472a95d457d1de034ea89363dd03b5ffd0f`. The immutable archived source snapshot is Git tag `v1.0.0rc3-web2`. This software DOI does not provide or license the excluded numerical catalog.
