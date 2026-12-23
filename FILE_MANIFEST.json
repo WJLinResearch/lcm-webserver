@@ -6,13 +6,13 @@
   },
   {
     "path": "CITATION.cff",
-    "bytes": 457,
-    "sha256": "b45ae94b4c3741d7f9e281e64368cb73a95853c18c9afd8f2d060173b981fd9b"
+    "bytes": 426,
+    "sha256": "85923ea63833430bb603aca5b65aa5cbcbd70098d1b90d95094f8fd81a491f48"
   },
   {
     "path": "DEPLOYED_VERSION.json",
-    "bytes": 1092,
-    "sha256": "1ea74fbdba124704dfb81c29194a8af911aa8b01fab7aeea802c55c2a3e487c5"
+    "bytes": 532,
+    "sha256": "18d1cb5ab26a2078b4468430433f9849edf6e7bf5022530fb3a3ffc3a69e4ea5"
   },
   {
     "path": "LICENSE",
@@ -26,8 +26,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 5690,
-    "sha256": "f1d33ff506b5c106b5eae8cdcbb10e521030be9d842d714e4feda4e97b7cae27"
+    "bytes": 6454,
+    "sha256": "0aa7cfdc89ead88bb1b481c46e89fb0bd81bf81fe1a776017ae91a45dbef620a"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
@@ -471,8 +471,8 @@
   },
   {
     "path": "software/api.py",
-    "bytes": 7213,
-    "sha256": "a66c8150494f46cec4a131838f0ed247b7f73b0b5c28ec424e2117b4767ced11"
+    "bytes": 7269,
+    "sha256": "9a26977b155260f0b07f70c825d2633fda3aa6db225cbff331377149e0caa2be"
   },
   {
     "path": "software/catalog_bootstrap.py",
@@ -506,8 +506,8 @@
   },
   {
     "path": "software/classic/analysis.mjs",
-    "bytes": 63740,
-    "sha256": "175103105cf26852345d389b7e1eddbaa6e57a1ad85297851c3588e46ab08350"
+    "bytes": 66158,
+    "sha256": "8e110520b08d680167662825401b642ac248e4ed828d35d10a3a09c6ff5a2b40"
   },
   {
     "path": "software/classic/app.js",
@@ -551,8 +551,8 @@
   },
   {
     "path": "software/classic/index.html",
-    "bytes": 57659,
-    "sha256": "b7631b790fa6f8254958ee7d8c038c7f90b68268f324d2b3215b68b45637ac79"
+    "bytes": 57708,
+    "sha256": "5337766793ffa6126e6d52a3b44f91b27604a1c84635fe59c27e0bd79fde2b6d"
   },
   {
     "path": "software/classic/measured-comparison.mjs",
@@ -691,8 +691,8 @@
   },
   {
     "path": "software/web/advanced.mjs",
-    "bytes": 15608,
-    "sha256": "2aa1c5f570949be1a4a7271322e26aef9d195a946dbacf6d68969774430dfc3d"
+    "bytes": 11036,
+    "sha256": "eb585c916b65affd53eab631957b600cb1bbd23e3f097906fd24df285031baf3"
   },
   {
     "path": "software/web/analysis.mjs",
@@ -735,9 +735,14 @@
     "sha256": "1d229f76ed387960043853b7808bfa0ea76b6b0ac4d31095366eaaec6c0d31f6"
   },
   {
+    "path": "software/web/home-charts.mjs",
+    "bytes": 3612,
+    "sha256": "19fbc39743d19b99e5a68734024c5809d894e893a57efc7c69c7db53b6cbeaae"
+  },
+  {
     "path": "software/web/index.html",
-    "bytes": 32247,
-    "sha256": "d32aa7574e790e1e3769a6e840ccf529c020ec8d25e4dc85756f54b69d09e589"
+    "bytes": 32296,
+    "sha256": "45704af4118b93a3c3ef4f97c8d497b39524ff15298455155a4a1d3c8e35ef5d"
   },
   {
     "path": "software/web/measured-comparison.mjs",
@@ -796,13 +801,23 @@
   },
   {
     "path": "software/web/release.mjs",
-    "bytes": 34356,
-    "sha256": "cf8698addd3650bbd343ce30853fab61bd9a15583289c2f354610b44e0d84355"
+    "bytes": 35289,
+    "sha256": "2f7c246b2127f9bc0b08681bafee94823eaae20d4c4226f5ebde1f14b79ce8ad"
   },
   {
     "path": "software/web/results-explorer.mjs",
     "bytes": 15480,
     "sha256": "fb892cd61d77cfa02a6fe4639e41b2a75757127533afa40c904d5025b59779bb"
+  },
+  {
+    "path": "software/web/results-view.css",
+    "bytes": 4360,
+    "sha256": "81a8b2f6b30df151624ee1df289c9144d3cd349fcb2ee2209ce5aaee43fd6c91"
+  },
+  {
+    "path": "software/web/results-view.mjs",
+    "bytes": 12525,
+    "sha256": "8f8dfb1287f7c146698315da41da74ca43b84a7b8b339b39494e3c94c2efc2cf"
   },
   {
     "path": "software/web/style.css",
@@ -816,12 +831,12 @@
   },
   {
     "path": "software/web/usability.css",
-    "bytes": 8176,
-    "sha256": "fed8cd2571e83ad688aa76977c11adf88cca7a5f394f4ff7eed4d3463d4f1778"
+    "bytes": 10179,
+    "sha256": "f35a0c0cc22898ab0f073764c245f44b5ce186092554159fd6c5b27f672286e9"
   },
   {
     "path": "software/web/usability.mjs",
-    "bytes": 32128,
-    "sha256": "bba174ce3089630fb2784b79247474cdd92870a7470fec491c1668501db438be"
+    "bytes": 31975,
+    "sha256": "c8b56d4acc336a9ff900dcd4ec214b1859e301fd835d28723d48a7ae57c564c9"
   }
 ]

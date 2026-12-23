@@ -1,3 +1,4 @@
+import {renderResults} from '/results-view.mjs';
 import {qcLabel,qcText,qcTree} from './qc-display.mjs';
 import {liveChainView,compareLiveChain,readChainAnnotation} from './chain-comparison.mjs?v=cloud-run-v1';
 import {csvResponses} from './upload-input.mjs?v=cloud-run-v1';
@@ -186,6 +187,8 @@ export function setupAnalysis({getUpload, downloadRows}) {
   }
 
   function clear() {
+    id('shared-profile-results')?.remove();
+    if(id('measurements-foldout'))id('measurements-foldout').open=true;
     uploadResultMap = null;
     epoch++;
     busy = false;
@@ -757,7 +760,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
   }
 
   async function readAtlasRanking(query,fingerprint,referenceID,mode=similarityMode.value) {
-    if(referenceID) {const d=await legacyPair(query,referenceID);return {features:d.features};}
+    if(referenceID) {const d=await legacyPair(query,referenceID);return {features:d.features,pair:d.pair};}
     const config=(isChain()?chainConfig():fingerprint)+'|'+mode;
     const reply=await fetch('/api/legacy/ranking?query='+encodeURIComponent(query.id)+'&configuration='+encodeURIComponent(config));const d=await reply.json();if(!reply.ok)throw Error(d.error);return {rows:d.rows,fingerprint,mode};
   }
@@ -842,7 +845,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
         insufficient_features:'Too few shared features for this fingerprint.',
         reference_QC:'The reference is not eligible for this fingerprint.'
       }[row.status]??row.status.replaceAll('_',' '));
-      return;
+      return {features:[],pair:{features:[]},note:scoringReason(row.status)};
     }
     try {
       const selectedMode=activeScoreMode;
@@ -869,9 +872,11 @@ export function setupAnalysis({getUpload, downloadRows}) {
           originalNames={query:originals(composition.members[0],queryNames),reference:originals(composition.members[1],referenceNames)};
         }
         showFeatureRows(detail.features,detail.features.length+' shared features');
+        return detail;
       }
     } catch(error) {
       if(request===featureEpoch)id('query-feature-status').textContent=error.message;
+      return {note:error.message,pair:{features:[]}};
     }
   }
 
@@ -907,7 +912,12 @@ export function setupAnalysis({getUpload, downloadRows}) {
       return [values[0], values[1], button, ...values.slice(3)];
     }));
     renderReferenceCards();
-    if(activeReferenceID) selectReference(activeReferenceID);
+    let fold=id('measurements-foldout');
+    if(!fold){fold=document.createElement('details');fold.id='measurements-foldout';fold.className='measurements-foldout';fold.innerHTML='<summary>Measurements, Amount & original annotations</summary>';const layout=id('atlas-result-layout');layout.before(fold);fold.append(layout)}fold.open=false;
+    id('shared-profile-results')?.remove();const shared=document.createElement('div');shared.id='shared-profile-results';fold.before(shared);
+    let pos=0;const displayRows=rows.map(r=>{const p=lookup.get(r.reference_id);return {id:r.reference_id,rank:r.score===null?null:++pos,label:comparisonTitle(p),context:comparisonLabel(p),source:sourceName(p.source),score:r.score,support:r.shared_features,status:r.status}});
+    renderResults(shared,{kind:'profile',description:comparisonLabel(query)+' · '+selectedMethodLabel()+' · '+scoreModeNames[activeScoreMode],definition:'Each row is one experimental reference profile ranked by signed cosine. The atlas includes same-study comparisons and profiles outside matching reference tiers.',metrics:[[scored,'Scoreable profiles'],[rows.length,'Other atlas profiles'],[qcLabel(query.details?.QC||query.QC_status||query.qc_status||'unknown'),'Query QC']],rows:displayRows,exportRows:rows.map((r,i)=>({rank:displayRows[i].rank,target:comparisonTarget(lookup.get(r.reference_id)),profile:displayRows[i].label,context:displayRows[i].context,source_family:lookup.get(r.reference_id).source,study_relation:lookup.get(r.reference_id).source===query.source?'Same study':'Other study',...r,reference_QC:qcLabel(r.reference_QC)})),evidence:rows.map(r=>({...r,label:sourceName(lookup.get(r.reference_id).source)+' · '+r.reference_id,support:(r.shared_features??0)+' shared · '+qcLabel(r.reference_QC)})),evidenceNote:'Complete atlas comparison. Source provenance and QC remain attached to each reference.',selected:activeReferenceID,
+     select:async rid=>{const d=await selectReference(rid);const p=lookup.get(rid);return {title:comparisonTitle(query)+' vs '+comparisonTitle(p),note:d?.note||sourceName(p.source),features:d?.pair?.features||[],contributions:d?.pair?.features||[]}}});
     link.hidden = false;
     link.href = '#query-output';
     link.textContent = 'Download ranking CSV ↓';

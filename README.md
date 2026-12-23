@@ -37,3 +37,7 @@ Wen-Jen Lin, Education Center, National Cheng Kung University Hospital, College 
 ## Web refinement 2
 
 This source snapshot accompanies production revision lcm-analysis-00011-pr7. Human-facing QC labels use “QC not met”; immutable API/status enums retain `failed`. Scientific version 1.0.0rc3, cohorts and numerical engine are unchanged. The source-only archive is published at https://doi.org/10.5281/zenodo.25571744; its anonymous download was verified against SHA-256 `15d31609f7e58c7073b8e27118f26472a95d457d1de034ea89363dd03b5ffd0f`. The immutable archived source snapshot is Git tag `v1.0.0rc3-web2`. This software DOI does not provide or license the excluded numerical catalog.
+
+## Web refinement 3
+
+Production revision `lcm-analysis-00014-stc` uses a shared results interface for stored atlas profile comparisons and uploaded-signature matching. Ranking, response scatter/heatmap, signed lipid contributions and CSV/SVG/PNG exports share the same presentation; their original scoring units remain distinct. The homepage adds metadata-driven species donuts, perturbation bands and context tiles alongside overlapping lipid-class coverage bars. Scientific engine, membership, QC, cohorts and statistical results remain 1.0.0rc3. The previous Zenodo web2 source DOI remains an immutable prior snapshot; this web3 version is available from the matching GitHub tag. Numerical catalogs and tutorial inputs are excluded from this software release.

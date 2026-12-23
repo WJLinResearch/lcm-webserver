@@ -21,7 +21,7 @@ def summary(rows):
 def home():return send_from_directory(WEB,'index.html')
 @app.get('/<path:name>')
 def static_asset(name):
- if name not in ['style.css','release.css','release.mjs','csv.mjs','ATTRIBUTION.md','advanced.mjs','advanced.css','usability.mjs','usability.css','qc-display.mjs']:return jsonify(error='Asset not exposed'),404
+ if name not in ['style.css','release.css','release.mjs','csv.mjs','ATTRIBUTION.md','advanced.mjs','advanced.css','usability.mjs','usability.css','qc-display.mjs','home-charts.mjs','results-view.mjs','results-view.css']:return jsonify(error='Asset not exposed'),404
  return send_from_directory(WEB,name)
 @app.get('/api/health')
 def health():return jsonify(status='private release candidate',version=model.version,storage='request memory for synchronous API;private temporary resumable jobs',job_retention_seconds=int(os.environ.get('LCM_JOB_TTL_SECONDS','86400')),upload_limit_bytes=app.config['MAX_CONTENT_LENGTH'])
