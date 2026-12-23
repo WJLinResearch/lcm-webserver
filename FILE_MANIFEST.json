@@ -41,8 +41,8 @@
   },
   {
     "path": "deployment/README.md",
-    "bytes": 272,
-    "sha256": "7fbc2986dbf01892381e0f17a54b484d1fcb21f99083656153632b5efae079d6"
+    "bytes": 2032,
+    "sha256": "ec16fd277ef754aa664a2110100f2da28b8becde6acd0f10bea5fbcafb7997fa"
   },
   {
     "path": "deployment/requirements-amd64-hashed.lock",
@@ -56,8 +56,8 @@
   },
   {
     "path": "deployment/service.yaml.in",
-    "bytes": 1121,
-    "sha256": "f1d312dbc3de39f0428689d3223e12c0a31ae92cbfd4ab0a5f4e9b4c83d15d38"
+    "bytes": 3071,
+    "sha256": "a6eab1b8c55f4f69141c2795a5cd1345e2808b2bfbf297a362b67ff0efb03a6b"
   },
   {
     "path": "packages/R/LCMresearch/DESCRIPTION",

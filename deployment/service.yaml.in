@@ -1,41 +1,113 @@
-apiVersion: serving.knative.dev/v1
-kind: Service
-metadata:
-  name: LCM_PRIVATE_SERVICE_NAME
-  annotations:
-    run.googleapis.com/ingress: all
-spec:
-  template:
-    metadata:
-      annotations:
-        autoscaling.knative.dev/maxScale: '1'
-        run.googleapis.com/execution-environment: gen2
-    spec:
-      serviceAccountName: CONTROLLED_REFERENCE_SERVICE_ACCOUNT
-      containerConcurrency: 1
-      timeoutSeconds: 180
-      containers:
-      - image: AUTHORIZED_IMAGE_BY_DIGEST
-        ports:
-        - containerPort: 8080
-        resources:
-          limits:
-            cpu: '1'
-            memory: 2Gi
-        env:
-        - name: LCM_DEPLOYMENT_MODE
-          value: production
-        - name: LCM_ACCESS_MODE
-          value: private_iam
-        - name: LCM_ATLAS
-          value: /data/catalog.json.gz
-        volumeMounts:
-        - name: controlled-reference
-          mountPath: /data
-      volumes:
-      - name: controlled-reference
-        csi:
-          driver: gcsfuse.run.googleapis.com
-          readOnly: true
-          volumeAttributes:
-            bucketName: AUTHOR_AUTHORIZED_CONTROLLED_BUCKET
+{
+  "apiVersion": "serving.knative.dev/v1",
+  "kind": "Service",
+  "metadata": {
+    "name": "LCM_SERVICE_NAME",
+    "annotations": {
+      "run.googleapis.com/scalingMode": "automatic",
+      "run.googleapis.com/maxScale": "1"
+    }
+  },
+  "spec": {
+    "template": {
+      "metadata": {
+        "annotations": {
+          "autoscaling.knative.dev/maxScale": "1",
+          "run.googleapis.com/cpu-throttling": "true",
+          "run.googleapis.com/execution-environment": "gen2"
+        }
+      },
+      "spec": {
+        "containerConcurrency": 1,
+        "containers": [
+          {
+            "env": [
+              {
+                "name": "LCM_ACCESS_MODE",
+                "value": "public_author_approved"
+              },
+              {
+                "name": "LCM_ANALYSIS_RATE_LIMIT",
+                "value": "20"
+              },
+              {
+                "name": "LCM_CATALOG_BACKEND",
+                "value": "gcs"
+              },
+              {
+                "name": "LCM_CATALOG_BUCKET",
+                "value": "PRIVATE_CATALOG_BUCKET"
+              },
+              {
+                "name": "LCM_CATALOG_GENERATION",
+                "value": "PINNED_CATALOG_OBJECT_GENERATION"
+              },
+              {
+                "name": "LCM_CATALOG_OBJECT",
+                "value": "rc3/1d9cb67c9b217209e6c793a7ce0bcc955730ad1ba5f31cff1e27f97346f182a3/catalog.json.gz"
+              },
+              {
+                "name": "LCM_DEPLOYMENT_MODE",
+                "value": "production"
+              },
+              {
+                "name": "LCM_JOB_BACKEND",
+                "value": "gcs"
+              },
+              {
+                "name": "LCM_JOB_BUCKET",
+                "value": "PRIVATE_JOB_BUCKET"
+              },
+              {
+                "name": "LCM_JOB_HEARTBEAT_SECONDS",
+                "value": "60"
+              },
+              {
+                "name": "LCM_JOB_LEASE_SECONDS",
+                "value": "660"
+              },
+              {
+                "name": "LCM_JOB_TTL_SECONDS",
+                "value": "86400"
+              },
+              {
+                "name": "LCM_MAX_RETAINED_JOBS",
+                "value": "1000"
+              }
+            ],
+            "image": "AUTHORIZED_AMD64_IMAGE_BY_DIGEST",
+            "ports": [
+              {
+                "containerPort": 8080,
+                "name": "http1"
+              }
+            ],
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "2Gi"
+              }
+            },
+            "startupProbe": {
+              "failureThreshold": 48,
+              "httpGet": {
+                "path": "/api/health",
+                "port": 8080
+              },
+              "periodSeconds": 5,
+              "timeoutSeconds": 3
+            }
+          }
+        ],
+        "serviceAccountName": "LCM_RUNTIME_SERVICE_ACCOUNT",
+        "timeoutSeconds": 600
+      }
+    },
+    "traffic": [
+      {
+        "latestRevision": true,
+        "percent": 100
+      }
+    ]
+  }
+}
