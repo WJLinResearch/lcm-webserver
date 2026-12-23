@@ -1,0 +1,33 @@
+# LCM
+
+LCM: a web server for lipidomic perturbation signature matching and reference atlas exploration.
+
+**Public web service:** https://lcm-analysis-219891166919.asia-east1.run.app
+
+LCM is a quality-aware perturbation reference atlas and interactive cross-study signature retrieval platform for biological hypothesis generation. The frozen scientific version is **1.0.0rc3**: Atlas480, Standard204, Strict179 and Exploratory353 for species-abundance matching. Counts vary by configuration. Similarity is not a probability or a clinical diagnosis.
+
+## Scope of this source release
+
+This independent repository contains author-owned source code for the Python engine, R/API clients, website, local/GCS durable jobs, Docker configuration and pinned dependencies. It contains no private Git history, credentials, user uploads, original sample matrices, controlled numeric catalog, or numerical tutorial payloads. QC, membership and frozen summary ledgers are author-generated outputs. Their source identifiers preserve provenance; they do not relicense source datasets.
+
+The frozen numeric catalog and necessary validation inputs are **not** included. Full offline matching and website demonstrations require those authorized assets; this source release alone is not a complete data-inclusive reproduction package. Use the public website/API for currently available interactive examples. Reviewer numeric access and a permanent archive DOI are being prepared separately; no DOI or confidential access link is claimed here.
+
+## Installation and public API
+
+Python 3.13 matches the accepted container. Install the client/engine with `python -m pip install ./packages/python`. API examples: `software/web/nar_docs/python_example.py` and `software/web/nar_docs/R_example.R`. For the R package, install `jsonlite` and `curl`, then run `R CMD INSTALL packages/R/LCMresearch`. Complete API documentation: https://lcm-analysis-219891166919.asia-east1.run.app/api-doc . Examples call the shared public analysis engine without downloading the catalog. The R author roles are package metadata; no manuscript CRediT assignment is implied.
+
+## Local website with an authorized catalog
+
+Set `LCM_ATLAS` to an authorized copy with SHA-256 `1d9cb67c9b217209e6c793a7ce0bcc955730ad1ba5f31cff1e27f97346f182a3`, set `PYTHONPATH=packages/python`, `LCM_JOB_BACKEND=local`, and a private `LCM_JOB_DIR`. Run `python software/api.py`. Missing or mismatched catalog data fail closed. Do not substitute fabricated or older data. Numerical tutorial assets are required separately for tutorial endpoints. Local runtime dependencies are in `software/requirements-observed.txt`; the pinned AMD64 production lock is `deployment/requirements-amd64-hashed.lock`.
+
+For the production Docker build, obtain the hash-locked wheels into `deployment/wheelhouse` using the lock, e.g. `python -m pip download --require-hashes --only-binary=:all: --platform manylinux2014_x86_64 --python-version 313 --implementation cp --abi cp313 -r deployment/requirements-amd64-hashed.lock -d deployment/wheelhouse`. Some locked wheel tags can require a matching newer manylinux platform; verify each hash and use an AMD64 Python 3.13 builder when resolving tags. Then `docker build --platform linux/amd64 -f deployment/Dockerfile .`. Wheel binaries and the catalog are excluded from this repository. The base-image digest and all dependency hashes remain pinned.
+
+## Version and validation limits
+
+`packages/python/lcm_v1/version_manifest.json` is the immutable scientific manifest; its historical `production_deployed: false` field describes its original freeze, not current operational availability. `DEPLOYED_VERSION.json` records the current deployment separately. No scientific thresholds, memberships, frozen205 baseline or accuracy benchmarks were changed for this release. External39 is retrospective and outcome-exposed: Top-10 18/39, enrichment 1.5955, source-clustered 95% CI 0.9097–2.2119. The interval includes one. Website examples are exposed demonstrations, not independent validation.
+
+## License and citation
+
+Copyright (c) 2026 Wen-Jen Lin. Author-owned software is licensed under MIT; read `LICENSE` and `LICENSE_SCOPE.md`. Third-party dependencies and source datasets retain their own licences and attribution. The directory named `vendor` holds bundled frozen LCM workflow modules, not a claim that external libraries or source datasets are MIT. Standard external libraries are dependencies and are not bundled here. AI-assisted software and documentation were prepared with ChatGPT/Codex; scientific responsibility rests with the human author.
+
+Wen-Jen Lin, Education Center, National Cheng Kung University Hospital, College of Medicine, National Cheng Kung University, Tainan, Taiwan. Contact: n173072@mail.hosp.ncku.edu.tw. Manuscript in preparation; no DOI is assigned. Do not infer institutional endorsement or an independently validated predictor.

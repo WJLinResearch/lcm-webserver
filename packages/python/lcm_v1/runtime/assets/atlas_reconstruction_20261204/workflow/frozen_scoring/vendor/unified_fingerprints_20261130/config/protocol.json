@@ -1,0 +1,20 @@
+{
+ "version":"unified-v1", "sources":"reuse eight numerical source families; all previously examined are development",
+ "primary_similarity":"signed cosine; Pearson and Spearman prespecified sensitivities; no fitting or weight search",
+ "class_ratios":[["PC","PE"],["DG","PA"],["PC","DG"],["PE","DG"],["PE","PS"],["PS","PC"],["SM","Cer"],["TG","DG"],["LPC","PC"],["LPE","PE"],["HexCer","Cer"]],
+ "cross_carrier_pairs":[["PC","PE"],["PC","TG"],["DG","TG"],["PC","DG"],["PE","DG"],["LPC","PC"],["LPE","PE"],["SM","Cer"]],
+ "membrane_carriers":["PC","PE","PI","PS","PG","SM"],
+ "settings":{"A_maximum_supported":"source-native quantities; exact derived feature intersection fixed across every reference in the selected source library; unlike pool constituents flagged", "B_matched_molecular":"identical query/reference molecular inputs; common across all reference profiles; derives all layers from these same raw quantities; ELOVL5 59 inputs preserved"},
+ "class_minimum_species":2,
+ "minimum_features":{"C1":3,"C2":3,"C3":3,"S1":15,"S2":15,"S3":6,"S4":6,"S5":6,"S6":15,"F1":6,"F2":4,"F3":4,"F4":3,"F5":3,"F6":3,"A1":10,"A2":6,"A3":6,"A4":10,"A5":6,"A6":6,"D1":6,"D2":6,"D3":3,"T1":4,"T2":8,"T3":15,"T4":6},
+ "summary":"OnlyS1,S3,S4,S5,S6,T1,T2,T3,T4; ratios are summary-log-response proxies; no invented molecular/acyl/class totals",
+ "quantification":"Spiegelmolarcomposition,GliaandCERS2pmol,ELOVL6nmol;NSCmixedclasscalibration andiSODAintensitycomposition pools marked relative-intensity proxies; no freeFA mixed into boundacyl",
+ "sample_effect":"within-sample log2feature then perturbation-minus-control; paired NSC donors; iSODA source fixed panel and batch-blocked estimates; no zero imputation or fitted pseudocount",
+ "weights":"C/S/F equal features; A/D equal carrier or carrier-pair family mass; fixed minimums; retain profile and source-balanced gene ranking separately",
+ "structural":{"lambdaC":2,"lambdaDB":1,"exact_weight":0.5,"T4":"ordered endpoints, compatible class/linkage/O and same signed increments; each endpoint compared separately; require local measurement support; no reversal equivalence"},
+ "degradation":"aggregate identical molecular quantities to supported sum composition before logresponse; discard chains; F/A/D unavailable after degradation",
+ "heterogeneity":"fixed seeds20261130; random50% masks and disjoint panels of structurally nearbysumkeys; 3repeats; fixedsamecandidateuniverse; unavailable scores remain unavailable",
+ "integration":"only equal family-level rank aggregation after complementarity analysis; exploratory; correlated fingerprints within biologicalfamily average before families; no label weight selection",
+ "freeze":"all code/config hashes before outcomes; new independent source is holdout only if not used for development; metadata inspection allowed",
+ "prior_facts":"verify against artifacts; do not assume structuralbins recovery or margin claims generalized across all cases"
+}

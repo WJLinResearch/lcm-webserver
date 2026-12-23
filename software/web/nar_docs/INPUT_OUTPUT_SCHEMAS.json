@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0rc3-nar-preparation",
+  "analyze_request": {
+    "type": "object",
+    "required": [
+      "csv",
+      "options"
+    ],
+    "properties": {
+      "csv": {
+        "type": "string",
+        "description": "CSV text <=12 MiB total request"
+      },
+      "options": {
+        "type": "object",
+        "properties": {
+          "input_mode": {
+            "enum": [
+              "log2FC",
+              "ratio",
+              "samples",
+              "quantities"
+            ]
+          },
+          "configuration": {
+            "type": "string"
+          },
+          "reference_mode": {
+            "enum": [
+              "formal",
+              "strict",
+              "exploratory"
+            ]
+          },
+          "species": {
+            "type": "string"
+          },
+          "direction": {
+            "type": "string"
+          },
+          "query_source": {
+            "type": "string"
+          },
+          "controls": {
+            "type": "array"
+          },
+          "treatments": {
+            "type": "array"
+          },
+          "sample_metadata": {
+            "type": "array"
+          },
+          "paired": {
+            "type": "boolean"
+          },
+          "biological_units_verified": {
+            "type": "boolean"
+          },
+          "qc_seed": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  },
+  "analyze_response": {
+    "required": [
+      "analysis_id",
+      "version",
+      "QC",
+      "rankings",
+      "pairs",
+      "mapping",
+      "reference_profiles"
+    ],
+    "nullable_numeric": "Nonfinite values are null; missing measurements are not zero"
+  },
+  "errors": {
+    "schema": "error string; optional reason_code",
+    "HTTP_400": "Malformed or unsupported input",
+    "HTTP_403": "Cross-origin POST rejected",
+    "HTTP_413": "Request >12 MiB",
+    "HTTP_429": "Rate limit",
+    "HTTP_500": "Generic error without raw input/traceback"
+  }
+}

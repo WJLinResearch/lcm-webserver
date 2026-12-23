@@ -1,0 +1,77 @@
+{
+  "version": "summary-transport-v1",
+  "date": "2026-11-30",
+  "quantitative_definitions": "unchanged unified 28; reuse hashes in prior freeze",
+  "summary_ids": [
+    "P_Cmean",
+    "P_Cmedian",
+    "P_Cratio",
+    "P_Cratio_median",
+    "P_A1",
+    "P_Fmean",
+    "P_Fmedian",
+    "P_F2",
+    "P_F2_median",
+    "P_F3",
+    "P_F3_median",
+    "P_A2",
+    "P_A3",
+    "P_D2"
+  ],
+  "minimum_features": {
+    "P_Cmean": 3,
+    "P_Cmedian": 3,
+    "P_Cratio": 3,
+    "P_Cratio_median": 3,
+    "P_A1": 6,
+    "P_Fmean": 4,
+    "P_Fmedian": 4,
+    "P_F2": 3,
+    "P_F2_median": 3,
+    "P_F3": 3,
+    "P_F3_median": 3,
+    "P_A2": 3,
+    "P_A3": 3,
+    "P_D2": 3
+  },
+  "single_acyl_carriers": [
+    "LPC",
+    "LPE",
+    "LPI",
+    "LPS",
+    "LPG",
+    "LPA"
+  ],
+  "single_acyl_filter": "unambiguous ester-linked lyso annotation; no ether, oxygen-modified, multi-chain sums, free FA or acylCoA; global means restricted to explicitly measured lyso carriers",
+  "class_minimum_species": 2,
+  "similarity": "signed cosine only; no optimized weights; all proxy coordinates equal weight",
+  "panels": "native summary responses and matched sum-species core across selected reference library; identical raw panel for proxy versus quantity agreement",
+  "reproducibility": "three deterministic disjoint KO/control sample partitions per sample-level profile, same assignments across all methods; source-wide sampleID partition controls so cross-profile sharedcontrols never cross halves; paired NSC donors blocked; iSODA batch stratified; repeated masks not independent experiments",
+  "transportability": "pair-specific matched molecular inputs when possible; otherwise identical sum-species inputs; compare same-panel within vs cross response; retain native-source and source-pair labels; no universal reliability ceiling",
+  "validation": "all previously scored sources including T-cell now development; freeze these methods before new retrieval outcomes; no exact SCD2=SCD mapping",
+  "acquisition": "bounded target-directed public-source screening; three new families is an acquisition aim not fabricated success threshold; no repeated LipoGrid download attempts",
+  "redistribution": "source matrices and full feature vectors stay local; send analytical scores, aggregate summaries and selected contributions only",
+  "single_acyl_cross_carrier_pairs": [
+    [
+      "LPC",
+      "LPE"
+    ],
+    [
+      "LPC",
+      "LPI"
+    ],
+    [
+      "LPE",
+      "LPI"
+    ],
+    [
+      "LPE",
+      "LPS"
+    ],
+    [
+      "LPC",
+      "LPG"
+    ]
+  ],
+  "implementation_correction": "Added explicit lyso-to-lyso carrier pairs; original unified cross-carrier list contained mostly multiacyl carriers and produced structural zero eligibility; no score-based weights or thresholds changed."
+}

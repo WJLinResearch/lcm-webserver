@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0rc3",
+  "atlas_sha256": "1d9cb67c9b217209e6c793a7ce0bcc955730ad1ba5f31cff1e27f97346f182a3",
+  "atlas_profiles": 480,
+  "formal_S1": 204,
+  "strict_S1": 179,
+  "technical_S1": 353,
+  "configurations": 45,
+  "production_deployed": false,
+  "previous_candidate": "1.0.0rc2.post2",
+  "change_scope": "Evidence-audited historical/queryQC harmonization;23affectedconfigurationrecords only",
+  "uploaded_query_signal_policy": "control_only_bootstrap_256_original_seed",
+  "QC": {
+    "passed": 217,
+    "failed": 181,
+    "unknown": 82
+  },
+  "reference_membership_sha256": "ba4d43a871111b330d0eec379293428ca58f0f97060c4a17ddeec6cbd40150e4",
+  "configuration_QC_sha256": "38edeaec90777a44cb21701c968d13a1e723b90da59f5a678c0533bc7df4fe85"
+}

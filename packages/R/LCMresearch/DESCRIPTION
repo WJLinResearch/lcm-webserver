@@ -1,0 +1,9 @@
+Package: LCMresearch
+Type: Package
+Title: Lipidomic Connectivity Map Research Client
+Version: 1.0.0.9003
+Authors@R: person("Wen-Jen", "Lin", role = c("aut", "cre"), email = "n173072@mail.hosp.ncku.edu.tw")
+Description: Research client for the versioned LCM Python scientific engine. Numeric catalog supplied separately.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: jsonlite, curl

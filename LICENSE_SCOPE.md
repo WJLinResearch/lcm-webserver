@@ -1,0 +1,1 @@
+The MIT License covers LCM code owned and authorized for release by Wen-Jen Lin. Third-party libraries, vendor components and source datasets retain their own licences and attribution requirements. Data files are not automatically relicensed MIT. Public release scope is recorded in the author-approved release manifest.

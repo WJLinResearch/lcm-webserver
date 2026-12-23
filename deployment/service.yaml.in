@@ -1,0 +1,41 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: LCM_PRIVATE_SERVICE_NAME
+  annotations:
+    run.googleapis.com/ingress: all
+spec:
+  template:
+    metadata:
+      annotations:
+        autoscaling.knative.dev/maxScale: '1'
+        run.googleapis.com/execution-environment: gen2
+    spec:
+      serviceAccountName: CONTROLLED_REFERENCE_SERVICE_ACCOUNT
+      containerConcurrency: 1
+      timeoutSeconds: 180
+      containers:
+      - image: AUTHORIZED_IMAGE_BY_DIGEST
+        ports:
+        - containerPort: 8080
+        resources:
+          limits:
+            cpu: '1'
+            memory: 2Gi
+        env:
+        - name: LCM_DEPLOYMENT_MODE
+          value: production
+        - name: LCM_ACCESS_MODE
+          value: private_iam
+        - name: LCM_ATLAS
+          value: /data/catalog.json.gz
+        volumeMounts:
+        - name: controlled-reference
+          mountPath: /data
+      volumes:
+      - name: controlled-reference
+        csi:
+          driver: gcsfuse.run.googleapis.com
+          readOnly: true
+          volumeAttributes:
+            bucketName: AUTHOR_AUTHORIZED_CONTROLLED_BUCKET

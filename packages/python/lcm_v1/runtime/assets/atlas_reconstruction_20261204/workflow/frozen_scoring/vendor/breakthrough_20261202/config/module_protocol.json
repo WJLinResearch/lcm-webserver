@@ -1,0 +1,56 @@
+{
+  "base_commit": "c0850d1",
+  "status": "prespecified before new-source retrieval outcomes; numerical schemas may be inspected",
+  "fingerprints": "reuse the existing28 quantitative and14 summary fingerprints; no new feature families",
+  "modules": {
+    "sphingolipid": {
+      "genes": ["CERS1","CERS2","CERS3","CERS4","CERS5","CERS6","SPTLC1","SPTLC2","SPTLC3","KDSR","DEGS1","DEGS2","SGMS1","SGMS2","SMPD1","SMPD2","SMPD3","SMPD4","SMPDL3A","SMPDL3B","ASAH1","ASAH2","ACER1","ACER2","ACER3","UGCG","UGT8","B4GALT5","B4GALT6","SPHK1","SPHK2","SGPL1","SGPP1","SGPP2","ORMDL1","ORMDL2","ORMDL3"],
+      "views": ["S1","S2","S4","A4","A5","T1"],
+      "classes": ["Cer","DhCer","SM","HexCer","Hex2Cer","LacCer","SHexCer","Sph","Sphinganine"],
+      "rationale": "predefined sphingolipid synthesis/degradation; CERS specificity requires competing CERS targets"
+    },
+    "elongation": {
+      "genes": ["ELOVL1","ELOVL2","ELOVL3","ELOVL4","ELOVL5","ELOVL6","ELOVL7","HSD17B12","HACD1","HACD2","HACD3","HACD4","TECR"],
+      "views": ["S1","S4","F2","A2","A4","A5"],
+      "classes": [],
+      "rationale": "fatty-acid elongation machinery; no gene-specific scoring template"
+    },
+    "desaturation": {
+      "genes": ["SCD","SCD2","SCD5","FADS1","FADS2","FADS3","DEGS1","DEGS2"],
+      "views": ["S1","S5","F3","A3","A6"],
+      "classes": [],
+      "rationale": "supported unsaturation remodeling; no inferred double-bond positions or omega series"
+    },
+    "activation_remodeling": {
+      "genes": ["ACSL1","ACSL3","ACSL4","ACSL5","ACSL6","LPCAT1","LPCAT2","LPCAT3","LPCAT4","AGPAT1","AGPAT2","AGPAT3","AGPAT4","AGPAT5","GPAM","GPAT2","GPAT3","GPAT4","MBOAT1","MBOAT2","MBOAT7","PLA2G4A","PLA2G4B","PLA2G4C","PLA2G4D","PLA2G4E","PLA2G4F","PNPLA8"],
+      "views": ["S1","S2","S3","S6","A4","D2"],
+      "classes": [],
+      "rationale": "fatty-acid activation and phospholipid remodeling; preserve carrier contexts"
+    }
+  },
+  "eligibility": {
+    "comparison_thresholds": "unchanged existing fingerprint thresholds; module feature restriction may cause NA",
+    "minimum_competing_module_genes": 2,
+    "missing_view_policy": "average only finite views; no neutral scores; gene without native species evidence remains NA in primary practical gene comparison",
+    "source_balancing": "profile means within source and target, then equal independent source means",
+    "multiple_membership": "average module contributions; never choose a query module using target identity"
+  },
+  "hierarchy": {
+    "view_calibration": "midrank-scale source-balanced gene similarities across the same finite candidate universe; scores are descriptive, not p-values",
+    "module_score": "member-mean view evidence minus finite-population random membership mean; standardized by random-subset variance accounting for module size; descriptive, no biological independence assumption",
+    "gene_module_contribution": "half local module-view rank evidence plus half tanh(module standardized evidence/2)",
+    "global_score": "(1-alpha)*species_rank_score + alpha*mean available annotated-module contributions; unannotated/unavailable candidates retain species_score",
+    "alpha_candidates": [0.0,0.25,0.5],
+    "selection": "inner source-disjoint target-macro Top10 then MRR; deterministic simpler-model tie-break; all adjustable choice inside outer training folds",
+    "fallback": "alpha0 Species when inner folds have inadequate repeat targets",
+    "oracle": "known-module restricted species ranking is diagnostic only, never end-to-end performance"
+  },
+  "evaluation": {
+    "libraries": ["historical308 frozen","current323 pre-expansion development","expanded development excluding reserved external"],
+    "endpoints": ["strict species-specific gene","MGI verified one-to-one ortholog","predefined enzyme family","predefined biochemical module"],
+    "backgrounds": ["finite-pool random","species-context on identical finite pool","shared-measurement-support on identical finite pool"],
+    "uncertainty": "target-cluster and source-cluster bootstrap separately; no claim pair scores are independent",
+    "dominant_target_sensitivity": "exclude mouse CERS2; retain same known-query denominators including unscorable positives"
+  },
+  "external_policy": "Harayama and cardiac CERS2025 reserved if numerical independent matrices obtained; no retrieval outcome-guided reassignment; if inaccessible report missing holdout, not imaginary validation"
+}

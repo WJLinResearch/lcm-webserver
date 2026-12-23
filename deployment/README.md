@@ -1,0 +1,1 @@
+This is an unsubmitted private candidate. Fill placeholders only with author-approved settings. Keep Invoker IAM enabled; YAML alone does not grant or verify access. See ../LCM_DEPLOYMENT_INSTRUCTIONS.md for the acceptance and rollback gates. Do not deploy automatically.

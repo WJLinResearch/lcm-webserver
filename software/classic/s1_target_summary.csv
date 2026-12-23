@@ -1,0 +1,2 @@
+fingerprint,target,score,shared_features,eligible_references,eligible_sources,rank_positive,rank_inverse,positive_connectivity,inverse_connectivity
+S1,10090|CERS2,0.8733466729275482,73.66666666666667,18,1,1.0,,True,False

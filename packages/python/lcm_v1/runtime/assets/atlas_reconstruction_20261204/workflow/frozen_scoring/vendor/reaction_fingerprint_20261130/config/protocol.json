@@ -1,0 +1,18 @@
+{
+  "scope": "Data-supported reaction-balance prototype; all existing sources development; no LipidFun or private reaction database",
+  "rules": [["PA","DG"],["DG","PC"],["DG","PE"],["PE","PC"],["PC","PS"],["PS","PE"],["Cer","SM"]],
+  "rule_source": ["https://lipidmaps.org/resources/pathways/pathway_lipids_list", "https://lipidmaps.org/tool/biopan/doc/step3_analyse.html", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7848852/"],
+  "matching": "Only actually measured nodes; same supported total acyl/sphingolipid C,DB,O; diacyl only except Cer/SM; sum-compatible candidate pair,not confirmed identical acyl isomers or measured reaction flux; no inferred missing substrates/cofactors",
+  "primary_effect": "published log2FC(product)-published log2FC(substrate); ratio-of-arm-means only before additive preprocessing; LipoGrid +1 leaves transformed-response proxy,not reconstructed raw ratio",
+  "sample_effect": "mean log2(P/S) KO minus mean log2(P/S) control; separate from log ratio of mean raw ratios and ratio of arm means; paired within-sample covariance retained",
+  "class_effect": "sample-level sums over fixed complete observed species panel per contrast,then within-sample log2 product/substrate; cannot derive class totals by averaging published species logFC",
+  "fatty_acid_effect": "measured explicit acyl chains counted into fixed-panel bound-acyl pools; +2C/sameDB and sameC/+1DB are associated remodeling balances,not direct freeFA/acylCoA enzyme reactions; no chain positions inferred; no FA synthesis flux claim",
+  "models": ["M1_all","Pearson_all","M1_graph_nodes","Pearson_graph_nodes","reaction_edge_cosine","reaction_family_balanced","reaction_family_mean"],
+  "family_weights": "each eligible family total1; withinfamily inverse sqrt(substrate_degree*product_degree),renormalized; no target labels or score outcomes",
+  "minimum_edges": 10,
+  "minimum_families": 3,
+  "decoys": "100 product-endpoint permutations within each class transformation; preserve pernode degrees, classpair counts and panel; disrupt structural endpoint pairing; no best decoy selection",
+  "seed": 20261130,
+  "validation": "same17queries,12targetclusters,143candidate genes; conditional target bootstrap5000;sourcesfixed; no external validation claim",
+  "reaction_discovery": "Intersect measured nodes with frozen biochemical transformation templates; keep support tier and unobserved cofactors explicit; missing features are missing,not0"
+}

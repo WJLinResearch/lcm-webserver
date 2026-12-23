@@ -1,0 +1,22 @@
+{
+ "version":"LCM-development-v1-20261201",
+ "authorization":"2026-12-01 user unified protocol explicitly authorizes local MVP, regularized ML, nested validation and public-source expansion; supersedes earlier no-webapp sprint scope",
+ "primary_endpoint":"target-macro Top10 exact species-specific target; all known-target queries include measurement failures; symbol-only cross-species analysis separate",
+ "all_prior_sources":"development including T-cell,FADS2 Leydig,CERS2 ASO; do not call historical exploratory validation untouched",
+ "pair_scoring":"existing 28+14; species/structural native signed responses; quantitative class pooling on common parent measurements; quantitative acyl pooling on identical molecular inputs; class/singleacyl proxies on common parent panel; no new fingerprints",
+ "T2_grid":"reference-profile measured structural coordinates only; locally supported landscape; query cannot define evaluation grid; no global fitted transform",
+ "missing":"NA similarity is absent measurement; ranking-model representation imputes neutral0 only after signed rank calibration, with explicit masks; never zero biological lipid response",
+ "profile_aggregation":"mean profile cosine within reference source+target, then mean across independent sources; no maximum raw cosine",
+ "calibration":"perquery-reference-source gene-rank percentile (rank-.5)/scorablegenes; centered 1-2p; label-free; recomputed on allowed references in every fold",
+ "gene_aggregations":["source_balanced_mean","Bonferroni_calibrated_best_source"],
+ "algorithms":["A1_species","A2_bins","A3_equal_families","A3_species_priority","A4_family_subset","A5_nonnegative_six_family","A6_regularized_42","A7_pairwise_linear","nested_selected"],
+ "family_combinations":[["G1"],["G1","G2"],["G1","G3"],["G1","G4"],["G1","G5"],["G1","G6"],["G1","G3","G5"],["G1","G2","G6"],["G1","G2","G3","G4","G5","G6"]],
+ "regularization":{"nonnegative_ridge":[1,10],"logistic_C":[0.1,1],"logistic_penalty":["l1","l2"],"pairwise_C":[0.1,1]},
+ "nested":"outer source family absent from reference and all training; inner held source also removed; all transforms/calibration generated inside corresponding allowed library; inner label data selects combinations,C,aggregation; tie select simpler model",
+ "learning_unit":"source-target-query balanced; positives and all eligible negatives balanced within query; candidate rows are not independent experiments",
+ "fallback":"if fewer than3 training source families with positives or fewer than5 distinct exact targets, prespecified A3_species_priority; fallback frequency exported",
+ "uncertainty":"paired source-cluster bootstrap and target-cluster bootstrap separately,1000draws fixedseed20261201; conditional development uncertainty not population generalization guarantee",
+ "open_set":"all target-absent queries retained; no calibrated probability; confidence threshold selected only on training data; report false acceptance and coverage",
+ "external":"newly acquired sources get role before outcomes; untouched source outcomes only after final method/libraryfreeze; missing external data recorded explicitly",
+ "MVP":"local-only 127.0.0.1;real CSV scoring;not public deployment;no external costs;source redistribution boundary preserved"
+}

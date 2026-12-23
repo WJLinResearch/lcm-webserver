@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Validate lipidomics CSV files and compare lipid species, lipid classes, and acyl-chain responses in LCM.">
+<title>LCM · Lipidomic Connectivity Map</title>
+<link rel="stylesheet" href="style.css?v=cloud-run-v1">
+<script type="module" src="app.js?v=cloud-run-v1"></script>
+<style>html{scroll-padding-top:100px}button,input,select,summary{scroll-margin-top:100px}</style></head>
+<body><div class="classic-notice" style="padding:10px;background:#edf5f3">Original LCM workspace · enhanced with the frozen480 catalog. Profile comparisons are exploratory; primary gene ranking uses the versioned205 reference. <a href="/" target="_top">Return to Atlas Dashboard</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#home" aria-label="LCM home"><span class="brand-mark" aria-hidden="true"></span><span>LCM<span class="brand-full">Lipidomic Connectivity Map</span></span></a>
+    <nav class="site-tabs" aria-label="Main navigation">
+      <a href="#analysis">Analysis</a><a href="#datasets">Datasets</a><a href="#fingerprints">Fingerprint Guide</a><a href="#docs">Documentation</a><a href="#help">FAQ</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <section class="wrap home-page" id="home" data-page aria-labelledby="home-title">
+    <div class="home-intro">
+      <h1 id="home-title">Lipidomic Connectivity Map</h1>
+      <p>A reference atlas of measured lipidomic responses to genetic and compound perturbations.</p>
+      <form id="home-search-form" role="search">
+        <label for="home-search">Search atlas studies</label>
+        <div class="home-search-row"><input id="home-search" type="search" placeholder="Study name or accession"><button class="button solid" type="submit">Search</button></div>
+      </form>
+      <nav class="home-links" aria-label="Atlas tools"><a href="#explore">Explore database</a><a href="#upload">Analyze a CSV</a><a href="#fingerprints">Fingerprint Guide</a></nav>
+    </div>
+    <section class="home-coverage" aria-labelledby="atlas-overview-title">
+      <div class="overview-title"><h2 id="atlas-overview-title">Atlas coverage</h2><a href="#datasets">Source records</a></div>
+      <p id="overview-breakdown" role="status">Loading atlas coverage…</p>
+      <div class="overview-charts">
+        <figure><figcaption>Experimental profiles by recorded atlas species</figcaption><ul id="coverage-organisms" class="coverage-bars"></ul></figure>
+        <figure><figcaption>Experimental source families by profile count</figcaption><ul id="coverage-study-sizes" class="coverage-bars"></ul></figure>
+      </div>
+      <div class="table-scroll"><table aria-label="Experimental profiles and genetic targets by recorded atlas species"><thead><tr><th scope="col">Recorded atlas species</th><th scope="col">Experimental profiles</th><th scope="col">Genetic targets</th></tr></thead><tbody id="overview-species"></tbody><tfoot><tr><th scope="row">Total</th><td id="overview-profiles">—</td><td id="overview-targets">—</td></tr></tfoot></table></div>
+      <details class="coverage-note"><summary>Species annotations</summary><p>Counts use the frozen atlas target labels. One INS-1E profile is recorded under Mouse in the historical atlas; its source model is Rat. This discrepancy is flagged in the comparison details. Historical species-adjusted benchmarks have not been revised by this display update.</p></details>
+    </section>
+  </section>
+
+  <section class="wrap section" id="analysis" data-page hidden aria-labelledby="analysis-title">
+    <div class="section-head"><h2 id="analysis-title">Analysis</h2><a href="#datasets">Dataset sources ↗</a></div>
+    <nav class="analysis-inputs" aria-label="Analysis input">
+      <a href="#upload">Upload a CSV</a><a href="#explore">Explore database</a>
+    </nav>
+    <section id="upload" data-analysis-view aria-labelledby="upload-title">
+      <div class="section-head"><div><h3 id="upload-title">Upload a lipidomics CSV</h3><p id="upload-scope">Upload a CSV to compare experimental-versus-control lipidomic responses.</p></div><a href="#input-guide">Input formats ↗</a></div>
+      <p id="upload-processing-note" class="processing-note" role="status">Checking analysis service…</p>
+    <div class="workspace">
+      <div class="panel upload-panel">
+        <div class="field-row"><div class="label-help"><label for="input-mode">Input format</label><button class="help-button" type="button" data-help="input" aria-label="About input formats" aria-haspopup="dialog">?</button></div><select id="input-mode"><option value="log2FC">Log₂ fold change</option><option value="quantities">Control and treatment values</option><option value="samples">Sample-level measurements</option></select></div>
+        <div id="drop-zone" class="drop-zone">
+          <span class="upload-symbol" aria-hidden="true">↑</span>
+          <strong>Drop a CSV here</strong>
+          <p id="format-hint">Required columns: lipid and log2FC.</p>
+          <button class="button solid" id="pick-file" type="button">Choose file</button>
+          <input id="query-file" type="file" accept=".csv,text/csv" hidden>
+          <small>UTF-8 CSV · up to 12 MiB</small>
+        </div>
+        <div class="file-tools"><a href="#explore" data-study="cers2_18tissues_2025" data-run-example>View Cers2 example results ↗</a><a id="template-link" href="example_query.csv" download>Download template</a><button type="button" class="text-button clear" id="clear-file" hidden>Clear file</button></div>
+        <div id="sample-groups" class="sample-groups" hidden><h3>Assign samples to groups</h3><div id="column-roles"></div></div>
+        <div class="settings"><label>Query species<select id="legacy-species"><option value="10090">Mouse</option><option value="9606">Human</option></select></label><label>Functional direction<select id="legacy-direction"><option value="LOF">Loss of function</option><option value="GOF">Gain of function</option></select></label><label>Reference<select id="legacy-reference"><option value="formal">Standard205</option><option value="strict">Strict169</option><option value="exploratory">Exploratory353</option></select></label></div><div id="quantity-settings" class="settings" hidden>
+          <div><div class="label-help"><label for="quant-type">Quantification scale</label><button class="help-button" type="button" data-help="quantification" aria-label="About quantification and normalization" aria-haspopup="dialog">?</button></div><select id="quant-type"><option value="relative_intensity_proxy">Relative signal intensity</option><option value="molar_quantity">Molar amount</option><option value="molar_composition">Molar composition (mol%)</option></select></div>
+          <div><label for="denominator">Normalization basis</label><select id="denominator"><option value="unknown">Unknown</option><option value="protein">Protein</option><option value="DNA">DNA</option><option value="dry_tissue_mass">Dry tissue mass</option><option value="wet_tissue_mass">Wet tissue mass</option><option value="sample_total">Sample total</option><option value="sample_median">Sample median</option></select></div>
+        </div>
+        <p class="status" id="upload-status" role="status" hidden></p>
+        <div id="upload-results" hidden>
+          <ul id="upload-issues" class="issues"></ul>
+          <div id="preview-box" class="preview-box" hidden><h3>CSV preview <span id="preview-count"></span></h3><div class="table-scroll"><table id="preview"></table></div></div>
+          <div class="file-tools"><button type="button" class="button solid" id="run-upload" disabled>Analyze CSV</button><button type="button" class="text-button" id="download-settings" disabled>Download settings</button></div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+  <section id="study-detail" data-analysis-view hidden aria-labelledby="results-title">
+    <div class="section-head">
+      <div><h3 id="results-title">Mouse <i>Cers2</i> measurement detail</h3></div>
+      <div class="section-links"><a href="#explore">Back to Explore database</a><a href="#cers2">Tissue score table</a><a id="explorer-source" href="https://data.mendeley.com/datasets/f9zyrzcfpd/1">Source data ↗</a></div>
+    </div>
+    <div class="panel results-panel" data-source="cers2">
+      <div class="results-controls dataset-controls">
+
+        <div class="label-help"><p id="explorer-context" role="status">Loading tissue profiles…</p><button class="help-button" type="button" data-help="study" aria-label="About the example dataset" aria-haspopup="dialog">?</button></div>
+      </div>
+      <div id="explorer-content" hidden>
+      <div class="results-tabs" role="tablist" aria-label="Result views">
+        <button type="button" id="tab-species" role="tab" aria-controls="result-view" aria-selected="true" data-view="species">Lipid species</button>
+        <button type="button" id="tab-classes" role="tab" aria-controls="result-view" aria-selected="false" data-view="classes" tabindex="-1">Lipid classes</button>
+        <button type="button" id="tab-acyls" role="tab" aria-controls="result-view" aria-selected="false" data-view="acyls" tabindex="-1">Chain composition</button>
+      </div>
+      <div id="result-view" role="tabpanel" aria-labelledby="tab-species">
+        <div class="results-controls scoring-controls" id="scoring-controls">
+          <label id="species-level-control" for="species-level">Structural resolution<select id="species-level"><option value="parent">Lipid species (sum composition)</option><option value="molecular">Lipid molecular species</option></select></label>
+          <label id="acyl-scope-control" for="acyl-scope" hidden>Lipid class handling<select id="acyl-scope"><option value="pooled">Pool across classes</option><option value="carrier">Compare by class</option></select></label>
+          <button id="scoring-help-button" class="help-button" type="button" data-help="resolution" aria-label="About the scoring method" aria-haspopup="dialog">?</button>
+        </div>
+        <div class="results-controls chart-controls" role="group" aria-labelledby="comparison-controls-title">
+          <div class="label-help comparison-controls-heading"><p id="comparison-controls-title">Comparison and display</p><button id="comparison-help-button" class="help-button" type="button" data-help="plot" aria-label="About comparison and display settings" aria-haspopup="dialog">?</button></div>
+          <label id="acyl-grouping-control" for="acyl-grouping" hidden>Group acyl chains by<select id="acyl-grouping"><option value="chain">Chain composition</option><option value="carbon">Chain length</option><option value="doubleBonds">Double Bond Number</option></select></label>
+          <label id="result-class-control" for="result-class"><span id="acyl-class-label">Class shown</span><select id="result-class"></select></label>
+          <label id="result-measure-control" for="result-measure">Plot values<select id="result-measure"><option value="response">Log₂ fold change</option><option value="quantity">Amount</option><option value="fraction">Percentage</option></select></label>
+        </div>
+        <div class="results-grid">
+          <aside class="reference-list" aria-labelledby="reference-title">
+            <div class="label-help"><h3 id="reference-title">Tissue ranking</h3><button class="help-button" type="button" data-help="ranking" aria-label="About ranking and cosine similarity" aria-haspopup="dialog">?</button></div>
+            <p id="rank-method"></p>
+            <div id="reference-rank" role="group" aria-label="Select a comparison"></div>
+          </aside>
+          <div class="result-main">
+            <div class="result-heading"><div><h3 id="comparison-title" aria-live="polite"></h3><p id="comparison-context"></p></div><div class="result-score"><span id="score-label" class="score-label">Cosine similarity</span><strong id="comparison-score"></strong><span id="comparison-support"></span></div></div>
+            <p id="exploratory-score" class="exploratory-score" hidden></p>
+            <details id="score-inputs" class="result-details score-inputs" hidden>
+              <summary id="score-inputs-title">View scoring inputs</summary>
+              <div class="table-scroll" tabindex="0" role="region" aria-label="Scoring inputs"><table id="score-inputs-table"></table></div>
+            </details>
+            <div id="comparison-legend" class="chart-key" aria-label="Chart legend"></div>
+            <p id="result-scale" class="result-scale"></p>
+            <div id="comparison-axis" class="comparison-axis" aria-hidden="true"><div></div></div>
+            <div id="comparison-bars" class="comparison-bars" aria-label="Paired feature bar chart"></div>
+            <div id="acyl-heatmap" class="acyl-heatmap" hidden>
+              <div class="label-help"><h4>Acyl-chain fold changes by lipid class</h4><button class="help-button" type="button" data-help="heatmap" aria-label="About the acyl-chain heatmap" aria-haspopup="dialog">?</button></div><p id="heatmap-legend"></p>
+              <div class="table-scroll" tabindex="0" role="region" aria-label="Acyl response heatmap"><table id="heatmap-table"></table></div>
+            </div>
+            <details id="result-numbers" class="result-details">
+              <summary id="result-data-summary">Measured values</summary>
+              <div class="table-scroll" tabindex="0" role="region" aria-label="Paired feature measurements"><table id="comparison-table"></table></div>
+            </details>
+            <details id="pathway-context" class="result-details" hidden>
+              <summary>Pathway context for class ratios</summary>
+              <p>Class ratios describe relative abundance. Reaction links explain why classes are related. For reactions that add or remove a chain, substrate and product matching requires chain-level evidence.</p>
+              <ul class="pathway-links">
+                <li><a href="https://reactome.org/content/detail/R-HSA-1483174">PC/PE · PEMT</a></li>
+                <li><a href="https://reactome.org/content/detail/R-HSA-1483203">DG/PA · Lipin</a></li>
+                <li><a href="https://reactome.org/content/detail/R-HSA-1482973">PC/DG · CHPT1</a></li>
+                <li><a href="https://reactome.org/content/detail/R-HSA-1482962">PE/DG · CEPT1/EPT1</a></li>
+                <li><a href="https://reactome.org/content/detail/R-HSA-1483212">PE/PS · PISD</a></li>
+                <li><a href="https://reactome.org/content/detail/R-HSA-1483186">PS/PC · PTDSS1</a></li>
+                <li><a href="https://reactome.org/content/detail/R-HSA-429798">SM/Cer · SGMS1</a></li>
+                <li><a href="https://reactome.org/content/detail/R-HSA-1482889">TG/DG · DGAT1/2</a></li>
+                <li><a href="https://reactome.org/content/detail/R-HSA-1482788">LPC/PC · Lands cycle</a></li>
+                <li><a href="https://reactome.org/content/detail/R-HSA-1482839">LPE/PE · Lands cycle</a></li>
+                <li><a href="https://www.kegg.jp/entry/R01497">GlcCer/Cer · UGCG</a> · <a href="https://reactome.org/content/detail/R-HSA-6785933">GalCer/Cer · UGT8</a></li>
+              </ul>
+            </details>
+          </div>
+        </div>
+        <div class="result-footer"><a href="#upload">Use your own CSV ↗</a></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+    <section id="explore" data-analysis-view hidden aria-labelledby="atlas-query-title">
+      <div class="section-head"><h3 id="atlas-query-title">Explore database</h3></div>
+      <div id="atlas-profile-picker" class="panel analysis-settings">
+        <label for="atlas-study" class="explore-field">Select a study<select id="atlas-study" aria-describedby="study-eligibility-note"></select></label>
+        <p id="study-eligibility-note" class="status">Studies with scorable comparisons for the selected settings.</p>
+        <details id="explore-filter">
+          <summary>Filter study list</summary>
+          <label for="explore-search" class="explore-field">Study name or accession<input id="explore-search" type="search" placeholder="e.g. Cers2 or PMC12985384"></label>
+          <p id="explore-count" role="status"></p>
+        </details>
+        <div id="atlas-study-summary">
+          <p id="atlas-study-context"></p>
+          <div id="atlas-study-links" class="file-tools"></div>
+        </div>
+        <p id="atlas-availability" role="status"></p>
+        <div id="online-example-action" class="file-tools" hidden><button type="button" class="text-button" id="show-online-example">Try an online comparison with Cers2</button></div>
+        <div id="atlas-query-fields" hidden>
+          <label for="atlas-profile" class="explore-field">Select a comparison<select id="atlas-profile"></select></label>
+          <p id="atlas-profile-context"></p>
+          <p id="atlas-query-warning" class="metadata-warning" hidden></p>
+          <details id="atlas-query-details" class="dataset-details"><summary>Details</summary><div id="atlas-query-metadata"></div></details>
+        </div>
+      </div>
+    </section>
+
+    <div id="analysis-reference" class="panel analysis-settings" hidden>
+      <div class="results-tabs explorer-fingerprint-tabs" id="explorer-fingerprint-tabs" role="tablist" aria-label="Fingerprint families" hidden>
+        <button id="atlas-tab-species" type="button" role="tab" aria-controls="explorer-fingerprint-pane" aria-selected="true" data-fingerprints="S1 S2">Lipid species</button>
+        <button id="atlas-tab-classes" type="button" role="tab" aria-controls="explorer-fingerprint-pane" aria-selected="false" tabindex="-1" data-fingerprints="C1">Lipid classes</button>
+        <button id="atlas-tab-acyl" type="button" role="tab" aria-controls="explorer-fingerprint-pane" aria-selected="false" tabindex="-1" data-fingerprints="F1 A1">Chain composition</button>
+      </div>
+      <div class="results-controls scoring-controls" id="explorer-fingerprint-pane">
+        <label id="reference-study-control" for="reference-study">Reference dataset<select id="reference-study"></select></label>
+        <label id="reference-method-label" for="reference-method"><span id="reference-method-caption">Structural resolution</span><select id="reference-method">
+          <option value="S1">Lipid species</option><option value="S2">Lipid molecular species</option>
+          <option value="C1">Lipid class abundance</option><option value="F1">Pooled acyl-chain abundance</option>
+          <option value="A1">Acyl-chain abundance by lipid class</option>
+        </select></label>
+      </div>
+      <div id="atlas-chain-controls" class="results-controls scoring-controls" hidden>
+        <label for="atlas-chain-level">Composition level<select id="atlas-chain-level"><option value="sum">Sum composition</option><option value="individual">Individual acyl chains</option></select></label>
+        <label for="atlas-chain-grouping">Group by<select id="atlas-chain-grouping"><option value="composition">Chain composition</option><option value="length">Chain length</option><option value="bonds">Double Bond Number</option></select></label>
+        <button class="help-button" type="button" data-help="chain-composition" aria-label="About chain composition" aria-haspopup="dialog">?</button>
+      </div>
+      <label class="explore-field" id="atlas-similarity-control">Similarity mode
+        <select id="atlas-similarity-mode">
+          <option value="abundance">Abundance change</option>
+          <option value="study">Full-panel Percentage (%)</option>
+          <option value="matched">Shared-panel Percentage (%)</option>
+        </select>
+      </label>
+      <p id="atlas-mode-description"></p>
+      <p id="reference-scope"></p>
+    </div>
+
+    <section id="query-output" class="panel analysis-settings" hidden aria-labelledby="query-output-title">
+      <div class="label-help"><h3 id="query-output-title">Comparison results</h3><button class="help-button" type="button" data-help="comparison-scope" aria-label="About reference scope and scoring" aria-haspopup="dialog">?</button></div>
+      <p id="query-output-status" role="status"></p>
+      <p id="query-method-detail"></p>
+      <ul id="query-issues" class="issues"></ul>
+      <div id="query-output-summary" hidden>
+        <details id="atlas-full-ranking"><summary>Complete ranking table</summary><div class="table-scroll" tabindex="0" role="region" aria-label="Comparison ranking"><table id="query-rankings"></table></div></details>
+        <div class="results-grid" id="atlas-result-layout" hidden>
+          <aside class="reference-list"><h3>Reference ranking</h3><p id="atlas-rank-label"></p>
+            <label class="explore-field">Find a reference<input type="search" id="atlas-reference-filter" placeholder="Gene, tissue or study"></label>
+            <div id="atlas-reference-cards" role="group" aria-label="Select a reference profile"></div>
+          </aside>
+          <div class="result-main">
+            <div class="result-heading"><div><h3 id="atlas-pair-title"></h3><p id="atlas-pair-context"></p></div>
+              <div class="result-score"><span class="score-label">Cosine similarity</span><strong id="atlas-pair-score"></strong><span id="atlas-pair-support"></span></div>
+            </div>
+            <p id="atlas-pair-warning" class="metadata-warning" hidden></p>
+            <details id="atlas-comparison-details" class="dataset-details"><summary>Query and reference details</summary><div id="atlas-pair-metadata"></div></details>
+        <details id="query-feature-evidence" hidden><summary>Feature comparison and numerical values</summary>
+          <p id="query-feature-status" role="status"></p>
+          <div class="atlas-display-controls">
+            <label class="explore-field">Plot values<select id="atlas-display-mode"><option value="response">Log₂ change used for scoring</option><option value="amount">Amount</option><option value="study-percentage">Full-panel Percentage (%)</option><option value="percentage">Shared-panel Percentage (%)</option></select></label>
+            <label class="explore-field">Order features by<select id="atlas-feature-sort"><option value="magnitude">Largest absolute log₂ change</option><option value="query">Query log₂ change ↓</option><option value="reference">Reference log₂ change ↓</option><option value="name">Lipid name</option></select></label>
+          <label class="explore-field" id="atlas-feature-class-control">Show lipid class<select id="atlas-feature-class"><option value="">All classes</option></select></label>
+            <div class="explore-field" id="atlas-amount-scale-control" hidden><span id="atlas-scale-label">Scale</span><div id="atlas-amount-scale" class="segmented scale-buttons" role="group" aria-labelledby="atlas-scale-label"><button type="button" data-scale="raw" aria-pressed="true">Raw</button><button type="button" data-scale="log" aria-pressed="false">Log₁₀</button></div></div>
+          </div>
+          <div class="label-help"><p id="atlas-quantitation-note" role="status"></p><button id="atlas-quantitation-help" class="help-button" type="button" data-help="measurement-display" aria-label="About measurements and missing values" aria-haspopup="dialog" hidden>?</button></div>
+          <div id="query-feature-plot" hidden></div>
+          <div id="atlas-feature-heatmap" class="table-scroll" hidden></div>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Features used for the comparison"><table id="query-feature-table"></table></div>
+          <div id="atlas-denominator-details" class="percentage-note" hidden><div class="label-help"><span>Percentage denominator</span><button class="help-button" type="button" data-help="percentage-calculation" aria-label="About percentage denominators and scoring" aria-haspopup="dialog">?</button></div>
+            <p id="atlas-denominator-description"></p>
+          </div>
+          <details id="atlas-name-details"><summary>Lipid annotations and original names</summary>
+            <p>Plots use harmonized lipid names at the reported structural resolution. Multiple original annotations can contribute to a shared lipid species. Acyl-chain pools and lipid class totals are derived features.</p>
+            <div class="table-scroll"><table id="atlas-original-names"></table></div>
+          </details>
+        </details>
+
+          </div>
+        </div>
+        <div class="file-tools"><a id="query-export" hidden>Download results ↓</a></div>
+      </div>
+    </section>
+  </section>
+
+  <section id="cers2" class="explore section" data-page hidden aria-labelledby="cers2-title">
+    <div class="wrap">
+      <div class="section-head"><div><h2 id="cers2-title"><i>Cers2</i> tissue score table</h2><p>Lipid species similarity to mouse bone marrow.</p></div><a href="https://doi.org/10.17632/f9zyrzcfpd.1">View source ↗</a></div>
+      <div class="stat-grid"><div><span>Mouse gene</span><strong><a href="https://www.informatics.jax.org/marker/MGI:1924143"><i>Cers2</i></a></strong></div><div><span>Fingerprint</span><strong>Lipid species</strong></div><div><span>Reference profiles</span><strong id="ref-count">18</strong></div><div><span>Mean cosine similarity</span><strong id="target-score">+0.873</strong></div></div>
+      <div class="panel evidence-panel">
+        <div class="evidence-header"><div><h3>Tissue evidence</h3><p id="explore-status" role="status">Loading recorded results…</p></div><div class="filters"><label for="tissue-filter">Find a tissue<input type="search" id="tissue-filter" placeholder="e.g. brain"></label><label for="tissue-sort">Sort by<select id="tissue-sort"><option value="score">Cosine similarity ↓</option><option value="shared_features">Shared lipid species ↓</option><option value="tissue">Tissue name</option></select></label></div></div>
+        <div class="evidence-grid">
+          <div class="chart-block">
+            <div class="chart-heading"><h4>Tissue comparison</h4><div id="chart-toggle" class="segmented" role="group" aria-label="Chart metric"><button type="button" data-metric="score" aria-pressed="true">Cosine similarity</button><button type="button" data-metric="shared_features" aria-pressed="false">Shared lipid species</button></div></div>
+            <div class="chart-axis" aria-hidden="true"><span></span><div id="axis-labels"><span>−1</span><span>0</span><span>+1</span></div></div>
+            <div class="chart-rows" id="tissue-chart" aria-label="Interactive tissue chart"></div>
+          </div>
+          <div class="evidence-data">
+            <div class="tissue-detail" id="tissue-detail" aria-live="polite"><strong>Choose a tissue</strong><p>View the score and shared species for that comparison.</p></div>
+            <div class="table-scroll table-evidence"><table><caption class="visually-hidden">Lipid species scores and shared species by tissue</caption><thead><tr><th scope="col">Tissue</th><th scope="col">Cosine similarity</th><th scope="col">Shared species</th></tr></thead><tbody id="tissue-table"></tbody></table></div>
+          </div>
+        </div>
+        <div class="evidence-footer"><div class="label-help"><a href="#study-detail">Open measurement detail</a><button class="help-button" type="button" data-help="ranking" aria-label="About tissue similarity scores" aria-haspopup="dialog">?</button></div><button class="text-button" id="download-tissues" type="button" disabled>Download displayed rows ↓</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="datasets" data-page hidden aria-labelledby="datasets-title">
+    <div class="section-head">
+      <div><h2 id="datasets-title">Datasets</h2><p id="dataset-summary">Loading source index…</p></div>
+      <button class="help-button" type="button" data-help="dataset-access" aria-label="About dataset access" aria-haspopup="dialog">?</button>
+    </div>
+    <div class="panel dataset-index">
+      <div class="dataset-index-controls">
+        <label for="dataset-search">Find a source<input type="search" id="dataset-search" placeholder="e.g. Cers2, HCT116, MTBLS8280"></label>
+        <p id="dataset-count" role="status"></p>
+      </div>
+      <details class="dataset-details"><summary>How comparisons are named</summary><p>Study labels use verified first-author and year information when available; otherwise, a repository identifier is retained. A comparison names the perturbation, its control, species and model. Conditions such as dose, tissue, clone or assay distinguish comparisons within a study. KO means knockout; KD means knockdown. Original profile IDs and source annotations are retained in Details. Missing information is marked as not reported.</p></details>
+      <ul id="dataset-list" aria-label="Atlas source families"></ul>
+    </div>
+  </section>
+
+  <section class="wrap section" id="fingerprints" data-page hidden aria-labelledby="fingerprints-title">
+    <div class="section-head"><div><h2 id="fingerprints-title">Fingerprint Guide</h2></div></div>
+    <div class="panel docs-body">
+      <div class="table-scroll method-summary" tabindex="0" role="region" aria-label="Main fingerprint definitions">
+        <table><thead><tr><th scope="col">Fingerprint</th><th scope="col">Comparison features</th><th scope="col">Minimum shared features</th></tr></thead><tbody>
+          <tr><th scope="row">Lipid species <small>Default</small></th><td>Lipid species at sum-composition level, e.g., PC 34:1.</td><td>15 shared lipid species</td></tr>
+          <tr><th scope="row">Lipid molecular species</th><td>Matched molecular-species annotations, e.g., PC 16:0_18:1.</td><td>15 shared molecular species</td></tr>
+          <tr><th scope="row">Lipid class abundance</th><td>Summed amounts of shared lipids within each class.</td><td>3 classes, 2 shared species per class</td></tr>
+          <tr><th scope="row">Sum composition</th><td>Total carbon and reported Double Bond Number, e.g., PC 34:1 or TG 54:0. Compatible totals can be pooled across classes or retained by class.</td><td>5 shared joint-composition coordinates</td></tr>
+          <tr><th scope="row">Individual acyl chains</th><td>Explicitly assigned lipid-bound chains. Pool across classes or compare class × chain, with equal total weight per class.</td><td>5 shared joint-composition coordinates</td></tr>
+          <tr><th scope="row">Chain length</th><td>Aggregate quantities by total carbon (sum composition) or by one resolved chain's carbon number (individual acyl chains).</td><td>3 shared groups</td></tr>
+          <tr><th scope="row">Double Bond Number</th><td>Aggregate quantities by the reported total or individual-chain Double Bond Number, according to the selected level.</td><td>3 shared groups</td></tr>
+        </tbody></table>
+      </div>
+      <p><a href="CHAIN_COMPOSITION.md">Chain composition calculation details</a></p>
+      <div class="catalogue-note label-help">Explorer thresholds <button class="help-button" type="button" data-help="thresholds" aria-label="About minimum feature counts" aria-haspopup="dialog">?</button></div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="docs" data-page hidden aria-labelledby="docs-title">
+    <p><a href="/#documentation" target="_top">Current480 release,query QC and installation documentation</a></p><div class="section-head"><div><h2 id="docs-title">Documentation</h2></div></div>
+    <div class="docs-layout">
+      <nav class="panel docs-nav" aria-label="Documentation sections"><a href="#input-guide">Input formats</a><a href="#local-run">Local execution</a><a href="#interpret">Interpreting results</a><a href="#downloads">Data downloads</a><a href="#terminology">Lipid terminology</a></nav>
+      <div class="panel docs-body">
+        <details id="input-guide" open><summary>Input formats</summary>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Format</th><th scope="col">Required input</th></tr></thead><tbody>
+          <tr><td>Log₂ fold change</td><td><code>lipid</code> and <code>log2FC</code>. Use negative values for decreases.</td></tr>
+          <tr><td>Control and treatment values</td><td><code>lipid</code>, <code>control</code> and <code>treatment</code>. Use positive values and specify their quantification scale.</td></tr>
+          <tr><td>Sample-level measurements</td><td><code>lipid</code> and named sample columns. Assign each sample to the control or treatment group.</td></tr>
+          </tbody></table></div>
+          <p>Use a comma-delimited UTF-8 file with one header and one lipid annotation per row. <code>lipid_name</code> is accepted in place of <code>lipid</code>. These short templates illustrate the format. A scored lipid-species comparison requires at least 15 shared species.</p>
+          <h3>Log₂ fold change</h3>
+          <div class="table-scroll"><table><thead><tr><th>lipid</th><th>log2FC</th></tr></thead><tbody><tr><td>Cer 34:0;O2</td><td>1.84</td></tr><tr><td>Cer 34:2;O2</td><td>−0.15</td></tr></tbody></table></div>
+          <p><a href="example_query.csv" download>Download the measured Cers2 query CSV</a></p>
+          <h3>Control and treatment values</h3>
+          <div class="table-scroll"><table><thead><tr><th>lipid</th><th>control</th><th>treatment</th></tr></thead><tbody><tr><td>PC 34:1</td><td>10</td><td>14</td></tr><tr><td>PC 36:2</td><td>20</td><td>17</td></tr></tbody></table></div>
+          <p><a href="quantity_template.csv" download>Download the quantity CSV template</a></p>
+          <h3>Sample-level measurements</h3>
+          <div class="table-scroll"><table><thead><tr><th>lipid</th><th>WT1</th><th>WT2</th><th>KO1</th><th>KO2</th></tr></thead><tbody><tr><td>PC 34:1</td><td>10</td><td>11</td><td>14</td><td>15</td></tr><tr><td>PC 36:2</td><td>20</td><td>21</td><td>17</td><td>18</td></tr></tbody></table></div>
+          <p>Assign WT1 and WT2 as controls and KO1 and KO2 as treatments. <a href="samples_template.csv" download>Download the sample CSV template</a></p>
+          <p>Use a period as the decimal separator and a plain hyphen for negative numbers in CSV. Use positive numeric amounts for sample-level or control and treatment data. Keep zeros and missing values documented; correct invalid or missing entries using the underlying measurements.</p>
+          <p>Use supported lipid shorthand at the measured structural level, for example <code>PC 34:1</code>. Public Upload compares with the complete experimental atlas. Use supported shorthand at the measured resolution; unsupported or ambiguous annotations are reported. Local LCM uses Goslin and reports rejected or ambiguous names and excluded rows.</p>
+        </details>
+        <details id="local-run"><summary>Run locally with a web interface, CLI, or R</summary>
+          <p>Install the LCM wheel in Python 3.13, then place the example reference and manifest in your working directory. The software package is available to reviewers.</p>
+          <pre><code>python3.13 -m venv .venv
+.venv/bin/python -m pip install ./YOUR_LCM_PACKAGE.whl
+.venv/bin/lcm --library open_example_atlas.json.gz \
+  --library-manifest open_example_manifest.json \
+  --input input.csv --options lcm-options.json --output results</code></pre>
+          <p>Check names, values, and input columns before submitting an analysis:</p>
+          <pre><code>.venv/bin/python -m lipidomic_connectivity --check-input \
+  --input input.csv --options lcm-options.json --output validation</code></pre>
+          <p>Review <code>input_validation.json</code> and <code>mapping.csv</code> in the validation folder.</p>
+          <pre><code>.venv/bin/lcm-web --library open_example_atlas.json.gz \
+  --library-manifest open_example_manifest.json \
+  --host 127.0.0.1 --port 8517</code></pre>
+          <p>Open <a href="http://127.0.0.1:8517/">the installed local web interface</a>, or configure the R wrapper with the same Python executable and reference.</p>
+          <pre><code>library(LipidConnectivityMap)
+lcm_configure(".venv/bin/python", "open_example_atlas.json.gz",
+              "open_example_manifest.json")
+x &lt;- lcm_example("log2FC")
+check &lt;- lcm_validate(x$data, settings = x$settings$options)
+result &lt;- lcm_connect(x$data, settings = x$settings$options)</code></pre>
+          <p>See <code>?lcm_validate</code> and <code>?lcm_connect</code> for the R package help.</p>
+          <p>For an authorized atlas copy, point <code>--library</code> and <code>--library-manifest</code> to its matching files. See <a href="#datasets">Datasets</a> for source records. When the local Analysis workspace is enabled, open <a href="http://127.0.0.1:8517/analysis/#explore">Explore database</a> on the same Mac.</p>
+        </details>
+        <details id="interpret"><summary>Interpret a result</summary>
+          <p>Cosine similarity compares vectors of log₂ fold changes on a shared set of features. A positive score indicates that the response patterns tend to align. A negative score indicates an opposing pattern. A score of 0 indicates no alignment under this metric.</p>
+          <p>Check the number and identity of the shared features before interpreting a rank. LCM reports <strong>Unscored</strong> when a comparison lacks eligible features or a nonzero response vector. The public tissue example compares one mouse target within one study.</p>
+          <p>Amount plots use geometric means. Percentage plots average the per-sample share of the displayed pool on a molar basis. Control and treatment are shown for both the query and the reference.</p>
+        <p>Abundance change uses responses in measured amounts. Full-panel Percentage (%) compares changes in proportions of each original profile's complete supported pool. Shared-panel Percentage (%) compares changes in proportions of each pair's common panel. For lipid species, classes and sum composition the original pool uses eligible parent-species quantities; individual acyl-chain analysis uses explicitly supported acyl pools. Composition modes require supported molar quantities and original sample groups. Class-by-chain scores give each represented class equal total weight.</p>
+          </details>
+        <details id="downloads"><summary>Download example data</summary>
+          <ul class="downloads"><li><a href="example_query.csv" download>Query CSV</a></li><li><a href="example_options.json" download>Example settings</a></li><li><a href="s1_target_summary.csv" download="lipid-species-target-summary.csv">Lipid species summary CSV</a></li><li><a href="results.json" download>Tissue similarity scores (JSON)</a></li><li><a href="open_example_atlas.json.gz" download>Example reference atlas</a></li><li><a href="open_example_manifest.json" download>Reference manifest</a></li></ul>
+          <p>Oh et al., Mendeley Data v1. <a href="https://doi.org/10.17632/f9zyrzcfpd.1">Original dataset</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="ATTRIBUTION.md">Attribution and changes</a></p>
+        </details>
+        <details id="terminology"><summary>Lipid terminology and reporting</summary>
+          <dl class="glossary">
+            <dt>Lipid species (sum composition)</dt><dd><code>PC 34:1</code> reports the class, total carbon number, and the reported Double Bond Number at the reported structural level.</dd>
+            <dt>Lipid molecular species</dt><dd><code>PC 16:0_18:1</code> identifies the component chains. An underscore leaves their positions on glycerol unresolved.</dd>
+            <dt>Lipid-bound acyl chain</dt><dd>An acyl moiety assigned to a measured lipid. In this sphingolipid dataset, chain displays use the annotated N-acyl chain. The sphingoid base is a separate structural moiety.</dd>
+            <dt>Log₂ fold change</dt><dd>The mean log₂ amount in the treatment group minus the mean log₂ amount in its control group, equivalent to the log₂ ratio of geometric means.</dd>
+          </dl>
+          <ul class="downloads">
+            <li><a href="https://lipidmaps.org/lipid_nomenclature/rules/hierarchy">LIPID MAPS shorthand nomenclature</a></li>
+            <li><a href="https://doi.org/10.1016/j.jlr.2024.100621">Lipidomics Minimal Reporting Checklist</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="help" data-page hidden aria-labelledby="help-title">
+    <div class="section-head"><div><h2 id="help-title">Frequently Asked Questions</h2></div><label class="faq-search"><span class="visually-hidden">Search questions</span><input id="faq-search" type="search" placeholder="Search questions"></label></div>
+    <div class="panel faq-list">
+      <details><summary>Where is my CSV processed?</summary><p>The Upload page states the active processing location before you choose Analyze CSV. Browser analysis keeps the CSV on your device. Server analysis sends the CSV and chosen settings to the configured LCM service, processes them in memory, and returns results without application-level file storage or result history. Hosting providers can retain routine access metadata; do not upload identifying or sensitive information. Local server analysis uses the service on your computer.</p><p>Uploads use the selected Standard205, Strict169 or Exploratory353 S1 layer;other fingerprints use their own actual membership. Atlas browsing retains480 profiles. Missing reference support remains Unscored. Server processing does not add source measurements or change the scientific thresholds. Selected profile comparisons are calculated on request;historical manuscript benchmark outcomes remain frozen.</p></details>
+      <details><summary>Why did some CSV rows fail validation?</summary><p>Check the reported lines for missing lipid annotations or invalid numeric values. Control and treatment values must be positive for a log₂ fold change.</p></details>
+      <details><summary>Does CSV validation confirm lipid identification?</summary><p>CSV validation checks the file structure and values. The local software standardizes lipid shorthand and flags ambiguous annotations. Identification confidence comes from the underlying analytical evidence.</p></details>
+      <details><summary>When can I select Full-panel Percentage (%)?</summary><p>Each side needs its own complete eligible measured pool. When only the query or reference has this information, Full-panel Percentage (%) displays that side and marks the other side NA. A response-only profile cannot supply percentages. Plot availability does not establish a composition-based similarity: scoring that mode still requires usable data on both sides.</p></details>
+      <details><summary>Why is there a similarity score when Amount is unavailable?</summary><p>A reference may contain lipid response values without separate control and experimental quantities. A response-based comparison can still be scored when enough shared lipid responses are available. Missing amounts are marked NA in the table and omitted from the chart; they are not zeros and cannot be reconstructed from fold changes.</p></details>
+      <details><summary>Why does a comparison say Unscored?</summary><p>Check whether the two profiles share enough eligible features and have a nonzero response vector. The lipid species fingerprint requires at least 15 shared lipid species. See the <a href="#fingerprints">Fingerprint Guide</a> for other thresholds.</p></details>
+      <details><summary>Why does bone marrow have a score of +1?</summary><p>It is the query tissue. Its self-comparison is shown for reference and omitted from the tissue ranking.</p></details>
+      <details><summary>Why is a study missing from Explore database?</summary><p>The study selector lists studies with at least one finite comparison for the current fingerprint, grouping and similarity mode. A study may become available under a different setting. The complete source catalogue remains in <a href="#datasets">Datasets</a>; no research records or benchmark results are removed.</p></details>
+      <details><summary>Can I explore the complete atlas online?</summary><p>Choose a study and a perturbation group in <a href="#explore">Explore database</a>, to view precomputed comparisons with the other 215 experimental profiles. The results include same-study and cross-study comparisons. The complete ranking identifies profiles with insufficient measurement support.</p></details>
+      <details><summary>How do I run or reproduce the example?</summary><p>Download its query, settings, reference and manifest. Follow the <a href="#local-run">local execution guide</a> with the LCM runtime.</p></details>
+    </div>
+    <p id="faq-empty" class="status" hidden>No matching questions.</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner"><span><strong>LCM</strong> · Lipidomic Connectivity Map</span><nav aria-label="Footer"><a href="#docs">Documentation</a><a href="#help">FAQ</a><a href="ATTRIBUTION.md">Data attribution</a></nav></div>
+</footer>
+<dialog id="context-help" aria-labelledby="context-help-title">
+  <div class="help-header">
+    <h2 id="context-help-title"></h2>
+    <form method="dialog"><button class="help-close" aria-label="Close help" autofocus>×</button></form>
+  </div>
+  <div id="context-help-body" class="help-body"></div>
+</dialog>
+<template id="help-input" data-title="Input formats">
+  <p><strong>Log₂ fold change</strong> uses one signed response per lipid. <strong>Control and treatment values</strong> uses one positive value for each group. <strong>Sample-level measurements</strong> uses one column per sample, so you can assign the groups in the browser.</p>
+  <p>Use LIPID MAPS shorthand at the level supported by your measurement. <a href="#input-guide">See the required CSV columns.</a></p>
+</template>
+<template id="help-quantification" data-title="Quantification and normalization">
+  <p><strong>Molar amount</strong> reports a measured amount, sometimes normalized to protein, DNA, or tissue mass. <strong>Molar composition</strong> reports the proportion of the measured pool on a molar basis. <strong>Relative signal intensity</strong> reports instrument response in the source's units.</p>
+  <p>Choose the normalization used by the source. For example, report pmol per mg of dry tissue under <strong>Molar amount</strong> and <strong>Dry tissue mass</strong>. Lipid pools require a measurement scale that supports summation across their constituent lipids.</p>
+</template>
+<template id="help-study" data-title="Mouse Cers2 measurements">
+  <p>The default dataset contains lipidomic measurements from one study of wild-type and <i>Cers2</i> knockout mice. Bone marrow is the query tissue. The mouse gene symbol <i>Cers2</i> follows MGI nomenclature.</p>
+  <p>Lipid species scores reproduce the recorded tissue scores. Other views show exploratory within-study similarities.</p>
+  <p><a href="https://data.mendeley.com/datasets/f9zyrzcfpd/1">Oh et al., source dataset (CC BY 4.0)</a> · <a href="https://www.informatics.jax.org/marker/MGI:1924143"><i>Cers2</i> in MGI</a></p>
+</template>
+<template id="help-resolution" data-title="Structural resolution of lipid annotations">
+  <p>At <strong>lipid species</strong> level, <code>PC 34:1</code> gives total carbon number and the reported Double Bond Number. At <strong>molecular species</strong> level, <code>PC 16:0_18:1</code> also identifies the chain compositions.</p>
+  <p>Lipid species pool measurements only when their annotations and quantitative scale allow it. Molecular-species comparisons retain separately reported chain compositions. <a href="#terminology">Read the terminology guide.</a></p>
+</template>
+<template id="help-acyl-scope" data-title="Acyl chains and lipid classes">
+  <p><strong>Pool across classes</strong> sums a chain such as <code>16:0</code> across the eligible measured lipids before calculating its fold change.</p>
+  <p><strong>Compare by class</strong> keeps chains such as Cer-bound <code>16:0</code> and SM-bound <code>16:0</code> as distinct scoring features. Select <strong>All classes</strong> for a class-balanced score or pick one class to rank on that class alone.</p>
+  <p>Chain-level analysis requires an explicit acyl-chain annotation. In the mouse sphingolipid example, this is the N-acyl chain.</p>
+</template>
+<template id="help-acyl-grouping" data-title="Acyl-chain grouping and plot values">
+  <dl>
+    <dt>Chain composition</dt><dd>Each pair of Chain length and Double Bond Number is a separate feature. For example, <code>18:0</code> and <code>18:1</code> are separate.</dd>
+    <dt>Chain length</dt><dd>Group by the number of carbon atoms in each acyl chain. <code>18:0</code> and <code>18:1</code> both contribute to C18.</dd>
+    <dt>Double Bond Number</dt><dd>Group by the second number in the reported acyl-chain annotation. <code>16:1</code> and <code>18:1</code> both count toward Double Bond Number 1. These annotations do not specify double-bond positions or geometry.</dd>
+  </dl>
+  <p>LCM sums eligible chains within each group before computing the log₂ fold change. Changing the grouping or the scoring class recalculates the ranking. Plot values change the display.</p>
+  <p><a href="#interpret">See how scores and plots are calculated.</a></p>
+</template>
+<template id="help-plot" data-title="Amount, Percentage, and Log₂ Fold Change">
+  <p><strong>Amount</strong> displays the geometric mean for each group. <strong>Percentage</strong> displays the mean sample-level mole fraction on a 0–100% scale. The denominator is the eligible shared pool. In a class-specific view, the denominator is that class's measured pool.</p>
+  <p>Outlined bars show the control group. Filled bars show the treatment group. For the <i>Cers2</i> study these groups are wild type (WT) and knockout (KO).</p>
+  <p><strong>Log₂ fold change</strong> shows change relative to the control. Rankings use log₂ fold changes in amount. The plot format can be changed independently.</p>
+</template>
+<template id="help-ranking" data-title="Cosine similarity and shared features">
+  <p>The score ranges from −1 to +1 and reflects how the query and reference fold-change vectors align. Interpret the score together with the shared features and the number of profiles eligible for ranking.</p>
+  <p><strong>Unscored</strong> means the comparison fails its support or response criteria. Exploratory views can use smaller or different panels. The reported similarity is a measure of concordance between response profiles.</p>
+  <p><a href="#fingerprints">Review the minimum shared features.</a></p>
+</template>
+<template id="help-heatmap" data-title="Reading the acyl-chain heatmap">
+  <p>Each cell shows the query's log₂ fold change for that class and acyl-chain group on the panel shared with the selected reference. Teal indicates an increase, rose indicates a decrease, and a dash marks an unavailable feature.</p>
+  <p>Use the bar chart and measurement table to compare the query with its reference.</p>
+</template>
+<template id="help-dataset-access" data-title="Atlas sources and interactive data">
+  <p>The index lists the source families recorded for the atlas. Counts refer to experimental perturbation profiles, including profiles that come from the same study. The separate disease-only source has no experimental profiles.</p>
+  <p><strong>Explore study</strong> opens the study record and available comparisons. <strong>Original source</strong> opens a journal or repository record. Use an authorized reference and its manifest in local LCM to query measurements that are available to you.</p>
+</template>
+<template id="help-thresholds" data-title="Minimum shared features">
+  <p>These are LCM scoring rules. The minimum refers to the feature type used by that fingerprint, such as shared lipid species, acyl chains, or class-by-chain features.</p>
+  <p>The archived fingerprint benchmark retains its original thresholds. Chain composition uses its own explicitly shown support rules. Grouped Chain composition comparisons require five shared joint-composition coordinates, or three shared Chain length / Double Bond Number groups. These are exploratory support rules, not validated accuracy thresholds.</p>
+</template>
+<template id="help-chain-composition" data-title="Chain composition">
+  <p><strong>Sum composition</strong> retains the total reported carbon and Double Bond Number. TG 54:0 is a valid sum-composition coordinate; its individual chains are unknown. For a phospholipid such as PC 34:1, 34 is the total across its reported chains. Sphingolipid totals include the sphingoid base: Cer 18:1;O2/16:0 contributes total 34:1, not 16:0.</p>
+  <p><strong>Individual acyl chains</strong> requires explicit chain assignments. PC 16:0_18:1 contributes one 16:0 and one 18:1 chain. PC 34:1 alone cannot supply either individual chain. Sphingolipids contribute supported N-acyl assignments; the sphingoid base is not counted as a fatty-acyl chain. Cer 18:1;O2/16:0 therefore contributes only the 16:0 acyl chain. Cer 34:1;O2 alone has no resolved acyl chain and cannot be used here. Single-chain lysolipids and CE can supply their assigned acyl chain. Free FA and partial-chain ether assignments are excluded from this lipid-bound acyl view, consistently with the atlas adapter.</p>
+  <p><strong>Group by</strong> retains joint composition, sums amounts with the same Chain length, or sums amounts with the same Double Bond Number. Sum-composition groups refer to totals; individual-chain groups refer to one resolved chain.</p>
+  <p><strong>Pool across classes</strong> combines compatible coordinates; joint Chain composition retains separate chain counts, linkage types, oxygen counts and sphingolipid totals. Chain length and Double Bond Number instead combine all supported lipids with the same selected numeric value, without these structural subdivisions. <strong>Compare by class</strong> retains class × composition coordinates and gives each class equal total weight. One overall score is calculated from these coordinates; no separate per-class minimum is imposed.</p>
+  <p>Amounts are aggregated within each sample before any percentage or response is calculated. Full-panel Percentage (%) uses all supported coordinates at the selected composition level. Shared-panel Percentage (%) uses the matched coordinates of the selected pair. Both compare experimental-versus-control log₂ changes, rather than treatment percentages alone. Selecting a chart class filters the display only.</p>
+  <p>The ranking, feature plot and table update together when composition level, class handling, grouping or similarity mode changes. These optional comparisons are exploratory and are not the manuscript's frozen benchmark.</p>
+</template>
+<template id="help-percentage-calculation" data-title="Percentage denominators and scoring">
+  <p><strong>Full-panel Percentage (%)</strong> uses each profile's original supported pool. <strong>Shared-panel Percentage (%)</strong> uses the common panel of the selected pair. Counts describe coordinates, not independent samples. Filtering the chart to a lipid class keeps the denominator unchanged.</p>
+  <p>Scoring uses the experimental-minus-control difference of mean log₂ percentages. Ctrl and Exp percentages in the plot are arithmetic means of per-sample percentages; dividing those displayed group means can give a different response.</p>
+  <p>Uploaded queries are compared with eligible profiles in the selected frozen480 reference layer. Percentage scoring requires compatible molar quantities. Shared-panel Percentage and class pooling also require an exact reference-panel summary; an unsupported new panel is reported as unscored rather than approximated.</p>
+</template>
+<template id="help-measurement-display" data-title="Amounts, percentages and missing values">
+  <p>Similarity can use published log₂ responses even when control and experimental amounts are unavailable. Missing measurements are NA, not zero; they are never reconstructed from a response value.</p>
+  <p>Amount shows geometric group means in the reported units. Query and reference use separate axes when their scales differ. Raw and Log₁₀ retain the same Query Ctrl/Exp and Reference Ctrl/Exp bars. Log₁₀ bars start at the labelled positive lower bound, not zero, and include values below one. Each profile retains its own axis and source units. Tick labels and numerical tables retain the original amounts. Zero and negative values cannot be placed on a logarithmic axis and are explicitly marked.</p>
+</template>
+<template id="help-comparison-scope" data-title="Reference scope and scoring">
+  <p>Explore database excludes the selected profile itself and retains other profiles from the same study, identified in the results. Manuscript cross-study benchmarks use their separately defined exclusion rules.</p>
+  <p>Upload compares your query with eligible profiles in the selected frozen480 reference layer, including genetic and compound perturbations. An upload has no declared atlas identity, so a possible duplicate is not automatically excluded. A profile receives a score only when its quality eligibility, shared-feature support and required measurements are sufficient.</p>
+  <p>Scores are cosine similarities, not target probabilities. Shared panels can differ between candidates. Unsupported reference-panel summaries remain unscored.</p>
+</template>
+<script type="module" src="classic-bridge.mjs"></script></body>
+</html>

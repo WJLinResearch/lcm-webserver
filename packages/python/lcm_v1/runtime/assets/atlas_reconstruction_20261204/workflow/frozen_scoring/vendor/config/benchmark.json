@@ -1,0 +1,19 @@
+{
+  "version": "sprint-v1-fixed",
+  "status": "Fixed before new-source retrieval outcomes; existing two sources remain development",
+  "minimum_shared_lipids": 15,
+  "minimum_lipids_per_class": 3,
+  "minimum_classes_M2": 2,
+  "minimum_lipids_regression": 6,
+  "maximum_design_condition_number": 30,
+  "minimum_classes_M3": 2,
+  "M4_weights": {"M1": 0.3333333333333333, "M2": 0.3333333333333333, "M3": 0.3333333333333333},
+  "M4_missing_view_policy": "abstain if any required view unavailable",
+  "positive_definition": "exact verified target identity; different genes remain negatives",
+  "tie_policy": "average rank; report fractional rank and abstentions",
+  "mask_keep_fractions": [1.0, 0.8, 0.6, 0.4, 0.2],
+  "mask_repetitions": 20,
+  "random_seed": 20261130,
+  "bootstrap_unit": "target within source pair, exploratory; only two initial sources so source-population CI unavailable",
+  "forbidden": ["LipidFun-derived data", "zero filling unmeasured lipids", "post-hoc positive relabeling", "training on unseen retrieval outcomes"]
+}

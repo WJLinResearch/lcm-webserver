@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "lcm-research"
+version = "1.0.0rc3"
+description = "Lipidomic perturbation signature matching and reference atlas exploration"
+authors = [{name = "Wen-Jen Lin", email = "n173072@mail.hosp.ncku.edu.tw"}]
+license = {text = "MIT; see repository LICENSE_SCOPE.md for data and dependency exclusions"}
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "pygoslin", "flask", "scikit-learn", "matplotlib", "networkx", "openpyxl", "requests", "gunicorn"]
+[tool.setuptools.packages.find]
+include = ["lcm_v1*"]
+[tool.setuptools.package-data]
+lcm_v1 = ["*.json", "*.csv", "runtime/assets/**/*"]
+
+[tool.setuptools.exclude-package-data]
+"*" = ["**/__pycache__/*", "**/*.pyc", "**/*.pyo"]

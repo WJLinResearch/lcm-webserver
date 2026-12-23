@@ -1,0 +1,16 @@
+{
+  "scope": "Complete class and fatty-acid-related balances using existing public sample matrices; retain historical species reaction and quality audit",
+  "sources": ["spiegel_2022", "neural_nsc_2026", "glia_cers2_2023"],
+  "reference": "33 individual Spiegel clones,23 genes; gene score is fixed mean clone similarity; no maximum over extra clones",
+  "query": "10 NSC contrasts and1 Glia contrast; ELOVL5Young, ELOVL5Old,CERS2brain have eligible positives; other8 NSC queries remain explicit open-set queries",
+  "matching": "Matched sum-composition panel for species/class; matched explicitly resolved molecular-chain panel for fattyacyl. Query panel intersect complete reference core acrossall33clones; identical panel for all candidates. Native-source full-panel comparison is a separately labeled sensitivity.",
+  "sample_effect": "mean sample logquantity KO minus mean sample logquantity control; ratio features transformed within sample before effects; n3Spiegel,4pairedNSCdonors,6control7KOGlia; no imputation,pseudocount or significance filtering",
+  "class": "sum measured positive complete-parent quantities for each class over the fixed panel; at least2species/class; 7 reaction templates from first prototype; no totalclass inferred from mean logFC",
+  "FA": "derive bound-acyl equivalents only from explicit nonoxidized esterified acyl chains, preserving multiplicity; include ceramide N-acyl only if explicit, never sphingoidbase; no splitting sumcomposition. Pooled and carrier-specific balances use observed+2C/sameDB and sameC/+1DB. These are remodeling proxies,not measuredfreeFA/acylCoA reactions or flux.",
+  "models": ["species_log_response", "class_log_response", "class_reaction_logratio", "bound_acyl_log_response", "bound_acyl_reaction_logratio", "carrier_acyl_reaction_logratio"],
+  "minimum_features": {"species_log_response":15,"class_log_response":3,"class_reaction_logratio":3,"bound_acyl_log_response":6,"bound_acyl_reaction_logratio":6,"carrier_acyl_reaction_logratio":10},
+  "weights": "cosine on signed effects; carrier reaction families equal total weight; no effect fitting or bandwidth/weight optimization",
+  "uncertainty": "Sample SE preserves covariance via within-sample logratios; NSC donor differences paired. Same-target3queries,2targets and2querysources too small for generalizable source confidence intervals. All sources development.",
+  "LipoGrid_extensions": "17query143candidate summary-only sensitivity: class geometric-response balances and lysophospholipid single-chain remodeling ratios,clearly distinguished from sample-level class concentration and freeFA ratios",
+  "reproducibility": "Each Spiegel clone9disjoint1vs2KO/control splits; summarizeonceperclone; no sharedcontrol between splitarms; overlappingallocationsnotindependentstudies"
+}
