@@ -1,3 +1,4 @@
+import {qcLabel,qcText,qcTree} from './qc-display.mjs';
 import {liveChainView,compareLiveChain,readChainAnnotation} from './chain-comparison.mjs?v=cloud-run-v1';
 import {csvResponses} from './upload-input.mjs?v=cloud-run-v1';
 import {comparisonTitle, comparisonLabel, comparisonTarget, profileDetails} from './dataset-metadata.mjs?v=cloud-run-v1';
@@ -648,7 +649,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
     const scored = results.filter(row => row.score !== null && !row.self).length;
     const issues = id('query-issues');
     const warnings = [...(validation?.warnings??[]),...(apiWarnings??[])];
-    if(query_QC)warnings.push('Query biological QC: '+query_QC.status+';signal evidence: '+query_QC.signal_tier+'. '+query_QC.reason);
+    if(query_QC)warnings.push('Query biological QC: '+qcLabel(query_QC.status)+';signal evidence: '+query_QC.signal_tier+'. '+qcText(query_QC.reason));
     if (repeats) warnings.push(repeats + ' duplicate annotation(s) excluded. Use one row per lipid species.');
     if (unmatched.length) warnings.push(unmatched.length + (isChain()?' annotation(s) cannot provide the selected chain-composition features. Check structural resolution and supported shorthand. Examples: ':' annotation(s) are unsupported by this structural view. Check spelling and structural level. Examples: ') + unmatched.slice(0, 5).join(', ') + '.');
     const longest = Math.max(0, ...results.map(row => row.shared_features||0));

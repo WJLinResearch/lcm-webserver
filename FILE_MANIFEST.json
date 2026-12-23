@@ -6,13 +6,13 @@
   },
   {
     "path": "CITATION.cff",
-    "bytes": 349,
-    "sha256": "a32e95483c97897585b23480d8487eb84187a637697b8b2269ba25c0dbacedaf"
+    "bytes": 457,
+    "sha256": "b45ae94b4c3741d7f9e281e64368cb73a95853c18c9afd8f2d060173b981fd9b"
   },
   {
     "path": "DEPLOYED_VERSION.json",
-    "bytes": 1045,
-    "sha256": "a1786f6c5eb8c51fd407fc15a4ccfa6a74e7dff13771fc4ccfae2d9707f3e1c6"
+    "bytes": 1092,
+    "sha256": "1ea74fbdba124704dfb81c29194a8af911aa8b01fab7aeea802c55c2a3e487c5"
   },
   {
     "path": "LICENSE",
@@ -26,8 +26,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 5082,
-    "sha256": "c556fc29c99ef97908be05b15567c7cac0ddc3e35658f9b8915ac01769cc9b0c"
+    "bytes": 5554,
+    "sha256": "a35443f3c278531621a86b1d00bec17a57e8cd1833057630dcbb017a2573cac2"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
@@ -471,8 +471,8 @@
   },
   {
     "path": "software/api.py",
-    "bytes": 7196,
-    "sha256": "efe56fb4f8106b2c9928762e076b6ff23a1832b355bf59fbacf0db7e7e92d106"
+    "bytes": 7213,
+    "sha256": "a66c8150494f46cec4a131838f0ed247b7f73b0b5c28ec424e2117b4767ced11"
   },
   {
     "path": "software/catalog_bootstrap.py",
@@ -506,8 +506,8 @@
   },
   {
     "path": "software/classic/analysis.mjs",
-    "bytes": 63667,
-    "sha256": "387fa89f16e2929076ce93e74a091807d77a77714969f2693ccdb04afe8598ea"
+    "bytes": 63740,
+    "sha256": "175103105cf26852345d389b7e1eddbaa6e57a1ad85297851c3588e46ab08350"
   },
   {
     "path": "software/classic/app.js",
@@ -560,14 +560,19 @@
     "sha256": "94bc3e52f9b8d2e0f80a54e1863ef7b9ab6eaf04fc7c188aeab71f509b252c95"
   },
   {
+    "path": "software/classic/qc-display.mjs",
+    "bytes": 774,
+    "sha256": "61a475eb7294d1eea000887870ab3dd14eeac78bd272f76684a5c011f6fcc03d"
+  },
+  {
     "path": "software/classic/quantity_template.csv",
     "bytes": 52,
     "sha256": "762d156c0b849a1f4d703f73b2d537d3b22ee132ef54ff212a1560ba25739402"
   },
   {
     "path": "software/classic/results-explorer.mjs",
-    "bytes": 8533,
-    "sha256": "1032ebde0bad6ce6ac08d3712d98e498f6bacffbdf419237564eb2ed39b6f4b9"
+    "bytes": 8602,
+    "sha256": "9bc091b5f38e390b7e66bad8a9142fc0c587b8721b62010b9584583824155222"
   },
   {
     "path": "software/classic/s1_target_summary.csv",
@@ -686,8 +691,8 @@
   },
   {
     "path": "software/web/advanced.mjs",
-    "bytes": 15417,
-    "sha256": "d33074b7b14658187bd3ec071ab970a6a15899d54ee5d989a0298156a610b8d0"
+    "bytes": 15608,
+    "sha256": "2aa1c5f570949be1a4a7271322e26aef9d195a946dbacf6d68969774430dfc3d"
   },
   {
     "path": "software/web/analysis.mjs",
@@ -731,8 +736,8 @@
   },
   {
     "path": "software/web/index.html",
-    "bytes": 32256,
-    "sha256": "f2d69d77ee2289c78c2ec3bffffa15d859148f74390397f19d8ab043f9037e60"
+    "bytes": 32247,
+    "sha256": "d32aa7574e790e1e3769a6e840ccf529c020ec8d25e4dc85756f54b69d09e589"
   },
   {
     "path": "software/web/measured-comparison.mjs",
@@ -766,8 +771,8 @@
   },
   {
     "path": "software/web/nar_docs/TUTORIAL.html",
-    "bytes": 6659,
-    "sha256": "9f8c17109bced90709c279bd0555649999b7bcc14fb438eb33a6c9d82e0515b6"
+    "bytes": 7183,
+    "sha256": "3d82ae7d0f714b11ffae691ea5f88568ce90508f6e2c9032f00439559eece88b"
   },
   {
     "path": "software/web/nar_docs/python_example.py",
@@ -780,14 +785,19 @@
     "sha256": "1ddb4ffa1dd7440ad7fd40666b095ab397c10bd98e9df79af1414e31717a7bba"
   },
   {
+    "path": "software/web/qc-display.mjs",
+    "bytes": 774,
+    "sha256": "61a475eb7294d1eea000887870ab3dd14eeac78bd272f76684a5c011f6fcc03d"
+  },
+  {
     "path": "software/web/release.css",
     "bytes": 5610,
     "sha256": "31bde809ca8a0f88c333a14b72fc2b76837c04a9b9bed84ba16f2d88a7340b08"
   },
   {
     "path": "software/web/release.mjs",
-    "bytes": 33946,
-    "sha256": "4608fdf55943868bdda25e489fa8caad8301579f852cd4d11d32645d25a46c99"
+    "bytes": 34356,
+    "sha256": "cf8698addd3650bbd343ce30853fab61bd9a15583289c2f354610b44e0d84355"
   },
   {
     "path": "software/web/results-explorer.mjs",
@@ -811,7 +821,7 @@
   },
   {
     "path": "software/web/usability.mjs",
-    "bytes": 32068,
-    "sha256": "aa84eb3a6f98633b3545fa8f33ee6e6ed743b2c570fc990ee2a6aa1d8518c0be"
+    "bytes": 32128,
+    "sha256": "bba174ce3089630fb2784b79247474cdd92870a7470fec491c1668501db438be"
   }
 ]

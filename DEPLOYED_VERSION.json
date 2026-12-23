@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-23T23:00:56.979978+08:00",
-  "baseline_revision": "lcm-analysis-00009-2k9",
-  "revision": "lcm-analysis-00010-88r",
-  "image": "asia-east1-docker.pkg.dev/dauntless-bay-473301-q3/lcm-images/lcm-analysis@sha256:5692a4b0738fea71771994002df48ce8110fd7b463b55072f955dae526255b52",
+  "date": "2026-12-23T23:51:24.578824+08:00",
+  "baseline_revision": "lcm-analysis-00010-88r",
+  "revision": "lcm-analysis-00011-pr7",
+  "image": "asia-east1-docker.pkg.dev/dauntless-bay-473301-q3/lcm-images/lcm-analysis@sha256:a0593fe061f4c5a6b15e7b3b4d326ae7226ea6740dfcbc036b0a7dfaad8a1151",
   "service": "lcm-analysis",
   "url": "https://lcm-analysis-219891166919.asia-east1.run.app",
   "settings_unchanged": true,
@@ -10,9 +10,11 @@
   "science_version": "1.0.0rc3",
   "scientific_engine_changed": false,
   "modified_existing_files": [
+    "software/api.py",
     "software/classic/analysis.mjs",
     "software/classic/app.js",
     "software/classic/classic-bridge.mjs",
+    "software/classic/results-explorer.mjs",
     "software/nar_compliance.py",
     "software/web/advanced.mjs",
     "software/web/index.html",
@@ -21,5 +23,5 @@
     "software/web/usability.css",
     "software/web/usability.mjs"
   ],
-  "scope": "Requested navigation/spacing, automatic full-profile comparison, CSV downloads, normal demo placement and approved MIT licence"
+  "scope": "QC display label QC not met; raw API values and scientific engine unchanged; static module allowlist only"
 }

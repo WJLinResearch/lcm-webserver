@@ -33,3 +33,7 @@ For the production Docker build, obtain the hash-locked wheels into `deployment/
 Copyright (c) 2026 Wen-Jen Lin. Author-owned software is licensed under MIT; read `LICENSE` and `LICENSE_SCOPE.md`. Third-party dependencies and source datasets retain their own licences and attribution. The directory named `vendor` holds bundled frozen LCM workflow modules, not a claim that external libraries or source datasets are MIT. Standard external libraries are dependencies and are not bundled here. AI-assisted software and documentation were prepared with ChatGPT/Codex; scientific responsibility rests with the human author.
 
 Wen-Jen Lin, Education Center, National Cheng Kung University Hospital, College of Medicine, National Cheng Kung University, Tainan, Taiwan. Contact: n173072@mail.hosp.ncku.edu.tw. Manuscript in preparation; no DOI is assigned. Do not infer institutional endorsement or an independently validated predictor.
+
+## Web refinement 2
+
+This source snapshot accompanies production revision lcm-analysis-00011-pr7. Human-facing QC labels use “QC not met”; immutable API/status enums retain `failed`. Scientific version 1.0.0rc3, cohorts and numerical engine are unchanged. The source archive DOI is reserved as https://doi.org/10.5281/zenodo.25571744; its public availability must be verified from Zenodo. This software DOI does not provide or license the excluded numerical catalog.
