@@ -6,6 +6,8 @@ LCM: a web server for lipidomic perturbation signature matching and reference at
 
 LCM is a quality-aware perturbation reference atlas and interactive cross-study signature retrieval platform for biological hypothesis generation. The frozen scientific version is **1.0.0rc3**: Atlas480, Standard204, Strict179 and Exploratory353 for species-abundance matching. Counts vary by configuration. Similarity is not a probability or a clinical diagnosis.
 
+Operational UI release: `v1.0.0rc3-web1`; the scientific version remains `1.0.0rc3`. This refinement adds complete membership CSV and the real source-code link.
+
 ## Scope of this source release
 
 This independent repository contains author-owned source code for the Python engine, R/API clients, website, local/GCS durable jobs, Docker configuration and pinned dependencies. It contains no private Git history, credentials, user uploads, original sample matrices, controlled numeric catalog, or numerical tutorial payloads. QC, membership and frozen summary ledgers are author-generated outputs. Their source identifiers preserve provenance; they do not relicense source datasets.

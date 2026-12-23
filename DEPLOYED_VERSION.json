@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-23T22:45:23.081313+08:00",
-  "baseline_revision": "lcm-analysis-00008-lfn",
-  "revision": "lcm-analysis-00009-2k9",
-  "image": "asia-east1-docker.pkg.dev/dauntless-bay-473301-q3/lcm-images/lcm-analysis@sha256:a0fbfbdbc592c3827dacbfcc614bf181a2633f97f7af7153d804312c1c68b6b0",
+  "date": "2026-12-23T23:00:56.979978+08:00",
+  "baseline_revision": "lcm-analysis-00009-2k9",
+  "revision": "lcm-analysis-00010-88r",
+  "image": "asia-east1-docker.pkg.dev/dauntless-bay-473301-q3/lcm-images/lcm-analysis@sha256:5692a4b0738fea71771994002df48ce8110fd7b463b55072f955dae526255b52",
   "service": "lcm-analysis",
   "url": "https://lcm-analysis-219891166919.asia-east1.run.app",
   "settings_unchanged": true,

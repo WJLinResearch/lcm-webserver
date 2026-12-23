@@ -12,7 +12,7 @@
   {
     "path": "DEPLOYED_VERSION.json",
     "bytes": 1045,
-    "sha256": "dca4719bbbbb4241be64df5c21e8f9d6a3955082971a5bceb459b28dbeb66275"
+    "sha256": "a1786f6c5eb8c51fd407fc15a4ccfa6a74e7dff13771fc4ccfae2d9707f3e1c6"
   },
   {
     "path": "LICENSE",
@@ -26,8 +26,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 4920,
-    "sha256": "b9b4038555f90bb5f05436b21153998f650e965d15d14a287f7f2f35b5707021"
+    "bytes": 5082,
+    "sha256": "c556fc29c99ef97908be05b15567c7cac0ddc3e35658f9b8915ac01769cc9b0c"
   },
   {
     "path": "THIRD_PARTY_NOTICES.md",
@@ -621,8 +621,8 @@
   },
   {
     "path": "software/nar_compliance.py",
-    "bytes": 4488,
-    "sha256": "4283d39f360a9b537b46bd0ea9e4a7d2cdc0553e36d379d7b1fab98e7d8bac58"
+    "bytes": 4592,
+    "sha256": "f3c2b15d016cbb6924ef740611f043ef8c17a0a5c448c6bacf24c1fa885ac811"
   },
   {
     "path": "software/original_annotations.json",
@@ -731,8 +731,8 @@
   },
   {
     "path": "software/web/index.html",
-    "bytes": 32157,
-    "sha256": "658942f3402b2b4277321c8579bd40bfd356a6d6d88946740640938cd4fbaf2a"
+    "bytes": 32256,
+    "sha256": "f2d69d77ee2289c78c2ec3bffffa15d859148f74390397f19d8ab043f9037e60"
   },
   {
     "path": "software/web/measured-comparison.mjs",
@@ -786,8 +786,8 @@
   },
   {
     "path": "software/web/release.mjs",
-    "bytes": 33761,
-    "sha256": "bd2d7f314bbab8bb98ed0acfdfb0d8c3a52d6be8b0039797100e99488c49cdd1"
+    "bytes": 33946,
+    "sha256": "4608fdf55943868bdda25e489fa8caad8301579f852cd4d11d32645d25a46c99"
   },
   {
     "path": "software/web/results-explorer.mjs",
