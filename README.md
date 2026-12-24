@@ -6,7 +6,7 @@ LCM: a web server for lipidomic perturbation signature matching and reference at
 
 LCM is a quality-aware perturbation reference atlas and interactive cross-study signature retrieval platform for biological hypothesis generation. The frozen scientific version is **1.0.0rc3**: Atlas480, Standard204, Strict179 and Exploratory353 for species-abundance matching. Counts vary by configuration. Similarity is not a probability or a clinical diagnosis.
 
-Operational UI release: `v1.0.0rc3-web1`; the scientific version remains `1.0.0rc3`. This refinement adds complete membership CSV and the real source-code link.
+Operational UI release: `v1.0.0rc3-web4`; the scientific version remains `1.0.0rc3`. Earlier snapshots are described below.
 
 ## Scope of this source release
 
@@ -41,3 +41,12 @@ This source snapshot accompanies production revision lcm-analysis-00011-pr7. Hum
 ## Web refinement 3
 
 Production revision `lcm-analysis-00014-stc` uses a shared results interface for stored atlas profile comparisons and uploaded-signature matching. Ranking, response scatter/heatmap, signed lipid contributions and CSV/SVG/PNG exports share the same presentation; their original scoring units remain distinct. The homepage adds metadata-driven species donuts, perturbation bands and context tiles alongside overlapping lipid-class coverage bars. Scientific engine, membership, QC, cohorts and statistical results remain 1.0.0rc3. The previous Zenodo web2 source DOI remains an immutable prior snapshot; this web3 version is available from the matching GitHub tag. Numerical catalogs and tutorial inputs are excluded from this software release.
+
+
+## Web refinement 4
+
+Production revision `lcm-analysis-00021-tvf` nests Profile comparison and Similarity ranking under Browse profiles. Checkbox comparisons and heatmaps stay below the browse table; profile clicks open the ranking sub-tab. Ranking, Lipid values, and Names & sources are horizontal result tabs, with compact plots and complete CSV exports.
+
+Uploads accept CSV/TSV and an explicitly selected lipid column, with sample-group files and unambiguous query/reference selection. `/api/input-preflight` distinguishes accepted spellings, deterministic Goslin 2.2.5 equivalent-name conversions, valid but unsupported structures, missing quantities, and conflicting measurement pools. Analyze applies safe spelling conversions by default; users can download the original-name mapping. No AI or external naming service is used. No quantities are changed, missing values imputed, or conflicting pools silently summed. Optional pool exclusion requires explicit user action. The browser holds the pre-conversion mapping; download it and the prepared input to preserve provenance, because a reopened server job stores the submitted prepared input rather than this original-name map.
+
+This is an input/presentation update, not a change to the frozen retrieval engine or validation results. Standardization cannot add unsupported lipid classes or infer absent chemical structure. A source-only release is not the excluded numerical data archive. The existing Zenodo DOI remains the immutable web2 snapshot; web4 is identified by this GitHub tag and SHA-256 manifest.

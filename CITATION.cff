@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software release and the LCM manuscript when available."
 type: software
 title: "LCM: lipidomic perturbation signature matching and reference atlas exploration"
-version: "1.0.0rc3-web3"
+version: "1.0.0rc3-web4"
 authors:
   - family-names: Lin
     given-names: Wen-Jen

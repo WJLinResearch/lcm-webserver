@@ -82,5 +82,25 @@
     "HTTP_413": "Request >12 MiB",
     "HTTP_429": "Rate limit",
     "HTTP_500": "Generic error without raw input/traceback"
+  },
+  "input_preflight": {
+    "endpoint": "POST /api/input-preflight",
+    "request": {
+      "csv": "CSV string with lipid or lipid_name",
+      "options": {
+        "input_mode": "samples|log2FC|ratio",
+        "controls": "sample-column array for samples",
+        "treatments": "sample-column array for samples"
+      }
+    },
+    "response": [
+      "rows",
+      "name_counts",
+      "conflicts",
+      "eligible_before_pool_check",
+      "rows_in_conflicting_pools",
+      "normalization_applied"
+    ],
+    "note": "Diagnostics only; names and optional pool exclusions applied explicitly in web client; no scoring or numerical changes"
   }
 }

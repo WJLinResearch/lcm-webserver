@@ -1,7 +1,7 @@
 export const MAX_FILE_BYTES = 12 * 1024 * 1024;
 const numeric = /^[+-]?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?$/;
 
-export function readCsv(input) {
+export function readCsv(input, delimiter=',') {
   const text = input.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
   const records = [];
   let fields = [], value = '', line = 1, start = 1, quoted = false, closed = false;
@@ -34,7 +34,7 @@ export function readCsv(input) {
     if (char === '\n') {
       addRow();
       line++;
-    } else if (char === ',') {
+    } else if (char === delimiter) {
       addField();
     } else if (char === '"' && !value && !closed) {
       quoted = true;
@@ -121,3 +121,5 @@ export function writeCsv(rows) {
   };
   return rows.map(row => row.map(encode).join(',')).join('\n') + '\n';
 }
+
+export function readDelimited(input){const line=input.replace(/^\uFEFF/,'').split(/\r?\n/,1)[0];return readCsv(input,line.includes('\t')?'\t':',')}

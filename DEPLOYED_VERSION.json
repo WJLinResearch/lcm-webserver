@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-24T01:10:29.514105+08:00",
-  "baseline_revision": "lcm-analysis-00013-lsd",
-  "revision": "lcm-analysis-00014-stc",
-  "image": "asia-east1-docker.pkg.dev/dauntless-bay-473301-q3/lcm-images/lcm-analysis@sha256:25937ed588c2d3740ba63df6b064fc5a507d5edf060d0f7f53ccb1e5248c1b29",
+  "date": "2026-12-24T09:29:25.323311+08:00",
+  "baseline_revision": "lcm-analysis-00020-ctt",
+  "revision": "lcm-analysis-00021-tvf",
+  "image": "asia-east1-docker.pkg.dev/dauntless-bay-473301-q3/lcm-images/lcm-analysis@sha256:43230ff07e635ed6dbe6e03652da373b78e7af9ab7dc9abdd4bb62a05b28eccb",
   "url": "https://lcm-analysis-219891166919.asia-east1.run.app",
   "settings_unchanged": true,
   "iam_unchanged": true,
   "scientific_engine_changed": false,
-  "scope": "Shared result presentation and metadata-driven homepage charts"
+  "scope": "Explore nested tabs and horizontal result views; input column mapping, group CSV import, diagnostics and explicit conflicting-pool filter; frozen engine unchanged"
 }
