@@ -1,8 +1,8 @@
-# LCM release candidate 1.1.0-rc1
+# LCM 1.1.0
 
 LCM (Lipid Connectivity Map) matches lipidomic perturbation signatures with 480 Atlas profiles from 112 source families using 58 fingerprints. The 108 displayed Lipid classes include classes, subclasses and composition-defined headgroups.
 
-Scientific engine: `1.1.0.dev1+response1`. Website: `2026.12.27.49`. Python distribution: `1.1.0rc1`. R source package: `1.1.0` (Config/LCM/Release `1.1.0-rc1`). The R interface baseline is UI48 and is compatible with UI49; UI49 aligns downloads and release documentation without a scientific change.
+Scientific engine: `1.1.0.dev1+response1`. Website: `2026.12.27.49`. Python distribution: `1.1.0`. R source package: `1.1.0` (Config/LCM/Release `1.1.0`). The R interface metadata is aligned with UI49; the scientific engine and public function behavior are unchanged.
 
 Review: https://response1-review---lcm-analysis-5dgwzvrywq-de.a.run.app/?ui=20261227.49#home
 Canonical: https://lcm-analysis-219891166919.asia-east1.run.app/

@@ -8,5 +8,5 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 Imports: jsonlite, curl
 Config/LCM/Engine: 1.1.0.dev1+response1
-Config/LCM/Interface: 2026.12.27.48
-Config/LCM/Release: 1.1.0-rc1
+Config/LCM/Interface: 2026.12.27.49
+Config/LCM/Release: 1.1.0
