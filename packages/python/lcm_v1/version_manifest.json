@@ -1,20 +1,31 @@
 {
-  "version": "1.0.0rc3",
-  "atlas_sha256": "1d9cb67c9b217209e6c793a7ce0bcc955730ad1ba5f31cff1e27f97346f182a3",
+  "version": "1.1.0.dev1+response1",
+  "atlas_sha256": "9f521df162f12f78ebc96f37fb46f58ede3422a5e80db18389dbc073f8024242",
   "atlas_profiles": 480,
-  "formal_S1": 204,
-  "strict_S1": 179,
+  "formal_S1": 206,
+  "strict_S1": 180,
   "technical_S1": 353,
-  "configurations": 45,
+  "configurations": 58,
   "production_deployed": false,
-  "previous_candidate": "1.0.0rc2.post2",
-  "change_scope": "Evidence-audited historical/queryQC harmonization;23affectedconfigurationrecords only",
+  "previous_candidate": "1.1.0.dev0+observedsum1",
+  "change_scope": "Class/Chain Response, independent Chain/Response QC, fixed hierarchical RRF and legal Automatic selection; candidate only",
   "uploaded_query_signal_policy": "control_only_bootstrap_256_original_seed",
   "QC": {
-    "passed": 217,
-    "failed": 181,
-    "unknown": 82
+    "passed": 218,
+    "failed": 179,
+    "unknown": 83
   },
-  "reference_membership_sha256": "ba4d43a871111b330d0eec379293428ca58f0f97060c4a17ddeec6cbd40150e4",
-  "configuration_QC_sha256": "38edeaec90777a44cb21701c968d13a1e723b90da59f5a678c0533bc7df4fe85"
+  "reference_membership_sha256": "5e7018dd565c28ac1b96e705f48d2ba5dbd963a505753b9f7733946098c9790e",
+  "configuration_QC_sha256": "78c4cbb453f740de1ab5f2a2a7778e7ef318b9dbfe0ae53d44cd87c39d1d709f",
+  "parsing_candidate_status": "Targeted NA acceptance and local scientific validation PASS; formal fixed-cohort recomputation complete; production not deployed",
+  "pygoslin_version": "2.2.5",
+  "scientific_acceptance_gates_sha256": "6528a8b74a0d80a1f17d2ffa6d760c34f0b1d8a9c75596ef0c8ca352d3f9b08e",
+  "measurement_contract": "LCM-source-contract-observed60-1-observed-sum-1",
+  "accepted_preparation_pipeline": "lcm-input-pipeline-1.1.0-accepted-002",
+  "accepted_preparation_pipeline_digest": "6394f16c07c7be955bbb04862195eb6faa23771bf14c8c878183bbfa47f2091e",
+  "local_scientific_runtime_acceptance_sha256": "36c078e6c73dc1dc73ccfeeb9a6e3c8c227a7d80426c353597a69052acd9c753",
+  "reference_layers_sha256": "a81d0dced898b306f97b42f6ad87a255b306271d95a44286dd8a7760adf782d7",
+  "extension_status": "FINAL_SCIENCE_COMPLETE_WEBSITE_CANDIDATE_VALIDATED",
+  "extension_method_digest": "2aca9c710c2ab354e5acce9c50efad6e16310505cc50334a6f7f443ff92a4f4b",
+  "default_analysis": "S1|abundance"
 }

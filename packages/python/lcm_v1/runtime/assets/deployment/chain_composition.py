@@ -6,14 +6,18 @@ Three or five shared coordinates are exploratory display rules, not validated cu
 from collections import Counter, defaultdict
 import re
 import numpy as np
+from lcm_v1.runtime.observed_math import quantity_coverage,estimate
+from lcm_v1.runtime.expanded_names import CHAIN_COUNTS
+from lcm_v1.runtime.observed_sum import observed_sum,member_coverage
 
-VERSION = 'chain-composition-3'
+VERSION = 'chain-composition-3-observed-sum-1'
 CONFIGS = tuple(f'{level}-{scope}-{group}' for level in ('sum','individual')
                 for scope in ('pooled','class') for group in ('composition','length','bonds'))
 MODES = ('abundance','study','matched')
 COUNTS = {'PC':2,'PE':2,'PI':2,'PS':2,'PG':2,'PA':2,'DG':2,'TG':3,
           'LPC':1,'LPE':1,'LPI':1,'LPS':1,'LPG':1,'LPA':1,'CE':1,'FA':1}
 SPHINGO = {'Cer','HexCer','Hex2Cer','SM'}
+COUNTS.update(CHAIN_COUNTS)
 
 
 def minimum(config):
@@ -25,7 +29,11 @@ def sum_feature(parent, scope, group):
     p = lcm.properties(parent)
     cls = p.get('class')
     c, d = p.get('carbon'), p.get('db')
-    if c is None or d is None:
+    if not p.get('chain_count') and not p.get('sphingoid') and cls not in COUNTS and cls not in SPHINGO:
+        return None
+    if cls in COUNTS and COUNTS[cls]==0:
+        return None
+    if c is None or d is None or not np.isfinite(c) or not np.isfinite(d):
         return None
     value = f'{c}:{d}' if group == 'composition' else f'C{c}' if group == 'length' else f'Double Bond Number {d}'
     # Scalar grouping is deliberately by this scalar alone, optionally within class.
@@ -34,7 +42,7 @@ def sum_feature(parent, scope, group):
         return (cls+'|' if scope == 'class' else '')+value
     # Joint compositions retain structural namespaces. Ether totals include the
     # reported alkyl/alkenyl contribution, not inferred fatty-acyl assignments.
-    scaffold = 'Sphingolipid total' if cls in SPHINGO else f'{COUNTS[cls]}-chain total' if cls in COUNTS else cls+' total'
+    scaffold = 'Sphingolipid total' if cls in SPHINGO or p.get('sphingoid') else f'{COUNTS[cls]}-chain total' if cls in COUNTS else f"{p['chain_count']}-chain total" if p.get('chain_count') else cls+' total'
     if p.get('linkage'):
         scaffold += ' '+p['linkage']
     if p.get('oxygen'):
@@ -50,15 +58,16 @@ def build_view(profile, native, config):
     if not lcm.pool_ok(profile):
         return {'status':'molar_pool_unavailable'}
     amounts, members = {}, defaultdict(list)
+    contributors=defaultdict(list)
     if level == 'sum':
         for key, quantity in profile.get('parents',{}).items():
             feature = sum_feature(key,scope,group)
             if feature is None:
                 continue
             x = np.asarray(quantity,dtype=float)
-            if not np.isfinite(x).all() or np.any(x < 0):
+            if not quantity_coverage(x,profile)[0]:
                 continue
-            amounts[feature] = amounts.get(feature,0) + x
+            contributors[feature].append(x)
             members[feature].append(key)
     else:
         vector = native.get('A1')
@@ -73,17 +82,21 @@ def build_view(profile, native, config):
             c,d = map(int,match.groups())
             value = chain if group == 'composition' else f'C{c}' if group == 'length' else f'Double Bond Number {d}'
             feature = (cls+'|' if scope == 'class' else '')+value
-            amounts[feature] = amounts.get(feature,0)+source[:,position]
+            contributors[feature].append(source[:,position])
             members[feature].append(key)
+    amounts={k:observed_sum(v,axis=0) for k,v in contributors.items()}
+    audit={k:member_coverage(v,profile,members[k]) for k,v in contributors.items()}
     if not amounts:
         return {'status':'missing_measurement'}
     # Zero-only coordinates have no logarithmic response; they are never imputed.
-    full = np.sum(list(amounts.values()),axis=0)
-    amounts = {k:v for k,v in amounts.items() if np.all(v > 0)}
+    full = observed_sum(list(amounts.values()),axis=0)
+    full_coverage=member_coverage(list(amounts.values()),profile,list(amounts))
+    amounts = {k:v for k,v in amounts.items() if quantity_coverage(v,profile)[0]}
     if not amounts or np.any(full <= 0):
         return {'status':'nonpositive_pool'}
     return {'status':'eligible','amounts':amounts,'full':full,'nq':profile['nq'],
-            'members':dict(members),'full_count':len(members)}
+            'members':dict(members),'full_count':len(members),'member_coverage':audit,'denominator_coverage':full_coverage,
+            'observation_context':{k:profile[k] for k in ['nq','nc','qn','cn','paired','batch_q','batch_c','_missing_value_policy'] if k in profile}}
 
 
 def compare(left, right, config):
@@ -102,14 +115,16 @@ def compare(left, right, config):
         x = np.column_stack([view['amounts'][key] for key in keys])
         nq = view['nq']
         z = np.log2(x)
-        response = {'abundance':z[:nq].mean(axis=0)-z[nq:].mean(axis=0)}
+        context=view.get('observation_context') or dict(nq=nq,nc=len(x)-nq,paired=False)
+        response = {'abundance':estimate(z,context)[0]}
         percent = {}
-        for mode,pool in [('study',view['full']),('matched',x.sum(axis=1))]:
+        for mode,pool in [('study',view['full']),('matched',observed_sum(x,axis=1))]:
             shares = 100*x/pool[:,None]
             logshare = z-np.log2(pool[:,None])
-            response[mode] = logshare[:nq].mean(axis=0)-logshare[nq:].mean(axis=0)
-            percent[mode] = (shares[nq:].mean(axis=0), shares[:nq].mean(axis=0))
-        amounts = (np.exp2(z[nq:].mean(axis=0)),np.exp2(z[:nq].mean(axis=0)))
+            context=view.get('observation_context') or dict(nq=nq,nc=len(x)-nq,paired=False)
+            response[mode] = estimate(logshare,context)[0]
+            percent[mode] = (np.nanmean(shares[nq:],axis=0), np.nanmean(shares[:nq],axis=0))
+        amounts = (np.exp2(np.nanmean(z[nq:],axis=0)),np.exp2(np.nanmean(z[:nq],axis=0)))
         values.append((response,percent,amounts))
     fid = 'A1' if '-class-' in config else 'F1'
     for mode in MODES:

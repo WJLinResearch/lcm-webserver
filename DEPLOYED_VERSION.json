@@ -1,11 +1,8 @@
 {
-  "date": "2026-12-24T09:29:25.323311+08:00",
-  "baseline_revision": "lcm-analysis-00020-ctt",
-  "revision": "lcm-analysis-00021-tvf",
-  "image": "asia-east1-docker.pkg.dev/dauntless-bay-473301-q3/lcm-images/lcm-analysis@sha256:43230ff07e635ed6dbe6e03652da373b78e7af9ab7dc9abdd4bb62a05b28eccb",
-  "url": "https://lcm-analysis-219891166919.asia-east1.run.app",
-  "settings_unchanged": true,
-  "iam_unchanged": true,
-  "scientific_engine_changed": false,
-  "scope": "Explore nested tabs and horizontal result views; input column mapping, group CSV import, diagnostics and explicit conflicting-pool filter; frozen engine unchanged"
+  "UI": "2026.12.27.49",
+  "scientific_version": "1.1.0.dev1+response1",
+  "production_revision": "lcm-analysis-response1-ui61-20261227",
+  "production_percent": 100,
+  "production_url": "https://lcm-analysis-219891166919.asia-east1.run.app/?ui=20261227.49#home",
+  "completed_utc": "2026-12-28T00:57:42.914024+00:00"
 }

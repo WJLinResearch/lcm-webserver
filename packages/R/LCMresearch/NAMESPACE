@@ -1,2 +1,7 @@
 export(lcm_analyze)
 export(lcm_analyze_api)
+export(lcm_prepare_input)
+export(lcm_fingerprint_summary)
+export(lcm_candidate_summary)
+export(lcm_fingerprint_local)
+export(lcm_compare_local)

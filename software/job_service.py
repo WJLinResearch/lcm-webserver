@@ -49,7 +49,11 @@ class JobService:
   return dict(schema=2,id=d['id'],token_digest=d['token_digest'],status=status,expires=d['expires'],created=d['created'],purge_after=max(now,d['expires'])+86400,lease_epoch=d.get('lease_epoch',0)+1)
  @staticmethod
  def visible(d):
-  return {k:copy.deepcopy(d[k]) for k in ['id','tasks','analyses','status','created','expires','version'] if k in d}|{'completed':len(d.get('analyses',[])),'lease_until':(d.get('lease') or {}).get('until'),'retention':'temporary; original CSV removed after completion, deletion or expiry'}
+  out={k:copy.deepcopy(d[k]) for k in ['id','tasks','analyses','status','created','expires','version','plan'] if k in d}|{'completed':len(d.get('analyses',[])),'lease_until':(d.get('lease') or {}).get('until'),'retention':'temporary; original CSV removed after completion, deletion or expiry'}
+  for row in out.get('analyses',[]):
+   if row.get('data'):
+    row['data'].pop('query_view',None);row['data'].pop('query_meta',None)
+  return out
  def status(self,jid,token):return self.visible(self.authorized(jid,token)[0])
  def claim(self,jid,token,index,request_id):
   if not isinstance(index,int) or index<0 or not isinstance(request_id,str) or not re.fullmatch(r'[A-Za-z0-9_-]{16,80}',request_id):raise Invalid('Advance requires expected_index and a stable random request_id')
@@ -62,7 +66,10 @@ class JobService:
    owner=secrets.token_hex(24);epoch=d.get('lease_epoch',0)+1
    lease=dict(owner=owner,epoch=epoch,index=index,request_id=request_id,until=now+self.lease_seconds)
    d.update(status='running',lease=lease,lease_epoch=epoch)
-   try:self.store.write(jid,d,g);return dict(lease=lease,csv=d['csv'],options=d['tasks'][index]),None
+   try:
+    self.store.write(jid,d,g);options=copy.deepcopy(d['tasks'][index])
+    if options.get('_unified'):options['_prepared']=d['prepared']
+    return dict(lease=lease,csv=d['csv'],options=options),None
    except Conflict:continue
   raise Busy()
  def owns(self,d,lease):
@@ -84,7 +91,8 @@ class JobService:
    previous=copy.deepcopy(d)
    d['analyses'].append(result);d['completed_requests'].append(lease['request_id']);d['lease']=None
    d['status']='completed' if len(d['analyses'])==len(d['tasks']) else 'paused'
-   if d['status']=='completed':d.pop('csv',None)
+   if d['status']=='completed':
+    d.pop('csv',None);d.pop('prepared',None)
    try:self.store.write(jid,d,g);return self.visible(d)
    except Conflict:continue
    except TooLarge:
@@ -111,6 +119,7 @@ class JobService:
    except Exception:
     # Never propagate CSV snippets, private paths or arbitrary exception strings.
     row=dict(error='Analysis could not complete; review input and configuration')
+   opts={k:v for k,v in opts.items() if k!='_prepared'}
    row.update(configuration=opts.get('configuration'),species=opts.get('species'),direction=opts.get('direction'),options=opts,ms=(time.perf_counter()-start)*1000)
   finally:
    stop.set()

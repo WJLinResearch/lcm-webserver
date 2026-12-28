@@ -1,4 +1,5 @@
-import {renderResults} from '/results-view.mjs';
+import {lipidGroupLabel} from '/lipid-labels.mjs';
+import {renderResults,referenceQCCounts} from '/results-view.mjs';
 import {qcLabel,qcText,qcTree} from './qc-display.mjs';
 import {liveChainView,compareLiveChain,readChainAnnotation} from './chain-comparison.mjs?v=cloud-run-v1';
 import {csvResponses} from './upload-input.mjs?v=cloud-run-v1';
@@ -123,10 +124,16 @@ export function setupAnalysis({getUpload, downloadRows}) {
   const selectedMethodLabel=()=>isChain() ? [chainLevel.selectedOptions[0].textContent,method.selectedOptions[0].textContent,
     chainGrouping.selectedOptions[0].textContent].join(' · ') : method.selectedOptions[0].textContent;
   const chainMemberCache=new Map();
+  const rankingRequests=new Map(),savedRankingRequests=new Map(),pairRequests=new Map(),nameRequests=new Map();
+  const remember=(cache,key,load)=>{if(!cache.has(key))cache.set(key,Promise.resolve().then(load).catch(error=>{cache.delete(key);throw error}));return cache.get(key)};
+  const sharedResults=()=>parent!==window?parent.LCMAtlasResults:null;
   async function legacyPair(query, referenceID) {
     const config=(isChain()?chainConfig():method.value)+'|'+similarityMode.value;
-    const reply=await fetch('/api/legacy/detail?query='+encodeURIComponent(query.id)+'&reference='+encodeURIComponent(referenceID)+'&configuration='+encodeURIComponent(config));
-    const data=await reply.json();if(!reply.ok)throw new Error(data.error||'Comparison unavailable');return data;
+    return remember(pairRequests,JSON.stringify([query.id,referenceID,config]),async()=>{
+      if(sharedResults()?.detail)return sharedResults().detail(query.id,referenceID,config);
+      const reply=await fetch('/api/legacy/detail?query='+encodeURIComponent(query.id)+'&reference='+encodeURIComponent(referenceID)+'&configuration='+encodeURIComponent(config));
+      const data=await reply.json();if(!reply.ok)throw new Error(data.error||'Comparison unavailable');return data;
+    });
   }
 
   async function chainMembers(query) { return {};
@@ -151,6 +158,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
   const amountCache = new Map();
   const nameCache = new Map();
   let currentRanking = [];
+  let profileResultController = null;
   let uploadResultMap = null;
   let currentQuery;
   let activeReferenceID;
@@ -188,6 +196,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
 
   function clear() {
     id('shared-profile-results')?.remove();
+    profileResultController = null;
 
     uploadResultMap = null;
     epoch++;
@@ -196,6 +205,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
     uploadButton.disabled = !getUpload();
     uploadButton.textContent = 'Analyze CSV';
     output.hidden = true;
+    for(const name of ['profile-ranking-overview','lipid-reference-picker'])if(id(name))id(name).hidden=true;
     summary.hidden = true;
     evidence.open = false;
     evidence.hidden = true;
@@ -285,9 +295,9 @@ export function setupAnalysis({getUpload, downloadRows}) {
     id('reference-scope').hidden = inExplorer;
     if (inExplorer) {
       id('atlas-profile-context').textContent = chosen.comparison_subtitle || chosen.context || 'Mouse tissue · Knockout versus wild type';
-      id('atlas-query-metadata').replaceChildren(profileDetails(chosen));
+      id('atlas-query-metadata').replaceChildren(profileDetails(chosen,'',{showQC:false}));
       const warning = id('atlas-query-warning');
-      warning.textContent = chosen.metadata_warning || '';
+      warning.replaceChildren();const qc=cell('span','QC: '+qcLabel(chosen.details?.QC||'unknown')+(/Observed lipid membership/.test(chosen.metadata_warning||'')?' · Coverage varies':''));const help=cell('details','','compact-context-help');const question=cell('summary','?');question.setAttribute('aria-label','About query QC and measurement coverage');help.append(question,cell('p',chosen.metadata_warning||'QC evidence and sample independence are documented in the source study.'));warning.append(qc,help);
       warning.hidden = !chosen.metadata_warning;
     }
   }
@@ -357,7 +367,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
     links.replaceChildren();
     context.textContent = '';
     if (!selected) {
-      status.textContent = studyAvailability ? 'No studies with scorable comparisons match these settings. Change the search or comparison settings. All source records are available in Datasets.' : 'Loading available studies…';
+      status.textContent = studyAvailability ? 'No studies with scoreable comparisons match these settings. Change the search or comparison settings. All source records are available in Datasets.' : 'Loading available studies…';
       updateReferenceOptions();
       return;
     }
@@ -426,7 +436,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
     id('query-feature-status').textContent = rows.length ? detail : 'No supported features for this comparison.';
     const classes = [...new Set(rows.map(row => featureLipidClass(row[0])).filter(Boolean))].sort();
     const selected = featureClass.value;
-    fill(featureClass, [['All classes',''], ...classes.map(cls => [cls,cls])], selected);
+    fill(featureClass, [['All classes',''], ...classes.map(cls => [lipidGroupLabel(cls),cls])], selected);
     id('atlas-feature-class-control').hidden = method.value === 'C1' || classes.length === 0;
     if (method.value === 'C1') featureClass.value = '';
     renderFeatures();
@@ -472,9 +482,9 @@ export function setupAnalysis({getUpload, downloadRows}) {
     id('atlas-denominator-details').hidden=!['percentage','study-percentage'].includes(displayMode.value);
     const units=['percentage','study-percentage'].includes(displayMode.value)?'Percentage (%)':'Amount';
     const headings=displayMode.value==='response'
-      ? ['Feature','Query log₂ change','Reference log₂ change']
+      ? ['Feature','Query log₂ fold change','Reference log₂ fold change']
       : ['Feature','Query Ctrl '+units,'Query Exp '+units,'Reference Ctrl '+units,'Reference Exp '+units,
-        'Query log₂ change','Reference log₂ change'];
+        'Query log₂ fold change','Reference log₂ fold change'];
     renderTable(id('query-feature-table'),headings,rows.map(([feature,q,r])=>
       displayMode.value==='response' ? [displayFeature(feature,method.value),number(q),number(r)] :
       [displayFeature(feature,method.value),...measurementValues(feature).map(v=>measurementNumber(v)),number(q),number(r)]));
@@ -487,13 +497,13 @@ export function setupAnalysis({getUpload, downloadRows}) {
     heatmap.replaceChildren();
     if (!heatmap.hidden) {
       const table = document.createElement('table');
-      renderTable(table, ['Lipid class × chain composition','Query log₂ change','Reference log₂ change'],
+      renderTable(table, ['Lipid class × chain composition','Query log₂ fold change','Reference log₂ fold change'],
         rows.map(([feature,q,r]) => [displayFeature(feature,method.value),number(q),number(r)]));
       for(const row of table.tBodies[0].rows) {
         [...row.cells].slice(1).forEach((cell,index) => {
           const value=rows[row.sectionRowIndex][index+1];
-          cell.style.background=value>=0?'rgba(0,133,117,'+Math.min(.7,Math.abs(value)/5)+')':
-            'rgba(157,74,106,'+Math.min(.7,Math.abs(value)/5)+')';
+          cell.style.background=value>=0?'rgba(178,24,43,'+Math.min(.7,Math.abs(value)/5)+')':
+            'rgba(33,102,172,'+Math.min(.7,Math.abs(value)/5)+')';
         });
       }
       heatmap.append(cell('h4','Chain-composition response heatmap'),table);
@@ -536,7 +546,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
     const queryMax=isPercent?100:Math.max(0,...queryValues);
     const referenceMax=isPercent?100:Math.max(0,...referenceValues);
     const logRanges=[queryValues,referenceValues].map(logAmountRange);
-    const axis=cell('p',isResponse?scoreModeNames[activeScoreMode]+' · log₂ change · '+number(-responseMax,1)+' to '+number(responseMax,1):
+    const axis=cell('p',isResponse?scoreModeNames[activeScoreMode]+' · log₂ fold change · '+number(-responseMax,1)+' to '+number(responseMax,1):
       isPercent?'Percentage · 0–100%':isLog?'Log₁₀ scale':'Raw scale');
     plot.append(axis);
     const bars=cell('div','');bars.className='atlas-paired-bars';
@@ -665,7 +675,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
     status.textContent = scored+' of '+results.length+' reference profiles scored.';
     id('query-method-detail').textContent = selectedMethodLabel()+' · '+scoreModeNames[mode]+' · Versioned reference'+(processing==='server'?' · Server analysis':'');
     id('atlas-result-layout').hidden=false;
-    id('atlas-result-layout').classList.remove('upload-comparison');
+    id('atlas-result-layout').classList.add('upload-comparison');
     id('atlas-full-ranking').hidden=true;
     id('atlas-full-ranking').open=false;
     uploadResultMap=new Map(results.map(row=>[row.reference_id,row]));
@@ -689,8 +699,8 @@ export function setupAnalysis({getUpload, downloadRows}) {
     id('atlas-pair-context').textContent=comparisonLabel(record)+' · '+sourceName(record.source);
     id('atlas-pair-score').textContent=result.score===null?'Unscored':number(result.score);
     id('atlas-pair-support').textContent=result.shared_features+' shared features · minimum '+result.minimum_features;
-    id('atlas-pair-warning').textContent=record.metadata_warning||'';
-    id('atlas-pair-warning').hidden=!record.metadata_warning;
+    id('atlas-pair-warning').textContent='';
+    id('atlas-pair-warning').hidden=true;
     id('atlas-comparison-details').hidden=false;
     id('atlas-pair-metadata').replaceChildren(profileDetails(record,'Reference'));
     quantitativeRows=result.quantities;
@@ -716,7 +726,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
     const scored = results.filter(row => row.score !== null).length;
     status.textContent = chosen.name + ' · ' + scored + ' of ' + results.length + ' reference profiles scored.';
     const description = method.value === 'S1' ? 'Within-study profile comparison' : 'Exploratory within-study comparison';
-    id('query-method-detail').textContent = method.selectedOptions[0].textContent + ' · ' + description + ' · Server-computed descriptive profile comparison';
+    id('query-method-detail').textContent = method.selectedOptions[0].textContent + ' · ' + description + ' · Exploratory profile comparison';
     if (!scored) id('query-issues').append(cell('li', 'No references meet the shared-feature requirements for this fingerprint.'));
     id('atlas-result-layout').hidden=false;
     id('atlas-result-layout').classList.add('upload-comparison');
@@ -762,7 +772,21 @@ export function setupAnalysis({getUpload, downloadRows}) {
   async function readAtlasRanking(query,fingerprint,referenceID,mode=similarityMode.value) {
     if(referenceID) {const d=await legacyPair(query,referenceID);return {features:d.features,pair:d.pair};}
     const config=(isChain()?chainConfig():fingerprint)+'|'+mode;
-    let reply;for(let attempt=0;;attempt++){reply=await fetch('/api/legacy/ranking?query='+encodeURIComponent(query.id)+'&configuration='+encodeURIComponent(config));if(reply.status!==429||attempt>=2)break;let wait=Math.min(60,Math.max(1,Number(reply.headers.get('Retry-After'))||2));while(wait>0){if(queryProfile()?.id===query.id)status.textContent='Request limit reached. Retrying profile ranking in '+wait+'s…';await new Promise(resolve=>setTimeout(resolve,1000));wait--}}const d=await reply.json();if(!reply.ok)throw Error(d.error);return {rows:d.rows,fingerprint,mode};
+    return remember(rankingRequests,JSON.stringify([query.id,config]),async()=>{
+      if(sharedResults()?.load){const entry=await sharedResults().load(query.id,config);return {rows:entry.data.rows,fingerprint,mode};}
+      // Direct classic links also load each saved query once, not once per tab.
+      const saved=await remember(savedRankingRequests,query.id,async()=>{
+        const reply=await fetch('/api/legacy/cached-rankings?'+new URLSearchParams({query:query.id}));
+        const data=await reply.json();if(!reply.ok)throw Error(data.error||'Saved rankings unavailable');return data;
+      });
+      if(saved.results?.[config])return {rows:saved.results[config].rows,fingerprint,mode};
+      let reply;for(let attempt=0;;attempt++){
+        reply=await fetch('/api/legacy/ranking?'+new URLSearchParams({query:query.id,configuration:config}));
+        if(reply.status!==429||attempt>=2)break;
+        await new Promise(resolve=>setTimeout(resolve,Math.min(60,Math.max(1,Number(reply.headers.get('Retry-After'))||2))*1000));
+      }
+      const data=await reply.json();if(!reply.ok)throw Error(data.error||'Ranking unavailable');return {rows:data.rows,fingerprint,mode};
+    });
   }
 
   function renderReferenceCards() {
@@ -801,13 +825,36 @@ export function setupAnalysis({getUpload, downloadRows}) {
   async function readQuantitative(query,fingerprint,referenceID) {return (await legacyPair(query,referenceID)).amounts;
   }
 
-  async function readOriginalNames(profile) {const r=await fetch('/api/legacy/names?id='+encodeURIComponent(profile.id));return r.ok?await r.json():{};
+  async function readOriginalNames(profile) {return remember(nameRequests,profile.id,async()=>{if(sharedResults()?.names)return sharedResults().names(profile.id);const r=await fetch('/api/legacy/names?id='+encodeURIComponent(profile.id));if(!r.ok)throw Error('Source names unavailable');return r.json()});
+  }
+
+  function renderPairPicker(referenceID=activeReferenceID) {
+    const panel=id('query-output');if(!panel)return;
+    let picker=id('lipid-reference-picker');
+    if(!picker){picker=document.createElement('section');picker.id='lipid-reference-picker';picker.className='lipid-reference-picker';picker.setAttribute('aria-label','Choose a reference comparison');(id('profile-measurement-results')||panel).prepend(picker)}
+    picker.hidden=false;
+    const scored=currentRanking.filter(row=>Number.isFinite(row.score));
+    const selected=profiles.find(p=>p.id===referenceID);
+    const sources=[...new Set(scored.map(row=>profiles.find(p=>p.id===row.reference_id)?.source).filter(Boolean))];
+    const title=cell('div','','reference-picker-title');title.append(cell('h3','Reference comparison'));const help=cell('details','','compact-context-help'),question=cell('summary','?');question.setAttribute('aria-label','About reference selection');help.append(question,cell('p','The highest-scoring match is selected initially. Selecting another reference changes lipid values, while the query and ranking stay the same.'));title.append(help);picker.replaceChildren(title);
+
+    const studyLabel=cell('label','Reference study');const studySelect=cell('select','');studySelect.id='lipid-reference-study';studyLabel.htmlFor=studySelect.id;
+    for(const source of sources){const option=cell('option',sourceName(source));option.value=source;studySelect.append(option)}
+    studySelect.value=selected?.source||sources[0]||'';studySelect.disabled=!sources.length;studyLabel.append(studySelect);
+    const comparisonLabelElement=cell('label','Reference profile');const comparisonSelect=cell('select','');comparisonSelect.id='lipid-reference-profile';comparisonLabelElement.htmlFor=comparisonSelect.id;
+    for(const row of scored){const p=profiles.find(p=>p.id===row.reference_id);if(p?.source!==studySelect.value)continue;const option=cell('option',comparisonLabel(p)+' · score '+row.score.toFixed(3));option.value=p.id;comparisonSelect.append(option)}
+    comparisonSelect.value=referenceID;comparisonSelect.disabled=!comparisonSelect.options.length;comparisonLabelElement.append(comparisonSelect);
+    studySelect.onchange=()=>{const row=scored.find(row=>profiles.find(p=>p.id===row.reference_id)?.source===studySelect.value);if(row)profileResultController?.select(row.reference_id,false)};
+    comparisonSelect.onchange=()=>profileResultController?.select(comparisonSelect.value,false);
+    const fields=cell('div','','pair-reference-fields');fields.append(studyLabel,comparisonLabelElement);picker.append(fields);
+    if(!scored.length)picker.append(cell('p','No scoreable reference is available for this fingerprint.'));
   }
 
   async function selectReference(referenceID) {
     if(uploadResultMap){activeReferenceID=referenceID;showUploadReference(uploadResultMap.get(referenceID));return;}
     const request=++featureEpoch;
     activeReferenceID=referenceID;
+    renderPairPicker(referenceID);
     quantitativeRows={};
     currentComposition={};
     fullPercentageRows={};
@@ -815,14 +862,14 @@ export function setupAnalysis({getUpload, downloadRows}) {
     originalNames={query:{},reference:{}};
     const row=currentRanking.find(row=>row.reference_id===referenceID);
     const record=profiles.find(item=>item.id===referenceID);
-    renderReferenceCards();
-    id('atlas-pair-title').textContent=comparisonTarget(currentQuery)+' vs '+comparisonTarget(record);
+    if(view!=='explore')renderReferenceCards();
+    id('atlas-pair-title').textContent=comparisonLabel(currentQuery)+' vs '+comparisonLabel(record);
     id('atlas-pair-context').textContent=readableText([comparisonLabel(record),sourceName(record.source),
       record.source===currentQuery.source?'Same study':'Other study'].filter(Boolean).join(' · '));
     id('atlas-pair-metadata').replaceChildren(profileDetails(currentQuery,'Query'),profileDetails(record,'Reference'));
     id('atlas-comparison-details').hidden=false;
     const pairWarning=id('atlas-pair-warning');
-    pairWarning.textContent=[...new Set([currentQuery.metadata_warning,record.metadata_warning].filter(Boolean))].join(' ');
+    pairWarning.textContent='Query QC: '+qcLabel(currentQuery.details?.QC||'unknown')+' · Reference QC: '+qcLabel(record.details?.QC||'unknown');const help=cell('details','','compact-context-help'),question=cell('summary','?');question.setAttribute('aria-label','About profile comparison QC');help.append(question,cell('p','Profile comparisons are descriptive. Assess sample independence from the source study. Amount and percentage changes may reflect different measured lipid panels.'));pairWarning.append(help);
     pairWarning.hidden=!pairWarning.textContent;
     id('atlas-pair-score').textContent=row.score===null?'Unscored':number(row.score);
     id('atlas-pair-support').textContent=(row.shared_features??'—')+' shared features'+(row.minimum_features?' · minimum '+row.minimum_features:'');
@@ -888,6 +935,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
     activeScoreMode=data.mode??'abundance';
     currentRanking=rows;
     currentQuery=query;
+    if(window.parent!==window)window.parent.postMessage({type:'LCM-atlas-ranking-result',query_id:query.id,configuration:(isChain()?chainConfig():method.value)+'|'+activeScoreMode,rows},location.origin);
     activeReferenceID=rows.find(row=>row.score!==null)?.reference_id ?? rows[0]?.reference_id;
     id('atlas-result-layout').hidden=false;
     id('atlas-rank-label').textContent=selectedMethodLabel()+' · '+scoreModeNames[activeScoreMode];
@@ -895,7 +943,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
     const scored = rows.filter(row => row.score !== null).length;
     const headings = ['Rank', 'Reference target', 'Reference comparison', 'Study', 'Study relation', 'Cosine similarity', 'Shared features'];
     status.textContent = scored + ' of ' + rows.length + ' other experimental profiles scored.';
-    id('query-method-detail').textContent = selectedMethodLabel() + ' · '+scoreModeNames[activeScoreMode]+' · Server-computed descriptive profile comparison';
+    id('query-method-detail').textContent = selectedMethodLabel() + ' · '+scoreModeNames[activeScoreMode]+' · Exploratory profile comparison';
     let rank = 0;
     const tableRows = rows.map(row => {
       const record = lookup.get(row.reference_id);
@@ -904,26 +952,35 @@ export function setupAnalysis({getUpload, downloadRows}) {
         record.source === query.source ? 'Same study' : 'Other study',
         row.score === null ? 'Unscored' : number(row.score), row.shared_features ?? '—'];
     });
-    renderTable(id('query-rankings'), headings, tableRows.map((values, i) => {
-      if (rows[i].score === null) return values;
-      const entry = rows[i];
-      const button = action(values[2], () => selectReference(entry.reference_id));
-      button.title = entry.reference_id;
-      return [values[0], values[1], button, ...values.slice(3)];
-    }));
-    renderReferenceCards();
+    // The shared ranking is the visible table. Keep the complete rows for
+    // downloads without constructing a second hidden table or reference list.
+    id('query-rankings').replaceChildren();
+    id('atlas-reference-cards').replaceChildren();
+    id('atlas-result-layout').querySelector('.reference-list').hidden=true;
     let tabs=id('profile-result-tabs');
-    if(!tabs){tabs=document.createElement('section');tabs.id='profile-result-tabs';tabs.className='profile-tabbed-results';tabs.innerHTML='<nav class="results-tabs profile-result-tablist" role="tablist" aria-label="Profile result views"><button type="button" role="tab" id="result-tab-comparison" data-profile-result-tab="comparison" aria-selected="true" aria-controls="profile-comparison-results">Ranking</button><button type="button" role="tab" id="result-tab-measurements" data-profile-result-tab="measurements" aria-selected="false" aria-controls="profile-measurement-results">Lipid values</button><button type="button" role="tab" id="result-tab-annotations" data-profile-result-tab="annotations" aria-selected="false" aria-controls="profile-annotation-results">Names &amp; sources</button></nav><section id="profile-comparison-results" role="tabpanel" aria-labelledby="result-tab-comparison" data-profile-result-panel="comparison"></section><section id="profile-measurement-results" role="tabpanel" aria-labelledby="result-tab-measurements" data-profile-result-panel="measurements" hidden></section><section id="profile-annotation-results" role="tabpanel" aria-labelledby="result-tab-annotations" data-profile-result-panel="annotations" hidden></section>';
+    if(!tabs){tabs=document.createElement('section');tabs.id='profile-result-tabs';tabs.className='profile-tabbed-results';tabs.innerHTML='<nav class="results-tabs profile-result-tablist" role="tablist" aria-label="Profile result views"><button type="button" role="tab" id="result-tab-comparison" data-profile-result-tab="comparison" aria-selected="true" aria-controls="profile-comparison-results">Ranking</button><button type="button" role="tab" id="result-tab-measurements" data-profile-result-tab="measurements" aria-selected="false" aria-controls="profile-measurement-results">Lipid values</button><button type="button" role="tab" id="result-tab-annotations" data-profile-result-tab="annotations" aria-selected="false" aria-controls="profile-annotation-results">Sources &amp; QC</button></nav><section id="profile-comparison-results" role="tabpanel" aria-labelledby="result-tab-comparison" data-profile-result-panel="comparison"></section><section id="profile-measurement-results" role="tabpanel" aria-labelledby="result-tab-measurements" data-profile-result-panel="measurements" hidden></section><section id="profile-annotation-results" role="tabpanel" aria-labelledby="result-tab-annotations" data-profile-result-panel="annotations" hidden></section>';
       const layout=id('atlas-result-layout');layout.before(tabs);id('profile-measurement-results').append(layout);
       id('profile-annotation-results').append(id('atlas-comparison-details'),id('atlas-name-details'));id('atlas-comparison-details').open=true;id('atlas-name-details').open=true;
-      const choose=name=>{tabs.querySelectorAll('[data-profile-result-tab]').forEach(b=>{const active=b.dataset.profileResultTab===name;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1});tabs.querySelectorAll('[data-profile-result-panel]').forEach(p=>p.hidden=p.dataset.profileResultPanel!==name)};
-      tabs.querySelectorAll('[data-profile-result-tab]').forEach(b=>{b.onclick=()=>choose(b.dataset.profileResultTab);b.onkeydown=e=>{const all=[...tabs.querySelectorAll('[data-profile-result-tab]')],i=all.indexOf(b);if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();const next=e.key==='Home'?all[0]:e.key==='End'?all.at(-1):all[(i+(e.key==='ArrowLeft'?-1:1)+all.length)%all.length];next.click();next.focus()}}});
+      const choose=name=>{tabs.querySelectorAll('[data-profile-result-tab]').forEach(b=>{const active=b.dataset.profileResultTab===name;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1});tabs.querySelectorAll('[data-profile-result-panel]').forEach(p=>p.hidden=p.dataset.profileResultPanel!==name);if(name!=='comparison')profileResultController?.ensureDetails()};
+      tabs.querySelectorAll('[data-profile-result-tab]').forEach(b=>{b.onclick=()=>choose(b.dataset.profileResultTab);b.onkeydown=e=>{const all=[...tabs.querySelectorAll('[data-profile-result-tab]')],i=all.indexOf(b);if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();const next=e.key==='Home'?all[0]:e.key==='End'?all.at(-1):all[(i+(e.key==='ArrowLeft'?-1:1)+all.length)%all.length];next.click();next.focus({preventScroll:true})}}});
     }
+    let selectedSummary=id('profile-selected-match-summary');
+    if(!selectedSummary){selectedSummary=document.createElement('section');selectedSummary.id='profile-selected-match-summary';selectedSummary.className='profile-selected-match-summary';selectedSummary.setAttribute('aria-label','Selected profile comparison');const label=document.createElement('p');label.className='rv-eyebrow';label.textContent='Selected profile comparison';selectedSummary.append(label,id('atlas-pair-title').closest('.result-heading'),id('atlas-pair-warning'));id('profile-measurement-results').prepend(selectedSummary)}
     tabs.querySelector('[data-profile-result-tab="comparison"]').click();
-    id('shared-profile-results')?.remove();const shared=document.createElement('div');shared.id='shared-profile-results';id('profile-comparison-results').append(shared);
-    let pos=0;const displayRows=rows.map(r=>{const p=lookup.get(r.reference_id);return {id:r.reference_id,rank:r.score===null?null:++pos,label:comparisonTitle(p),context:comparisonLabel(p),source:sourceName(p.source),score:r.score,support:r.shared_features,status:r.status}});
-    renderResults(shared,{kind:'profile',description:comparisonLabel(query)+' · '+selectedMethodLabel()+' · '+scoreModeNames[activeScoreMode],definition:'Each row is one experimental reference profile ranked by signed cosine. The atlas includes same-study comparisons and profiles outside matching reference tiers.',metrics:[[scored,'Scoreable profiles'],[rows.length,'Other atlas profiles'],[qcLabel(query.details?.QC||query.QC_status||query.qc_status||'unknown'),'Query QC']],rows:displayRows,exportRows:rows.map((r,i)=>({rank:displayRows[i].rank,target:comparisonTarget(lookup.get(r.reference_id)),profile:displayRows[i].label,context:displayRows[i].context,source_family:lookup.get(r.reference_id).source,study_relation:lookup.get(r.reference_id).source===query.source?'Same study':'Other study',...r,reference_QC:qcLabel(r.reference_QC)})),evidence:rows.map(r=>({...r,label:sourceName(lookup.get(r.reference_id).source)+' · '+r.reference_id,support:(r.shared_features??0)+' shared · '+qcLabel(r.reference_QC)})),evidenceNote:'Complete atlas comparison. Source provenance and QC remain attached to each reference.',selected:activeReferenceID,
-     select:async rid=>{const d=await selectReference(rid);const p=lookup.get(rid);return {title:comparisonTitle(query)+' vs '+comparisonTitle(p),note:d?.note||sourceName(p.source),features:d?.pair?.features||[],contributions:d?.pair?.features||[]}}});
+    tabs.querySelector('[data-profile-result-tab="comparison"]').textContent='Ranking';
+    let overview=id('profile-ranking-overview');
+    if(!overview){overview=document.createElement('section');overview.id='profile-ranking-overview';overview.className='panel profile-ranking-overview';overview.setAttribute('aria-label','Atlas profile ranking');id('profile-comparison-results').append(overview)}
+    overview.hidden=false;
+    id('shared-profile-results')?.remove();const shared=document.createElement('div');shared.id='shared-profile-results';overview.replaceChildren();id('profile-measurement-results').append(shared);
+    const picker=id('lipid-reference-picker');if(picker){id('profile-measurement-results').prepend(picker);picker.hidden=false;}
+    let pos=0;const displayRows=rows.map(r=>{const p=lookup.get(r.reference_id);return {id:r.reference_id,rank:r.score===null?null:++pos,label:comparisonLabel(p),context:p.sample_species||'',source:sourceName(p.source),score:r.score,support:r.shared_features,status:r.status}});
+    profileResultController=renderResults(shared,{kind:'profile',deferDetails:true,configuration:(isChain()?chainConfig():method.value)+'|'+activeScoreMode,referenceQC:referenceQCCounts(rows),rankingRoot:overview,description:comparisonLabel(query)+' · '+selectedMethodLabel()+' · '+scoreModeNames[activeScoreMode],definition:'Reference scope: Atlas480, excluding the query itself. This exploratory ranking includes same-study profiles and profiles that did not meet QC; The Standard reference tier is not applied. Each row is one profile ranked by signed cosine.',queryQC:query.details?.QC||query.QC_status||query.qc_status||'unknown',metrics:[[rows.length,'Atlas candidates'],[scored,'Scored'],[(()=>{const q=referenceQCCounts(rows).scored;return q.passed+' passed · '+q.failed+' not met'+(q.unknown?' · '+q.unknown+' unknown':'')})(),'Scored QC']],rows:displayRows,exportRows:rows.map((r,i)=>({rank:displayRows[i].rank,target:comparisonTarget(lookup.get(r.reference_id)),profile:displayRows[i].label,context:displayRows[i].context,source_family:lookup.get(r.reference_id).source,study_relation:lookup.get(r.reference_id).source===query.source?'Same study':'Other study',...r,reference_QC:qcLabel(r.reference_QC)})),evidence:rows.map(r=>({...r,label:sourceName(lookup.get(r.reference_id).source)+' · '+r.reference_id,support:(r.shared_features??0)+' shared · '+qcLabel(r.reference_QC)})),evidenceNote:'Complete atlas comparison. Source provenance and QC remain attached to each reference.',selected:activeReferenceID,
+     select:async (rid,event)=>{if(event?.open)tabs.querySelector('[data-profile-result-tab="measurements"]').click();const d=await selectReference(rid);const p=lookup.get(rid);return {title:comparisonLabel(query)+' vs '+comparisonLabel(p),note:d?.note||sourceName(p.source),features:d?.pair?.features||[],contributions:d?.pair?.features||[]}}});
+    // Names, source provenance and QC share one primary result tab.
+    shared.querySelector('[data-tab="evidence"]').remove();
+    id('profile-source-qc')?.remove();
+    const sourceQC=shared.querySelector('[data-section="evidence"]');sourceQC.id='profile-source-qc';sourceQC.hidden=false;
+    id('profile-annotation-results').append(sourceQC);
     link.hidden = false;
     link.href = '#query-output';
     link.textContent = 'Download ranking CSV ↓';
@@ -995,13 +1052,14 @@ export function setupAnalysis({getUpload, downloadRows}) {
     const request = ++epoch;
     output.hidden = false;
     summary.hidden = true;
+    for(const name of ['profile-ranking-overview','lipid-reference-picker'])if(id(name))id(name).hidden=true;
     evidence.hidden = true;
     const issues = id('query-issues');
     status.textContent = chosen ? 'Loading precomputed results…' : 'Checking input…';
     id('query-method-detail').textContent = '';
     issues.replaceChildren();
     uploadButton.disabled = true;
-    if (focusResults) output.scrollIntoView({block: 'start'});
+    if (focusResults&&parent===window) output.scrollIntoView({block: 'start'});
     try {
       const local = localEngine;
       let result;
@@ -1108,17 +1166,17 @@ export function setupAnalysis({getUpload, downloadRows}) {
       if (position === undefined) return;
       event.preventDefault();
       changeFingerprintTab(fingerprintTabs[position]);
-      fingerprintTabs[position].focus();
+      fingerprintTabs[position].focus({preventScroll:true});
     });
   }
   uploadButton.addEventListener('click', () => run());
-  async function chooseStudy(source, runExample = false) {
+  async function chooseStudy(source, runExample = false, profileSetting = null) {
     requestedStudy = source;
     id('explore-search').value = '';
     id('explore-filter').open = false;
     await localAtlasReady;
     const available = studyAvailability?.sources[source] ?? {};
-    const preferred = runExample ? 'S1|abundance' : availabilitySetting();
+    const preferred = profileSetting || (runExample ? 'S1|abundance' : availabilitySetting());
     const setting = available[preferred] > 0 ? preferred :
       ['S1|abundance','S2|abundance','C1|abundance','chain:sum-pooled-composition|abundance',...Object.keys(available)]
         .find(key => available[key] > 0);
@@ -1153,7 +1211,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
   }
   id('show-online-example').addEventListener('click', () => {
     chooseStudy(publicStudy);
-    study.focus();
+    study.focus({preventScroll:true});
   });
   const localAtlasReady = connectAtlas().catch(error => {
     id('atlas-availability').textContent = error.message;
@@ -1183,7 +1241,8 @@ export function setupAnalysis({getUpload, downloadRows}) {
         clear();
         throw new Error('This profile has no supported comparison in the available settings.');
       }
-      await chooseStudy(chosen.source);
+      const options=studyAvailability.profiles[profileId];const setting=options[availabilitySetting()]>0?availabilitySetting():['S1|abundance','S2|abundance','C1|abundance',...Object.keys(options)].find(key=>options[key]>0);
+      await chooseStudy(chosen.source,false,setting);
       if (selection !== profileSelectionEpoch) return;
       if (study.value !== chosen.source || ![...profile.options].some(option => option.value === profileId)) {
         throw new Error('This profile has no supported comparison in the available settings.');

@@ -1,0 +1,43 @@
+{
+  "version": "source-class-bins-1",
+  "rules": [
+    {
+      "source_id": "tofa_huh7_2019",
+      "original_name": "DhCer",
+      "lipid_class": "Cer",
+      "lipid_subclass": "Dihydroceramide subtotal",
+      "reason": "Mutually exclusive author class subtotals by explicitly stated LCB d18:0 versus d18:1; no N-acyl chains or complete species assigned",
+      "rule_id": "S-TOFA-CLASS-DhCer",
+      "evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/tofa_Huh7.xlsx",
+          "source_sha256": "9c6c39dd65d9cd0978873a2c540004ca20c33ee94a11965f1553e8c43a42daf8",
+          "sheet": "Sheet1",
+          "row": 1,
+          "column": 4,
+          "deposited_label": "Cer d18:0"
+        }
+      ],
+      "measurement_implication": "Add these two source-defined disjoint subtotals into the same canonical Cer class; never add a parent class total again"
+    },
+    {
+      "source_id": "tofa_huh7_2019",
+      "original_name": "Cer",
+      "lipid_class": "Cer",
+      "lipid_subclass": "Ceramide d18:1 subtotal",
+      "reason": "Mutually exclusive author class subtotals by explicitly stated LCB d18:0 versus d18:1; no N-acyl chains or complete species assigned",
+      "rule_id": "S-TOFA-CLASS-Cer",
+      "evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/tofa_Huh7.xlsx",
+          "source_sha256": "9c6c39dd65d9cd0978873a2c540004ca20c33ee94a11965f1553e8c43a42daf8",
+          "sheet": "Sheet1",
+          "row": 1,
+          "column": 5,
+          "deposited_label": "Cer d18:1"
+        }
+      ],
+      "measurement_implication": "Add these two source-defined disjoint subtotals into the same canonical Cer class; never add a parent class total again"
+    }
+  ]
+}

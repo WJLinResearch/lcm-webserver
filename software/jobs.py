@@ -10,7 +10,16 @@ def register_jobs(app,model,presentation):
  app.extensions['lcm_jobs']=service
  def token():return request.headers.get('Authorization','').removeprefix('Bearer ')
  def annotate(text,opts):
-  result=model.analyze(text,opts)
+  if opts.get('_atlas_batch'):
+   from atlas_fingerprint_jobs import execute
+   return execute(app,model,opts)
+  if opts.get('_unified'):
+   from unified_analysis import execute
+   return execute(model,opts)
+  if opts.get('atlas_query_id'):
+   from atlas_summary import native_analysis
+   result=native_analysis(app,model,opts)
+  else:result=model.analyze(text,opts)
   for pair in result.get('pairs',[]):
    src=presentation['sources'].get(pair.get('source_family'),{})
    if not pair.get('DOI') and src.get('DOIs'):pair['DOI']=src['DOIs'][0]
@@ -44,7 +53,10 @@ def register_jobs(app,model,presentation):
   result=service.create(body.get('csv',''),body.get('tasks'),token() or None,request.headers.get('Idempotency-Key'))
   return jsonify(result),200 if result['reused'] else 201
  @app.get('/api/jobs/<jid>')
- def status(jid):return jsonify(service.status(jid,token()))
+ def status(jid):
+  state=service.status(jid,token())
+  if state.get('plan'):state['integrations']=app.extensions['unified_integrated'](state)
+  return jsonify(state)
  @app.post('/api/jobs/<jid>/advance')
  def advance(jid):
   body=request.get_json(silent=True) or {}

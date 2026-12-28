@@ -37,6 +37,15 @@ def _source_notation(name):
             name=proposed;notes.append('Outer parentheses canonicalized; molecular identity unchanged')
     cleaned = re.sub(r';\s*\[M[^\]]*\](?:\(?\d*[+-]\)?)?@\d+(?:\.\d+)?$', '', name).strip()
     cleaned = re.sub(r';(\d+)O(?=\b|/|_|$)', r';O\1', cleaned)
+    explicit_oxygen = re.sub(r';O(?=$|/|_)', ';O1', cleaned)
+    if explicit_oxygen != cleaned:
+        previous = _parse_name(cleaned)
+        proposed = _parse_name(explicit_oxygen)
+        identity_fields = ('species', 'molecular')
+        if (previous['status'] == proposed['status'] == 'parsed'
+                and all(previous.get(k) == proposed.get(k) for k in identity_fields)):
+            cleaned = explicit_oxygen
+            notes.append('Oxygen count 1 made explicit; Goslin species and molecular identities unchanged')
     parts = [p.strip() for p in cleaned.split('|')]
     if len(parts) > 2 or any(not p for p in parts):
         return None, 'Unsupported or incomplete alternative annotation'

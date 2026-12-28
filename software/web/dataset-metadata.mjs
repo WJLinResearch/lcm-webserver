@@ -22,12 +22,13 @@ function definitionList(fields) {
 export function profileDetails(record, heading = '') {
   const block = element('section', undefined, 'comparison-metadata');
   if (heading) block.append(element('h4', heading));
-  block.append(element('p', comparisonTitle(record), 'metadata-title'));
+  block.append(element('p', comparisonLabel(record), 'metadata-title'));
   if (record.metadata_warning) {
     const warning = element('p', record.metadata_warning, 'metadata-warning');
     block.append(warning);
   }
-  block.append(definitionList(record.details));
+  // Keep the overview brief; full study metadata remains in Source details.
+  const provenanceFields={...record.details,...record.provenance};
   const links = element('p', undefined, 'metadata-links');
   (record.source_urls || []).forEach((url, i, all) => {
     if (!/^https?:\/\//i.test(url)) return;
@@ -39,7 +40,7 @@ export function profileDetails(record, heading = '') {
   });
   block.append(links);
   const provenance = element('details', undefined, 'metadata-provenance');
-  provenance.append(element('summary', 'Original identifiers and source annotations'), definitionList(record.provenance));
+  provenance.append(element('summary', 'Source details'), definitionList(provenanceFields));
   block.append(provenance);
   return block;
 }

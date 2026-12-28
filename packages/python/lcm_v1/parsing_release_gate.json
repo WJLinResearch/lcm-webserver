@@ -1,0 +1,6 @@
+{
+  "all_gates_passed": true,
+  "scope": "Local observed-sum numerical scientific candidate",
+  "acceptance_gates_sha256": "6528a8b74a0d80a1f17d2ffa6d760c34f0b1d8a9c75596ef0c8ca352d3f9b08e",
+  "production_deployed": false
+}

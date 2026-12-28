@@ -364,7 +364,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
     links.replaceChildren();
     context.textContent = '';
     if (!selected) {
-      status.textContent = studyAvailability ? 'No studies with scorable comparisons match these settings. Change the search or comparison settings. All source records are available in Datasets.' : 'Loading available studies…';
+      status.textContent = studyAvailability ? 'No studies with scoreable comparisons match these settings. Change the search or comparison settings. All source records are available in Datasets.' : 'Loading available studies…';
       updateReferenceOptions();
       return;
     }
@@ -479,9 +479,9 @@ export function setupAnalysis({getUpload, downloadRows}) {
     id('atlas-denominator-details').hidden=!['percentage','study-percentage'].includes(displayMode.value);
     const units=['percentage','study-percentage'].includes(displayMode.value)?'Percentage (%)':'Amount';
     const headings=displayMode.value==='response'
-      ? ['Feature','Query log₂ change','Reference log₂ change']
+      ? ['Feature','Query log₂ fold change','Reference log₂ fold change']
       : ['Feature','Query Ctrl '+units,'Query Exp '+units,'Reference Ctrl '+units,'Reference Exp '+units,
-        'Query log₂ change','Reference log₂ change'];
+        'Query log₂ fold change','Reference log₂ fold change'];
     renderTable(id('query-feature-table'),headings,rows.map(([feature,q,r])=>
       displayMode.value==='response' ? [displayFeature(feature,method.value),number(q),number(r)] :
       [displayFeature(feature,method.value),...measurementValues(feature).map(v=>measurementNumber(v)),number(q),number(r)]));
@@ -494,13 +494,13 @@ export function setupAnalysis({getUpload, downloadRows}) {
     heatmap.replaceChildren();
     if (!heatmap.hidden) {
       const table = document.createElement('table');
-      renderTable(table, ['Lipid class × chain composition','Query log₂ change','Reference log₂ change'],
+      renderTable(table, ['Lipid class × chain composition','Query log₂ fold change','Reference log₂ fold change'],
         rows.map(([feature,q,r]) => [displayFeature(feature,method.value),number(q),number(r)]));
       for(const row of table.tBodies[0].rows) {
         [...row.cells].slice(1).forEach((cell,index) => {
           const value=rows[row.sectionRowIndex][index+1];
-          cell.style.background=value>=0?'rgba(0,133,117,'+Math.min(.7,Math.abs(value)/5)+')':
-            'rgba(157,74,106,'+Math.min(.7,Math.abs(value)/5)+')';
+          cell.style.background=value>=0?'rgba(178,24,43,'+Math.min(.7,Math.abs(value)/5)+')':
+            'rgba(33,102,172,'+Math.min(.7,Math.abs(value)/5)+')';
         });
       }
       heatmap.append(cell('h4','Chain-composition response heatmap'),table);
@@ -543,7 +543,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
     const queryMax=isPercent?100:Math.max(0,...queryValues);
     const referenceMax=isPercent?100:Math.max(0,...referenceValues);
     const logRanges=[queryValues,referenceValues].map(logAmountRange);
-    const axis=cell('p',isResponse?scoreModeNames[activeScoreMode]+' · log₂ change · '+number(-responseMax,1)+' to '+number(responseMax,1):
+    const axis=cell('p',isResponse?scoreModeNames[activeScoreMode]+' · log₂ fold change · '+number(-responseMax,1)+' to '+number(responseMax,1):
       isPercent?'Percentage · 0–100%':isLog?'Log₁₀ scale':'Raw scale');
     plot.append(axis);
     const bars=cell('div','');bars.className='atlas-paired-bars';

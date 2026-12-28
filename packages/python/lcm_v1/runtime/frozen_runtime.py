@@ -8,6 +8,13 @@ ROOT=Path(__file__).resolve().parent;OUT=ROOT;PROV=ROOT;CACHE=ROOT
 import types
 sys.path.insert(0,str(ROOT/'assets'))
 from deployment.web import engine
+from . import expanded_names,observed_math
+from .observed_sum import observed_sum,member_coverage
+from .input_policy import parse_uploaded as observed_parse_uploaded,read_csv_input as canonical_read_csv_input
+expanded_names.configure(engine.annotate)
+engine.annotate=expanded_names.annotate
+engine.parse_uploaded=observed_parse_uploaded
+engine.read_csv_input=canonical_read_csv_input
 old=types.SimpleNamespace(ASSETS=ROOT/'assets',engine=engine)
 from deployment import chain_composition as chain
 from deployment.composition_modes import weighted_cosine,profile_compositions
@@ -46,14 +53,18 @@ funcs(VENDOR/'unified_fingerprints_20261130/scripts/profiles.py',['estimate'],ns
 ns['CFG']=read(VENDOR/'unified_fingerprints_20261130/config/protocol.json')
 funcs(VENDOR/'unified_fingerprints_20261130/scripts/features.py',['vector','species_edges','extract'],ns)
 funcs(ROOT/'qc_definitions.py',['subs','halves','directional','strength'],ns)
+ns.update(properties=expanded_names.properties,annotate=expanded_names.annotate,
+          estimate=observed_math.estimate,strength=observed_math.strength,
+          filter_vector=observed_math.filter_vector,observed_math=observed_math,observed_sum=observed_sum,member_coverage=member_coverage)
 ns.update(ns=ns,NATIVE_CACHE={},chain=chain,warnings=warnings)
 funcs(ROOT/'method_helpers.py',['pooling_legal','percentage_legal','native','_native','clean_profile','keys','view'],ns)
 native=ns['native'];view=ns['view'];pooling=ns['pooling_legal'];percentage=ns['percentage_legal'];properties=functools.lru_cache(maxsize=None)(ns['properties']);halves=ns['halves'];strength=ns['strength'];directional=ns['directional'];estimate=ns['estimate']
-BASES=['S1','S2','C1',*chain.CONFIGS];MODES=['abundance','study','matched'];CONFIGS=[(b,m) for b in BASES for m in MODES];CIDS=[b+'|'+m for b,m in CONFIGS];MIN={b:15 if b in ['S1','S2'] else 3 if b=='C1' else chain.minimum(b) for b in BASES}
-NAMES={'S1':'Lipid species','S2':'Lipid molecular species','C1':'Lipid class abundance'}
+sys.modules['cb_common'].lcm.properties=expanded_names.properties
+BASES=['S1','S2','C1',*chain.CONFIGS,'C2'];MODES=['abundance','study','matched'];CONFIGS=[(b,m) for b in BASES if b!='C2' for m in MODES]+[('C2','response')]+[(b,'response') for b in chain.CONFIGS];CIDS=[b+'|'+m for b,m in CONFIGS];MIN={b:15 if b in ['S1','S2'] else 3 if b in ['C1','C2'] else chain.minimum(b) for b in BASES}
+NAMES={'S1':'Lipid species','S2':'Lipid molecular species','C1':'Lipid class abundance','C2':'Lipid class response (median log2FC)'}
 for b in chain.CONFIGS:
  a,c,d=b.split('-');NAMES[b]=f"{'Sum composition' if a=='sum' else 'Individual acyl chains'} / {'Pool across classes' if c=='pooled' else 'Compare by class'} / "+dict(composition='Chain composition',length='Chain length',bonds='Double Bond Number')[d]
-MODE_NAMES={'abundance':'Abundance change','study':'Full-panel Percentage (%)','matched':'Shared-panel Percentage (%)'}
+MODE_NAMES={'abundance':'Amount','study':'Full-panel Percentage (%)','matched':'Shared-panel Percentage (%)','response':'Response (median log2FC)'}
 def label(k):
  b,m=CONFIGS[k];return NAMES[b]+' / '+MODE_NAMES[m]
 def legal(o,b,m):return b in ['S1','S2'] and m=='abundance' or pooling(o) and (m=='abundance' or percentage(o))

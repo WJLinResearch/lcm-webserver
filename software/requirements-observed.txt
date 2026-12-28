@@ -4,3 +4,4 @@ scipy==1.16.3
 Flask==3.1.2
 jsonschema==4.25.0
 setuptools==80.9.0
+pygoslin==2.2.5

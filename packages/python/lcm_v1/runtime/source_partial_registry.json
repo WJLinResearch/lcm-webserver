@@ -1,0 +1,2384 @@
+{
+  "version": "lcm-partial-source-1",
+  "rules": [
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C14:0",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          14,
+          0
+        ]
+      ],
+      "parsed_component": "FA 14:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-14:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 7,
+          "column": 1,
+          "deposited_label": "C14:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 8,
+          "column": 1,
+          "deposited_label": "C14:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C16:0",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          16,
+          0
+        ]
+      ],
+      "parsed_component": "FA 16:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-16:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 8,
+          "column": 1,
+          "deposited_label": "C16:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 9,
+          "column": 1,
+          "deposited_label": "C16:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C16:1",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          16,
+          1
+        ]
+      ],
+      "parsed_component": "FA 16:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-16:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 9,
+          "column": 1,
+          "deposited_label": "C16:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 10,
+          "column": 1,
+          "deposited_label": "C16:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C18:0",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          18,
+          0
+        ]
+      ],
+      "parsed_component": "FA 18:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-18:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 10,
+          "column": 1,
+          "deposited_label": "C18:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 11,
+          "column": 1,
+          "deposited_label": "C18:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C18:1",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          18,
+          1
+        ]
+      ],
+      "parsed_component": "FA 18:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-18:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 11,
+          "column": 1,
+          "deposited_label": "C18:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 12,
+          "column": 1,
+          "deposited_label": "C18:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C20:0",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          20,
+          0
+        ]
+      ],
+      "parsed_component": "FA 20:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-20:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 12,
+          "column": 1,
+          "deposited_label": "C20:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 13,
+          "column": 1,
+          "deposited_label": "C20:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C22:0",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          22,
+          0
+        ]
+      ],
+      "parsed_component": "FA 22:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-22:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 13,
+          "column": 1,
+          "deposited_label": "C22:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 14,
+          "column": 1,
+          "deposited_label": "C22:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C22:1",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          22,
+          1
+        ]
+      ],
+      "parsed_component": "FA 22:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-22:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 14,
+          "column": 1,
+          "deposited_label": "C22:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 15,
+          "column": 1,
+          "deposited_label": "C22:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C24:0",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          0
+        ]
+      ],
+      "parsed_component": "FA 24:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-24:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 15,
+          "column": 1,
+          "deposited_label": "C24:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 16,
+          "column": 1,
+          "deposited_label": "C24:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C24:1",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          1
+        ]
+      ],
+      "parsed_component": "FA 24:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-24:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 16,
+          "column": 1,
+          "deposited_label": "C24:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 17,
+          "column": 1,
+          "deposited_label": "C24:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C26:0",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          26,
+          0
+        ]
+      ],
+      "parsed_component": "FA 26:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-26:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 17,
+          "column": 1,
+          "deposited_label": "C26:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 18,
+          "column": 1,
+          "deposited_label": "C26:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "Cer N-acyl C26:1",
+      "lipid_class": "Cer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          26,
+          1
+        ]
+      ],
+      "parsed_component": "FA 26:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-Cer-26:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2c",
+          "row": 18,
+          "column": 1,
+          "deposited_label": "C26:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3d",
+          "row": 19,
+          "column": 1,
+          "deposited_label": "C26:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C14:0",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          14,
+          0
+        ]
+      ],
+      "parsed_component": "FA 14:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-14:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 7,
+          "column": 12,
+          "deposited_label": "C14:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 8,
+          "column": 1,
+          "deposited_label": "C14:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C16:0",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          16,
+          0
+        ]
+      ],
+      "parsed_component": "FA 16:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-16:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 8,
+          "column": 12,
+          "deposited_label": "C16:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 9,
+          "column": 1,
+          "deposited_label": "C16:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C16:1",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          16,
+          1
+        ]
+      ],
+      "parsed_component": "FA 16:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-16:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 9,
+          "column": 12,
+          "deposited_label": "C16:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 10,
+          "column": 1,
+          "deposited_label": "C16:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C18:0",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          18,
+          0
+        ]
+      ],
+      "parsed_component": "FA 18:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-18:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 10,
+          "column": 12,
+          "deposited_label": "C18:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 11,
+          "column": 1,
+          "deposited_label": "C18:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C18:1",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          18,
+          1
+        ]
+      ],
+      "parsed_component": "FA 18:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-18:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 11,
+          "column": 12,
+          "deposited_label": "C18:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 12,
+          "column": 1,
+          "deposited_label": "C18:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C20:0",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          20,
+          0
+        ]
+      ],
+      "parsed_component": "FA 20:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-20:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 12,
+          "column": 12,
+          "deposited_label": "C20:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 13,
+          "column": 1,
+          "deposited_label": "C20:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C22:0",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          22,
+          0
+        ]
+      ],
+      "parsed_component": "FA 22:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-22:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 13,
+          "column": 12,
+          "deposited_label": "C22:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 14,
+          "column": 1,
+          "deposited_label": "C22:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C22:1",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          22,
+          1
+        ]
+      ],
+      "parsed_component": "FA 22:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-22:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 14,
+          "column": 12,
+          "deposited_label": "C22:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 15,
+          "column": 1,
+          "deposited_label": "C22:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C24:0",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          0
+        ]
+      ],
+      "parsed_component": "FA 24:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-24:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 15,
+          "column": 12,
+          "deposited_label": "C24:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 16,
+          "column": 1,
+          "deposited_label": "C24:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C24:1",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          1
+        ]
+      ],
+      "parsed_component": "FA 24:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-24:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 16,
+          "column": 12,
+          "deposited_label": "C24:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 17,
+          "column": 1,
+          "deposited_label": "C24:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C26:0",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          26,
+          0
+        ]
+      ],
+      "parsed_component": "FA 26:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-26:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 17,
+          "column": 12,
+          "deposited_label": "C26:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 18,
+          "column": 1,
+          "deposited_label": "C26:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "SM N-acyl C26:1",
+      "lipid_class": "SM",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          26,
+          1
+        ]
+      ],
+      "parsed_component": "FA 26:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-SM-26:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2f",
+          "row": 18,
+          "column": 12,
+          "deposited_label": "C26:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3e",
+          "row": 19,
+          "column": 1,
+          "deposited_label": "C26:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "HexCer N-acyl C16:0",
+      "lipid_class": "HexCer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          16,
+          0
+        ]
+      ],
+      "parsed_component": "FA 16:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-HexCer-16:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2g",
+          "row": 7,
+          "column": 12,
+          "deposited_label": "C16:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3f",
+          "row": 8,
+          "column": 1,
+          "deposited_label": "C16:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "HexCer N-acyl C18:0",
+      "lipid_class": "HexCer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          18,
+          0
+        ]
+      ],
+      "parsed_component": "FA 18:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-HexCer-18:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2g",
+          "row": 8,
+          "column": 12,
+          "deposited_label": "C18:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3f",
+          "row": 9,
+          "column": 1,
+          "deposited_label": "C18:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "HexCer N-acyl C20:0",
+      "lipid_class": "HexCer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          20,
+          0
+        ]
+      ],
+      "parsed_component": "FA 20:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-HexCer-20:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2g",
+          "row": 9,
+          "column": 12,
+          "deposited_label": "C20:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3f",
+          "row": 10,
+          "column": 1,
+          "deposited_label": "C20:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "HexCer N-acyl C22:0",
+      "lipid_class": "HexCer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          22,
+          0
+        ]
+      ],
+      "parsed_component": "FA 22:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-HexCer-22:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2g",
+          "row": 10,
+          "column": 12,
+          "deposited_label": "C22:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3f",
+          "row": 11,
+          "column": 1,
+          "deposited_label": "C22:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "HexCer N-acyl C24:0",
+      "lipid_class": "HexCer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          0
+        ]
+      ],
+      "parsed_component": "FA 24:0",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-HexCer-24:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2g",
+          "row": 11,
+          "column": 12,
+          "deposited_label": "C24:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3f",
+          "row": 13,
+          "column": 1,
+          "deposited_label": "C24:0"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "HexCer N-acyl C24:1",
+      "lipid_class": "HexCer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          1
+        ]
+      ],
+      "parsed_component": "FA 24:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-HexCer-24:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 2.xlsx",
+          "source_sha256": "dc059843a199d89aa5c75b2fccfd011edbaa3353d59b6f8e43a3f614a4f6dde2",
+          "sheet": "Supplementary Fig. 2g",
+          "row": 12,
+          "column": 12,
+          "deposited_label": "C24:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3f",
+          "row": 14,
+          "column": 1,
+          "deposited_label": "C24:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_neuron|0h",
+        "cers6_neuron|3h",
+        "cers6_neuron|6h",
+        "cers6_neuron|9h",
+        "cers6_neuron|12h",
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "cers6_hypothalamus_2023",
+      "original_name": "HexCer N-acyl C22:1",
+      "lipid_class": "HexCer",
+      "partial_role": "N_acyl",
+      "explicit_acyl_coordinates": [
+        [
+          22,
+          1
+        ]
+      ],
+      "parsed_component": "FA 22:1",
+      "structural_resolution": "PARTIAL_N_ACYL",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-cers6_hypothalamus_2023-HexCer-22:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/cers6_extracted/Source Data Supplementary Fig. 3.xlsx",
+          "source_sha256": "4c519e1fd79bcb163b26c41407e344871b7dd935557fb3579c64e4134fd46890",
+          "sheet": "Supplementary Fig. 3f",
+          "row": 12,
+          "column": 1,
+          "deposited_label": "C22:1"
+        }
+      ],
+      "affected_profiles": [
+        "cers6_mouse|HFD"
+      ],
+      "nomenclature_evidence": "Original workbook explicit Acyl chain length header",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "Cer N-acyl 14:0",
+      "lipid_class": "Cer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          14,
+          0
+        ]
+      ],
+      "parsed_component": "FA 14:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-Cer-14:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 62,
+          "column": 1,
+          "deposited_label": "14:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 11,
+          "column": 1,
+          "deposited_label": "14:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "Cer N-acyl 16:0",
+      "lipid_class": "Cer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          16,
+          0
+        ]
+      ],
+      "parsed_component": "FA 16:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-Cer-16:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 63,
+          "column": 1,
+          "deposited_label": "16:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 12,
+          "column": 1,
+          "deposited_label": "16:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "Cer N-acyl 18:0",
+      "lipid_class": "Cer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          18,
+          0
+        ]
+      ],
+      "parsed_component": "FA 18:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-Cer-18:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 64,
+          "column": 1,
+          "deposited_label": "18:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 13,
+          "column": 1,
+          "deposited_label": "18:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "Cer N-acyl 20:0",
+      "lipid_class": "Cer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          20,
+          0
+        ]
+      ],
+      "parsed_component": "FA 20:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-Cer-20:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 65,
+          "column": 1,
+          "deposited_label": "20:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 14,
+          "column": 1,
+          "deposited_label": "20:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "Cer N-acyl 22:0",
+      "lipid_class": "Cer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          22,
+          0
+        ]
+      ],
+      "parsed_component": "FA 22:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-Cer-22:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 66,
+          "column": 1,
+          "deposited_label": "22:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 15,
+          "column": 1,
+          "deposited_label": "22:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "Cer N-acyl 24:0",
+      "lipid_class": "Cer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          0
+        ]
+      ],
+      "parsed_component": "FA 24:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-Cer-24:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 67,
+          "column": 1,
+          "deposited_label": "24:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 16,
+          "column": 1,
+          "deposited_label": "24:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "Cer N-acyl 24:1",
+      "lipid_class": "Cer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          1
+        ]
+      ],
+      "parsed_component": "FA 24:1",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-Cer-24:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 68,
+          "column": 1,
+          "deposited_label": "24:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 17,
+          "column": 1,
+          "deposited_label": "24:1"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "Cer N-acyl 26:0",
+      "lipid_class": "Cer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          26,
+          0
+        ]
+      ],
+      "parsed_component": "FA 26:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-Cer-26:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 69,
+          "column": 1,
+          "deposited_label": "26:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 18,
+          "column": 1,
+          "deposited_label": "26:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "SM N-acyl 14:0",
+      "lipid_class": "SM",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          14,
+          0
+        ]
+      ],
+      "parsed_component": "FA 14:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-SM-14:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 82,
+          "column": 1,
+          "deposited_label": "14:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 30,
+          "column": 1,
+          "deposited_label": "14:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "SM N-acyl 16:0",
+      "lipid_class": "SM",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          16,
+          0
+        ]
+      ],
+      "parsed_component": "FA 16:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-SM-16:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 83,
+          "column": 1,
+          "deposited_label": "16:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 31,
+          "column": 1,
+          "deposited_label": "16:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "SM N-acyl 18:0",
+      "lipid_class": "SM",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          18,
+          0
+        ]
+      ],
+      "parsed_component": "FA 18:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-SM-18:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 84,
+          "column": 1,
+          "deposited_label": "18:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 32,
+          "column": 1,
+          "deposited_label": "18:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "SM N-acyl 20:0",
+      "lipid_class": "SM",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          20,
+          0
+        ]
+      ],
+      "parsed_component": "FA 20:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-SM-20:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 85,
+          "column": 1,
+          "deposited_label": "20:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 33,
+          "column": 1,
+          "deposited_label": "20:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "SM N-acyl 22:0",
+      "lipid_class": "SM",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          22,
+          0
+        ]
+      ],
+      "parsed_component": "FA 22:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-SM-22:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 86,
+          "column": 1,
+          "deposited_label": "22:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 34,
+          "column": 1,
+          "deposited_label": "22:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "SM N-acyl 24:0",
+      "lipid_class": "SM",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          0
+        ]
+      ],
+      "parsed_component": "FA 24:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-SM-24:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 87,
+          "column": 1,
+          "deposited_label": "24:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 35,
+          "column": 1,
+          "deposited_label": "24:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "SM N-acyl 24:1",
+      "lipid_class": "SM",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          1
+        ]
+      ],
+      "parsed_component": "FA 24:1",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-SM-24:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 88,
+          "column": 1,
+          "deposited_label": "24:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 36,
+          "column": 1,
+          "deposited_label": "24:1"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "SM N-acyl 26:0",
+      "lipid_class": "SM",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          26,
+          0
+        ]
+      ],
+      "parsed_component": "FA 26:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-SM-26:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 89,
+          "column": 1,
+          "deposited_label": "26:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 37,
+          "column": 1,
+          "deposited_label": "26:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "HexCer N-acyl 16:0",
+      "lipid_class": "HexCer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          16,
+          0
+        ]
+      ],
+      "parsed_component": "FA 16:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-HexCer-16:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 102,
+          "column": 1,
+          "deposited_label": "16:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 49,
+          "column": 1,
+          "deposited_label": "16:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "HexCer N-acyl 18:0",
+      "lipid_class": "HexCer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          18,
+          0
+        ]
+      ],
+      "parsed_component": "FA 18:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-HexCer-18:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 103,
+          "column": 1,
+          "deposited_label": "18:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 50,
+          "column": 1,
+          "deposited_label": "18:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "HexCer N-acyl 20:0",
+      "lipid_class": "HexCer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          20,
+          0
+        ]
+      ],
+      "parsed_component": "FA 20:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-HexCer-20:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 104,
+          "column": 1,
+          "deposited_label": "20:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 51,
+          "column": 1,
+          "deposited_label": "20:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "HexCer N-acyl 22:0",
+      "lipid_class": "HexCer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          22,
+          0
+        ]
+      ],
+      "parsed_component": "FA 22:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-HexCer-22:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 105,
+          "column": 1,
+          "deposited_label": "22:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 52,
+          "column": 1,
+          "deposited_label": "22:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "HexCer N-acyl 24:0",
+      "lipid_class": "HexCer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          0
+        ]
+      ],
+      "parsed_component": "FA 24:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-HexCer-24:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 106,
+          "column": 1,
+          "deposited_label": "24:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 53,
+          "column": 1,
+          "deposited_label": "24:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "HexCer N-acyl 24:1",
+      "lipid_class": "HexCer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          24,
+          1
+        ]
+      ],
+      "parsed_component": "FA 24:1",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-HexCer-24:1",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 107,
+          "column": 1,
+          "deposited_label": "24:1"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 54,
+          "column": 1,
+          "deposited_label": "24:1"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    },
+    {
+      "source_id": "islet_cers2_2023",
+      "original_name": "HexCer N-acyl 26:0",
+      "lipid_class": "HexCer",
+      "partial_role": "author_chain_label_role_unverified",
+      "explicit_acyl_coordinates": [
+        [
+          26,
+          0
+        ]
+      ],
+      "parsed_component": "FA 26:0",
+      "structural_resolution": "CLASS",
+      "species_identity": null,
+      "molecular_identity": null,
+      "rule_id": "PARTIAL-islet_cers2_2023-HexCer-26:0",
+      "source_evidence": [
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 1",
+          "row": 108,
+          "column": 1,
+          "deposited_label": "26:0"
+        },
+        {
+          "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/breakthrough_20261202/data/numerical/islet_41556_2022_1027_MOESM4_ESM.xlsx",
+          "source_sha256": "d07fc820298b45f75d05e9802d92e1d46e2e3f69117f63ec65e162245508128c",
+          "sheet": "SFigure 2",
+          "row": 55,
+          "column": 1,
+          "deposited_label": "26:0"
+        }
+      ],
+      "affected_profiles": [
+        "islet2023|islet",
+        "islet2023|INS1E"
+      ],
+      "nomenclature_evidence": "Original workbook chain labels under class sections; N-acyl role not independently established, so no chain fingerprint admission",
+      "maximum_resolution": "PARTIAL_N_ACYL",
+      "measurement_contract": "Only mutually exclusive source N-acyl bins; no inferred LCB; quantities retained per source channel"
+    }
+  ]
+}

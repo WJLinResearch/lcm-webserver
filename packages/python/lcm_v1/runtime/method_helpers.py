@@ -42,25 +42,46 @@ def _native(o):
    dd=o.get(k,{})
    if dd:
     keys=sorted(dd);z=np.column_stack([dd[k] for k in keys]);e,se=estimate(z,o);out[b]=dict(keys=keys,z=z,e=e,se=se)
-  return out
- with warnings.catch_warnings():
-  warnings.simplefilter('ignore');out=ns['extract'](o)
- if o.get('class_quantities'):
-  # This is the frozen class-only native adapter: it supplies a response and
-  # keys but no validated sample-level z/QC view. No parent species are invented.
-  dd=o['class_quantities'];kk=sorted(dd);z=np.log2(np.column_stack([dd[k] for k in kk]));e,se=estimate(z,o);out['C1']=dict(keys=kk,e=e,se=se,z=None)
- if o.get('partial_acyl_quantities'):
-  # The current stripped partial-chain adapter has no validated original pooled
-  # z matrix. Do not manufacture grouped individual-chain eligibility from it.
-  out.pop('A1',None)
+  return {k:filtered for k,v in out.items() if (filtered:=filter_vector(v))}
+ # Only the four approved native levels are constructed. Linear quantities are
+ # pooled before logarithms; published effect summaries are never pooled.
+ out={}
+ if o.get('summary_only'):
+  kk=sorted(o.get('summary',{}));out['S1']=dict(keys=kk,e=np.asarray([o['summary'][k] for k in kk]),z=None)
+ else:
+  for base,field in [('S1','parents'),('S2','mols')]:
+   dd=o.get(field,{})
+   if dd:
+    kk=sorted(dd);z=np.log2(np.column_stack([dd[k] for k in kk]));e,se=estimate(z,o);out[base]=dict(keys=kk,z=z,e=e,se=se)
+  pools={};members={}
+  for k,v in o.get('parents',{}).items():
+   cls=properties(k)['class'];pools.setdefault(cls,[]).append(v);members.setdefault(cls,[]).append(k)
+  dd={c:observed_sum(v,axis=0) for c,v in pools.items() if len(v)>=ns['CFG']['class_minimum_species']}
+  audit={c:member_coverage(pools[c],o,members[c]) for c in dd}
+  dd.update(o.get('class_quantities',{}))
+  for c in o.get('class_quantities',{}):
+   audit[c]=o.get('_lower_resolution_provenance',{}).get(c,{}).get('member_coverage',member_coverage([dd[c]],o,[c]))
+  if dd:
+   kk=sorted(dd);z=np.log2(np.column_stack([dd[k] for k in kk]));e,se=estimate(z,o);out['C1']=dict(keys=kk,z=z,e=e,se=se,member_coverage=audit)
+  acyl={};members={}
+  for k,v in o.get('mols',{}).items():
+   a=o['mol_meta'][k]
+   for chain,count in Counter(a['acyl']).items():
+    key=a['cls']+'|'+str(chain[0])+':'+str(chain[1]);acyl.setdefault(key,[]).append(count*v);members.setdefault(key,[]).append(k)
+  dd={k:observed_sum(v,axis=0) for k,v in acyl.items()};audit={k:member_coverage(acyl[k],o,members[k]) for k in dd}
+  for (cls,(c,d)),v in o.get('partial_acyl_quantities',{}).items():
+   key=cls+'|'+str(c)+':'+str(d)
+   if key not in dd:dd[key]=v;audit[key]=member_coverage([v],o,[key])
+  if dd:
+   kk=sorted(dd);z=np.log2(np.column_stack([dd[k] for k in kk]));e,se=estimate(z,o);out['A1']=dict(keys=kk,z=z,e=e,se=se,member_coverage=audit)
  if o.get('quantification')=='species_specific_normalization:verified_class_molar_fraction':
   # Fractions calibrated within a class do not reveal between-class abundance.
   out.pop('C1',None)
- return {k:v for k,v in out.items() if k in ['S1','S2','C1','A1'] and (k in ['S1','S2'] or pooling_legal(o))}
+ return {k:filtered for k,v in out.items() if k in ['S1','S2','C1','A1'] and (k in ['S1','S2'] or pooling_legal(o)) and (filtered:=filter_vector(v))}
 
 def clean_profile(o):
  if o.get('_conversion_contract'):
-  from lcm_integrity.contract import clean_measurements
+  from lcm_v1.runtime.measurement_contract import clean_measurements
   return clean_measurements(o)
  o=dict(o);drops=[]
  for kind in ['parents','mols']:
@@ -94,11 +115,15 @@ def view(o,b,mode):
  v=native(o).get(b)
  if not v or mode=='matched':return None
  if mode=='study':
-  if not percentage_legal(o) or not o['parents']:return None
-  full=np.sum(list(o['parents'].values()),axis=0)
+  if not percentage_legal(o):return None
+  if b=='C1' and o.get('class_quantities'):
+   extra=o['class_quantities'];values=[v for k,v in o['parents'].items() if properties(k)['class'] not in extra]+list(extra.values())
+  else:values=list(o['parents'].values())
+  if not values:return None
+  full=observed_sum(values,axis=0)
   if np.any(full<=0):return None
   if v.get('z') is None:return None
-  z=v['z']-np.log2(full[:,None]);e,se=estimate(z,o);return dict(keys=v['keys'],z=z,e=e,se=se)
+  z=v['z']-np.log2(full[:,None]);e,se=estimate(z,o);return filter_vector(dict(keys=v['keys'],z=z,e=e,se=se,denominator=full,denominator_coverage=member_coverage(values,o),member_coverage=v.get('member_coverage',{})))
  return v
 
 def biological_qc(o,design_verified,seed=0):

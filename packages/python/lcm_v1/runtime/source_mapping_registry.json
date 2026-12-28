@@ -1,0 +1,2502 @@
+{
+  "version": "source-map-20261224-2",
+  "mappings": [
+    {
+      "rule_id": "S-MERONI-3",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PI(32:1) (% PI/PI tot)",
+      "normalized_name": "PI(32:1)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 3,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-4",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PI(34:2) (% PI/PI tot)",
+      "normalized_name": "PI(34:2)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 4,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-5",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PI(34:1) (% PI/PI tot)",
+      "normalized_name": "PI(34:1)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 5,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-6",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PI(36:4) (% PI/PI tot)",
+      "normalized_name": "PI(36:4)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 6,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-7",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PI(36:2) (% PI/PI tot)",
+      "normalized_name": "PI(36:2)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 7,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-8",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PI(38:5) (% PI/PI tot)",
+      "normalized_name": "PI(38:5)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 8,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-9",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PI(38:4)(% PI/PI tot)",
+      "normalized_name": "PI(38:4)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 9,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-10",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PI(38:3) (% PI/PI tot)",
+      "normalized_name": "PI(38:3)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 10,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-11",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PI(40:6) (% PI/PI tot)",
+      "normalized_name": "PI(40:6)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 11,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-12",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PI(40:5) (% PI/PI tot)",
+      "normalized_name": "PI(40:5)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 12,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-13",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "DAG 32:1 (%DAG/DAG tot)",
+      "normalized_name": "DAG 32:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 13,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-14",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "DAG 32:0 (%DAG/DAG tot)",
+      "normalized_name": "DAG 32:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 14,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-15",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "DAG 34:2 (%DAG/DAG tot)",
+      "normalized_name": "DAG 34:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 15,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-16",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "DAG 34:1 (%DAG/DAG tot)",
+      "normalized_name": "DAG 34:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 16,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-17",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "DAG 36:3 (%DAG/DAG tot)",
+      "normalized_name": "DAG 36:3",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 17,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-18",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "DAG 38:5 (%DAG/DAG tot)",
+      "normalized_name": "DAG 38:5",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 18,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-19",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "DAG 38:4 (%DAG/DAG tot)",
+      "normalized_name": "DAG 38:4",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 19,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-20",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 42:0 (%TAG/TAG tot)",
+      "normalized_name": "TAG 42:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 20,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-21",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 44:1 (%TAG/TAG tot)",
+      "normalized_name": "TAG 44:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 21,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-22",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 46:2 (%TAG/TAG tot)",
+      "normalized_name": "TAG 46:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 22,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-23",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 46:0 (%TAG/TAG tot)",
+      "normalized_name": "TAG 46:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 23,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-24",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 48:3 (%TAG/TAG tot)",
+      "normalized_name": "TAG 48:3",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 24,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-25",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 48:2 (%TAG/TAG tot)",
+      "normalized_name": "TAG 48:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 25,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-26",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 48:1 (%TAG/TAG tot)",
+      "normalized_name": "TAG 48:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 26,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-27",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 48:0 (%TAG/TAG tot)",
+      "normalized_name": "TAG 48:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 27,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-28",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 50:4 (%TAG/TAG tot)",
+      "normalized_name": "TAG 50:4",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 28,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-29",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 50:3 (%TAG/TAG tot)",
+      "normalized_name": "TAG 50:3",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 29,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-30",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 50:2  (%TAG/TAG tot)",
+      "normalized_name": "TAG 50:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 30,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-31",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 50:1 (%TAG/TAG tot)",
+      "normalized_name": "TAG 50:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 31,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-32",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 50:0 (%TAG/TAG tot)",
+      "normalized_name": "TAG 50:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 32,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-33",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 52:4 (%TAG/TAG tot)",
+      "normalized_name": "TAG 52:4",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 33,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-34",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 52:3 (%TAG/TAG tot)",
+      "normalized_name": "TAG 52:3",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 34,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-35",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 52:2 (%TAG/TAG tot)",
+      "normalized_name": "TAG 52:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 35,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-36",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 52:1 (%TAG/TAG tot)",
+      "normalized_name": "TAG 52:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 36,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-37",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 52:0 (%TAG/TAG tot)",
+      "normalized_name": "TAG 52:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 37,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-38",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 54:5 (%TAG/TAG tot)",
+      "normalized_name": "TAG 54:5",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 38,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-39",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 54:4 (%TAG/TAG tot)",
+      "normalized_name": "TAG 54:4",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 39,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-40",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 54:3 (%TAG/TAG tot)",
+      "normalized_name": "TAG 54:3",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 40,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-41",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 54:2 (%TAG/TAG tot)",
+      "normalized_name": "TAG 54:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 41,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-42",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 54:1 (%TAG/TAG tot)",
+      "normalized_name": "TAG 54:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 42,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-43",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 56:8 (%TAG/TAG tot)",
+      "normalized_name": "TAG 56:8",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 43,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-44",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 56:7 (%TAG/TAG tot)",
+      "normalized_name": "TAG 56:7",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 44,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-45",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 56:6 (%TAG/TAG tot)",
+      "normalized_name": "TAG 56:6",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 45,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-46",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 56:3 (%TAG/TAG tot)",
+      "normalized_name": "TAG 56:3",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 46,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-47",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 56:2 (%TAG/TAG tot)",
+      "normalized_name": "TAG 56:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 47,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-48",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 56:1 (%TAG/TAG tot)",
+      "normalized_name": "TAG 56:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 48,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-49",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 58:8 (%TAG/TAG tot)",
+      "normalized_name": "TAG 58:8",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 49,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-50",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 58:7 (%TAG/TAG tot)",
+      "normalized_name": "TAG 58:7",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 50,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-51",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 58:2 (%TAG/TAG tot)",
+      "normalized_name": "TAG 58:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 51,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-52",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 58:1 (%TAG/TAG tot)",
+      "normalized_name": "TAG 58:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 52,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-53",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 60:8 (%TAG/TAG tot)",
+      "normalized_name": "TAG 60:8",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 53,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-54",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 60:5 (%TAG/TAG tot)",
+      "normalized_name": "TAG 60:5",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 54,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-55",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 60:3 (%TAG/TAG tot)",
+      "normalized_name": "TAG 60:3",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 55,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-56",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "TAG 60:2 (%TAG/TAG tot)",
+      "normalized_name": "TAG 60:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 56,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-57",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "LysoPC C14:0 (%LysoPC/LysoPC tot)",
+      "normalized_name": "LPC 14:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 57,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-58",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "LysoPC C16:1 (%LysoPC/LysoPC tot)",
+      "normalized_name": "LPC 16:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 58,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-59",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "LysoPC C16:0 (%LysoPC/LysoPC tot)",
+      "normalized_name": "LPC 16:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 59,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-60",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "LysoPC C18:2 (%LysoPC/LysoPC tot)",
+      "normalized_name": "LPC 18:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 60,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-61",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "LysoPC C18:1 (%LysoPC/LysoPC tot)",
+      "normalized_name": "LPC 18:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 61,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-62",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "LysoPC C18:0 (%LysoPC/LysoPC tot)",
+      "normalized_name": "LPC 18:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 62,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-63",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "LysoPC C20:4 (%LysoPC/LysoPC tot)",
+      "normalized_name": "LPC 20:4",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 63,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-64",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "LysoPC C22:6 (%LysoPC/LysoPC tot)",
+      "normalized_name": "LPC 22:6",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 64,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-65",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C28:0 (%PC/PC tot)",
+      "normalized_name": "PC 28:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 65,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-66",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C30:0 (%PC/PC tot)",
+      "normalized_name": "PC 30:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 66,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-67",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C32:3 (%PC/PC tot)",
+      "normalized_name": "PC 32:3",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 67,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-68",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C32:2 (%PC/PC tot)",
+      "normalized_name": "PC 32:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 68,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-69",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C32:1 (%PC/PC tot)",
+      "normalized_name": "PC 32:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 69,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-70",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C32:0 (%PC/PC tot)",
+      "normalized_name": "PC 32:0",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 70,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-71",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C34:3 (%PC/PC tot)",
+      "normalized_name": "PC 34:3",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 71,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-72",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C34:2 (%PC/PC tot)",
+      "normalized_name": "PC 34:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 72,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-73",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C34:1 (%PC/PC tot)",
+      "normalized_name": "PC 34:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 73,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-74",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C36:5 (%PC/PC tot)",
+      "normalized_name": "PC 36:5",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 74,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-75",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C36:4 (%PC/PC tot)",
+      "normalized_name": "PC 36:4",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 75,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-76",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C36:3 (%PC/PC tot)",
+      "normalized_name": "PC 36:3",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 76,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-77",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C36:2 (%PC/PC tot)",
+      "normalized_name": "PC 36:2",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 77,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-78",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C36:1 (%PC/PC tot)",
+      "normalized_name": "PC 36:1",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 78,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-79",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C38:6 (%PC/PC tot)",
+      "normalized_name": "PC 38:6",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 79,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-80",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C38:5 (%PC/PC tot)",
+      "normalized_name": "PC 38:5",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 80,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-81",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C38:4 (%PC/PC tot)",
+      "normalized_name": "PC 38:4",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 81,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-82",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C38:3 (%PC/PC tot)",
+      "normalized_name": "PC 38:3",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 82,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-83",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "PC aa C40:6 (%PC/PC tot)",
+      "normalized_name": "PC 40:6",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 83,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-84",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "SM(d18:0/14:0) (%SM/ SM tot)",
+      "normalized_name": "SM(d18:0/14:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 84,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-85",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "SM(d18:0/16:0)(%SM/ SM tot)",
+      "normalized_name": "SM(d18:0/16:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 85,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-86",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "SM(d16:1/18:1) or SM(d18:2/16:0)(%SM/ SM tot)",
+      "normalized_name": "SM(d16:1/18:1)|SM(d18:2/16:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 86,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-87",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "SM(d16:1/22:0)(%SM/ SM tot)",
+      "normalized_name": "SM(d16:1/22:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 87,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-88",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "SM(d16:1/24:1)+(d18:1/22:1)+(d18:2/22:0)(%SM/ SM tot)",
+      "normalized_name": "SM(d16:1/24:1)|SM(d18:1/22:1)|SM(d18:2/22:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 88,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-89",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "SM(d18:2/24:1)(%SM/ SM tot)",
+      "normalized_name": "SM(d18:2/24:1)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 89,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-90",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:1/16:0)  (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:1/16:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 90,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-91",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:0/16:0) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:0/16:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 91,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-92",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:1/18:0)+(d18:0/18:1) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:1/18:0)|Cer(d18:0/18:1)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 92,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-93",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:0/18:0) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:0/18:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 93,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-94",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:1/20:0) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:1/20:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 94,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-95",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:0/20:0) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:0/20:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 95,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-96",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:1/22:0) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:1/22:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 96,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-97",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:0/22:0) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:0/22:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 97,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-98",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:1/24:1(15Z)) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:1/24:1(15Z))",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 98,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-99",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:1/24:0)+(d18:0/24:1) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:1/24:0)|Cer(d18:0/24:1)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 99,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-100",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:0/24:0) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:0/24:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 100,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-101",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:1/25:0) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:1/25:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 101,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-102",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:1/26:1(17Z)) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:1/26:1(17Z))",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 102,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-103",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:1/26:0)+(d18:0/26:1) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:1/26:0)|Cer(d18:0/26:1)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 103,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-MERONI-104",
+      "source_id": "meroni_hepg2_mboat7_tm6sf2_2022",
+      "original_name": "Cer(d18:0/26:0) (%Cer/Cer tot)",
+      "normalized_name": "Cer(d18:0/26:0)",
+      "evidence_reference": "doi:10.1016/j.jcmgh.2021.11.007; /Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/reviewer_resolution_20261205/data/cmgh_table1.xlsx",
+      "source_sha256": "d3e62611e3fd45a3c13578672a13a3064d1466caf111dd8a0c5c8b3251033721",
+      "source_row_locator": {
+        "sheet": "Suppl Materials 1",
+        "row": 104,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "measurement_scale": "within_class_percentage; published_group_summary_only",
+      "no_cross_class_pooling": true,
+      "naming_convention": "explicit_deposited_composition",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-89",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:0;16:0",
+      "normalized_name": "SM d18:0/16:0",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 89,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-90",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:0;18:0",
+      "normalized_name": "SM d18:0/18:0",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 90,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-91",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:0;22:0",
+      "normalized_name": "SM d18:0/22:0",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 91,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-92",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;14:0",
+      "normalized_name": "SM d18:1/14:0",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 92,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-93",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;16:0",
+      "normalized_name": "SM d18:1/16:0",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 93,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-94",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;16:1",
+      "normalized_name": "SM d18:1/16:1",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 94,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-95",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;18:0",
+      "normalized_name": "SM d18:1/18:0",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 95,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-96",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;18:1",
+      "normalized_name": "SM d18:1/18:1",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 96,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-97",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;20:0",
+      "normalized_name": "SM d18:1/20:0",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 97,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-98",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;22:0",
+      "normalized_name": "SM d18:1/22:0",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 98,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-99",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;22:1",
+      "normalized_name": "SM d18:1/22:1",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 99,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-100",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;24:0",
+      "normalized_name": "SM d18:1/24:0",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 100,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-101",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;24:1",
+      "normalized_name": "SM d18:1/24:1",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 101,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-102",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;24:2",
+      "normalized_name": "SM d18:1/24:2",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 102,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-HELA-SM-103",
+      "source_id": "hela_drugs_2019",
+      "original_name": "SM d18:1;24:2-OH",
+      "normalized_name": "SM d18:1/24:2;O",
+      "evidence_reference": "doi:10.3390/biom9020042; /Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_file": "/Volumes/T500/Research/lipid-perturbation/atlas_reconstruction_20261204/data/public_reconstruction_inputs/preliminary_study_v1_20261202/data/public_downloads/drug_screen_supp/STable1_r1.xls",
+      "source_sha256": "614f008ac0101e416342ba54e4eaffa02f1c55681f79740aa29d1423023c8c77",
+      "source_row_locator": {
+        "sheet": "STable1_r1",
+        "row": 103,
+        "column": 1
+      },
+      "status": "accepted_name_transcription",
+      "maximum_resolution": "MOLECULAR_SPECIES",
+      "naming_convention": "explicit_LCB_and_N_acyl_semicolon_separator",
+      "structural_inference": false
+    },
+    {
+      "rule_id": "S-AGER-CID-44260138",
+      "source_id": "MW_ST000684_AGER",
+      "original_name": "SM 32:0; [M]+@5.36",
+      "normalized_name": "SM 32:0;O2",
+      "canonical_identity": "SM 32:0;O2",
+      "source_file": "/Volumes/T500/Research/LCM-v1.1/no_lipogrid_20261205/data/workbench/ST000684/AN001055_mwtab.json",
+      "source_sha256": "5c610a7cf0d24054567e45149d213431c164ef72000582bda735a49346495ea8",
+      "source_row_locator": {
+        "analysis_id": "AN001055",
+        "metabolites_json_index_zero_based": 93,
+        "data_json_index_zero_based": 93
+      },
+      "evidence_reference": "AN001055 MS_METABOLITE_DATA/Metabolites/93; PubChem CID 44260138; /Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json; sha256:effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23",
+      "additional_evidence": [
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json",
+          "sha256": "effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23"
+        },
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_PUBCHEM_RETRIEVAL.json",
+          "sha256": "34fe536d3e348f75e8d1011819dc10fc828c806f2692764237175fdbdf2bf8e0"
+        }
+      ],
+      "status": "accepted_source_identifier_species_projection",
+      "naming_convention": "deposited_identifier_and_exact_formula_bound_sum_composition",
+      "maximum_resolution": "SPECIES",
+      "mapping_version": "source-map-20261224-2",
+      "structural_inference": false,
+      "molecular_structure_imported": false,
+      "measured_structure_resolution": "species_only; deposited CID does not establish measured LCB/N-acyl or stereochemistry",
+      "measurement_scale": "peak area normalized",
+      "no_cross_class_pooling": true,
+      "pubchem_cid": "44260138",
+      "expected_formula": "C37H77N2O6P"
+    },
+    {
+      "rule_id": "S-AGER-CID-11433862",
+      "source_id": "MW_ST000684_AGER",
+      "original_name": "SM 32:1; [M+Na]+@5.06",
+      "normalized_name": "SM 32:1;O2",
+      "canonical_identity": "SM 32:1;O2",
+      "source_file": "/Volumes/T500/Research/LCM-v1.1/no_lipogrid_20261205/data/workbench/ST000684/AN001055_mwtab.json",
+      "source_sha256": "5c610a7cf0d24054567e45149d213431c164ef72000582bda735a49346495ea8",
+      "source_row_locator": {
+        "analysis_id": "AN001055",
+        "metabolites_json_index_zero_based": 94,
+        "data_json_index_zero_based": 94
+      },
+      "evidence_reference": "AN001055 MS_METABOLITE_DATA/Metabolites/94; PubChem CID 11433862; /Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json; sha256:effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23",
+      "additional_evidence": [
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json",
+          "sha256": "effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23"
+        },
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_PUBCHEM_RETRIEVAL.json",
+          "sha256": "34fe536d3e348f75e8d1011819dc10fc828c806f2692764237175fdbdf2bf8e0"
+        }
+      ],
+      "status": "accepted_source_identifier_species_projection",
+      "naming_convention": "deposited_identifier_and_exact_formula_bound_sum_composition",
+      "maximum_resolution": "SPECIES",
+      "mapping_version": "source-map-20261224-2",
+      "structural_inference": false,
+      "molecular_structure_imported": false,
+      "measured_structure_resolution": "species_only; deposited CID does not establish measured LCB/N-acyl or stereochemistry",
+      "measurement_scale": "peak area normalized",
+      "no_cross_class_pooling": true,
+      "pubchem_cid": "11433862",
+      "expected_formula": "C37H75N2O6P"
+    },
+    {
+      "rule_id": "S-AGER-CID-52931139",
+      "source_id": "MW_ST000684_AGER",
+      "original_name": "SM 33:1; [M+Na]+@5.41",
+      "normalized_name": "SM 33:1;O2",
+      "canonical_identity": "SM 33:1;O2",
+      "source_file": "/Volumes/T500/Research/LCM-v1.1/no_lipogrid_20261205/data/workbench/ST000684/AN001055_mwtab.json",
+      "source_sha256": "5c610a7cf0d24054567e45149d213431c164ef72000582bda735a49346495ea8",
+      "source_row_locator": {
+        "analysis_id": "AN001055",
+        "metabolites_json_index_zero_based": 96,
+        "data_json_index_zero_based": 96
+      },
+      "evidence_reference": "AN001055 MS_METABOLITE_DATA/Metabolites/96; PubChem CID 52931139; /Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json; sha256:effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23",
+      "additional_evidence": [
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json",
+          "sha256": "effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23"
+        },
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_PUBCHEM_RETRIEVAL.json",
+          "sha256": "34fe536d3e348f75e8d1011819dc10fc828c806f2692764237175fdbdf2bf8e0"
+        }
+      ],
+      "status": "accepted_source_identifier_species_projection",
+      "naming_convention": "deposited_identifier_and_exact_formula_bound_sum_composition",
+      "maximum_resolution": "SPECIES",
+      "mapping_version": "source-map-20261224-2",
+      "structural_inference": false,
+      "molecular_structure_imported": false,
+      "measured_structure_resolution": "species_only; deposited CID does not establish measured LCB/N-acyl or stereochemistry",
+      "measurement_scale": "peak area normalized",
+      "no_cross_class_pooling": true,
+      "pubchem_cid": "52931139",
+      "expected_formula": "C38H77N2O6P"
+    },
+    {
+      "rule_id": "S-AGER-CID-52931167",
+      "source_id": "MW_ST000684_AGER",
+      "original_name": "SM 36:0; [M]+@6.70",
+      "normalized_name": "SM 36:0;O2",
+      "canonical_identity": "SM 36:0;O2",
+      "source_file": "/Volumes/T500/Research/LCM-v1.1/no_lipogrid_20261205/data/workbench/ST000684/AN001055_mwtab.json",
+      "source_sha256": "5c610a7cf0d24054567e45149d213431c164ef72000582bda735a49346495ea8",
+      "source_row_locator": {
+        "analysis_id": "AN001055",
+        "metabolites_json_index_zero_based": 101,
+        "data_json_index_zero_based": 101
+      },
+      "evidence_reference": "AN001055 MS_METABOLITE_DATA/Metabolites/101; PubChem CID 52931167; /Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json; sha256:effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23",
+      "additional_evidence": [
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json",
+          "sha256": "effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23"
+        },
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_PUBCHEM_RETRIEVAL.json",
+          "sha256": "34fe536d3e348f75e8d1011819dc10fc828c806f2692764237175fdbdf2bf8e0"
+        }
+      ],
+      "status": "accepted_source_identifier_species_projection",
+      "naming_convention": "deposited_identifier_and_exact_formula_bound_sum_composition",
+      "maximum_resolution": "SPECIES",
+      "mapping_version": "source-map-20261224-2",
+      "structural_inference": false,
+      "molecular_structure_imported": false,
+      "measured_structure_resolution": "species_only; deposited CID does not establish measured LCB/N-acyl or stereochemistry",
+      "measurement_scale": "peak area normalized",
+      "no_cross_class_pooling": true,
+      "pubchem_cid": "52931167",
+      "expected_formula": "C41H85N2O6P"
+    },
+    {
+      "rule_id": "S-AGER-CID-44260139",
+      "source_id": "MW_ST000684_AGER",
+      "original_name": "SM 36:1; [M]+@6.39",
+      "normalized_name": "SM 36:1;O2",
+      "canonical_identity": "SM 36:1;O2",
+      "source_file": "/Volumes/T500/Research/LCM-v1.1/no_lipogrid_20261205/data/workbench/ST000684/AN001055_mwtab.json",
+      "source_sha256": "5c610a7cf0d24054567e45149d213431c164ef72000582bda735a49346495ea8",
+      "source_row_locator": {
+        "analysis_id": "AN001055",
+        "metabolites_json_index_zero_based": 102,
+        "data_json_index_zero_based": 102
+      },
+      "evidence_reference": "AN001055 MS_METABOLITE_DATA/Metabolites/102; PubChem CID 44260139; /Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json; sha256:effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23",
+      "additional_evidence": [
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json",
+          "sha256": "effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23"
+        },
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_PUBCHEM_RETRIEVAL.json",
+          "sha256": "34fe536d3e348f75e8d1011819dc10fc828c806f2692764237175fdbdf2bf8e0"
+        }
+      ],
+      "status": "accepted_source_identifier_species_projection",
+      "naming_convention": "deposited_identifier_and_exact_formula_bound_sum_composition",
+      "maximum_resolution": "SPECIES",
+      "mapping_version": "source-map-20261224-2",
+      "structural_inference": false,
+      "molecular_structure_imported": false,
+      "measured_structure_resolution": "species_only; deposited CID does not establish measured LCB/N-acyl or stereochemistry",
+      "measurement_scale": "peak area normalized",
+      "no_cross_class_pooling": true,
+      "pubchem_cid": "44260139",
+      "expected_formula": "C41H83N2O6P"
+    },
+    {
+      "rule_id": "S-AGER-CID-44260131",
+      "source_id": "MW_ST000684_AGER",
+      "original_name": "SM 38:0; [M]+@7.29",
+      "normalized_name": "SM 38:0;O2",
+      "canonical_identity": "SM 38:0;O2",
+      "source_file": "/Volumes/T500/Research/LCM-v1.1/no_lipogrid_20261205/data/workbench/ST000684/AN001055_mwtab.json",
+      "source_sha256": "5c610a7cf0d24054567e45149d213431c164ef72000582bda735a49346495ea8",
+      "source_row_locator": {
+        "analysis_id": "AN001055",
+        "metabolites_json_index_zero_based": 105,
+        "data_json_index_zero_based": 105
+      },
+      "evidence_reference": "AN001055 MS_METABOLITE_DATA/Metabolites/105; PubChem CID 44260131; /Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json; sha256:effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23",
+      "additional_evidence": [
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json",
+          "sha256": "effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23"
+        },
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_PUBCHEM_RETRIEVAL.json",
+          "sha256": "34fe536d3e348f75e8d1011819dc10fc828c806f2692764237175fdbdf2bf8e0"
+        }
+      ],
+      "status": "accepted_source_identifier_species_projection",
+      "naming_convention": "deposited_identifier_and_exact_formula_bound_sum_composition",
+      "maximum_resolution": "SPECIES",
+      "mapping_version": "source-map-20261224-2",
+      "structural_inference": false,
+      "molecular_structure_imported": false,
+      "measured_structure_resolution": "species_only; deposited CID does not establish measured LCB/N-acyl or stereochemistry",
+      "measurement_scale": "peak area normalized",
+      "no_cross_class_pooling": true,
+      "pubchem_cid": "44260131",
+      "expected_formula": "C43H89N2O6P"
+    },
+    {
+      "rule_id": "S-AGER-CID-44260132",
+      "source_id": "MW_ST000684_AGER",
+      "original_name": "SM 40:0; [M]+@7.84",
+      "normalized_name": "SM 40:0;O2",
+      "canonical_identity": "SM 40:0;O2",
+      "source_file": "/Volumes/T500/Research/LCM-v1.1/no_lipogrid_20261205/data/workbench/ST000684/AN001055_mwtab.json",
+      "source_sha256": "5c610a7cf0d24054567e45149d213431c164ef72000582bda735a49346495ea8",
+      "source_row_locator": {
+        "analysis_id": "AN001055",
+        "metabolites_json_index_zero_based": 111,
+        "data_json_index_zero_based": 111
+      },
+      "evidence_reference": "AN001055 MS_METABOLITE_DATA/Metabolites/111; PubChem CID 44260132; /Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json; sha256:effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23",
+      "additional_evidence": [
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json",
+          "sha256": "effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23"
+        },
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_PUBCHEM_RETRIEVAL.json",
+          "sha256": "34fe536d3e348f75e8d1011819dc10fc828c806f2692764237175fdbdf2bf8e0"
+        }
+      ],
+      "status": "accepted_source_identifier_species_projection",
+      "naming_convention": "deposited_identifier_and_exact_formula_bound_sum_composition",
+      "maximum_resolution": "SPECIES",
+      "mapping_version": "source-map-20261224-2",
+      "structural_inference": false,
+      "molecular_structure_imported": false,
+      "measured_structure_resolution": "species_only; deposited CID does not establish measured LCB/N-acyl or stereochemistry",
+      "measurement_scale": "peak area normalized",
+      "no_cross_class_pooling": true,
+      "pubchem_cid": "44260132",
+      "expected_formula": "C45H93N2O6P"
+    },
+    {
+      "rule_id": "S-AGER-CID-44260133",
+      "source_id": "MW_ST000684_AGER",
+      "original_name": "SM 42:1; [M]+@8.09",
+      "normalized_name": "SM 42:1;O2",
+      "canonical_identity": "SM 42:1;O2",
+      "source_file": "/Volumes/T500/Research/LCM-v1.1/no_lipogrid_20261205/data/workbench/ST000684/AN001055_mwtab.json",
+      "source_sha256": "5c610a7cf0d24054567e45149d213431c164ef72000582bda735a49346495ea8",
+      "source_row_locator": {
+        "analysis_id": "AN001055",
+        "metabolites_json_index_zero_based": 117,
+        "data_json_index_zero_based": 117
+      },
+      "evidence_reference": "AN001055 MS_METABOLITE_DATA/Metabolites/117; PubChem CID 44260133; /Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json; sha256:effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23",
+      "additional_evidence": [
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_DEPOSITED_PUBCHEM_PROPERTIES.json",
+          "sha256": "effbc51d4eaeaad7f4ce52879a3369d2ae6d01b085af0a09fd10286e907fff23"
+        },
+        {
+          "path": "/Volumes/T500/Research/LCM_RECONSTRUCTION_1_1_0_DEV_20261224/evidence/AGER_PUBCHEM_RETRIEVAL.json",
+          "sha256": "34fe536d3e348f75e8d1011819dc10fc828c806f2692764237175fdbdf2bf8e0"
+        }
+      ],
+      "status": "accepted_source_identifier_species_projection",
+      "naming_convention": "deposited_identifier_and_exact_formula_bound_sum_composition",
+      "maximum_resolution": "SPECIES",
+      "mapping_version": "source-map-20261224-2",
+      "structural_inference": false,
+      "molecular_structure_imported": false,
+      "measured_structure_resolution": "species_only; deposited CID does not establish measured LCB/N-acyl or stereochemistry",
+      "measurement_scale": "peak area normalized",
+      "no_cross_class_pooling": true,
+      "pubchem_cid": "44260133",
+      "expected_formula": "C47H95N2O6P"
+    }
+  ],
+  "unresolved": []
+}

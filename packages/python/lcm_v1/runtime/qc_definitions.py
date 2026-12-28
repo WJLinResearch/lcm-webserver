@@ -3,7 +3,7 @@ import hashlib
 def subs(o, qi, ci):
     out = dict(o)
     ix = list(qi) + [o['nq'] + i for i in ci]
-    for name in ['parents', 'mols', 'class_quantities', 'partial_acyl_quantities', 'measurement_quantities']:
+    for name in ['parents', 'mols', 'log_values', 'molecular_log_values', 'class_quantities', 'partial_acyl_quantities', 'measurement_quantities']:
         if name in o:
             out[name] = {k: np.asarray(v)[ix] for k, v in o[name].items()}
     out.update(nq=len(qi), nc=len(ci), qn=[o['qn'][i] for i in qi], cn=[o['cn'][i] for i in ci])

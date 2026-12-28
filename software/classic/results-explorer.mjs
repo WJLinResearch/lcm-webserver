@@ -1,3 +1,4 @@
+import '/scroll-stability.mjs';
 import {qcLabel,qcText,qcTree} from './qc-display.mjs';
 // Original CERS2 controls and layout retained;onlyaggregatevalues leave the server.
 const $=id=>document.getElementById(id),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -61,7 +62,24 @@ async function render(){if(loading){rerender=true;return}loading=true;try{const 
  const classes=(view==='acyls'?d.available_classes:[...new Set(d.detail.rows.map(x=>x.lipid.split('|')[0].split(' ')[0]))]).sort();const selected=$('result-class').value;$('result-class').innerHTML='<option value="">All classes</option>'+classes.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');if(classes.includes(selected))$('result-class').value=selected;let rows=d.detail.rows.filter(x=>!$('result-class').value||x.lipid.startsWith($('result-class').value+' ')||x.lipid.startsWith($('result-class').value+'|'));
  const mode=$('result-measure').value;const values=rows.map(x=>({...x,left:mode==='response'?[x.query_response]:mode==='quantity'?x.query_amount:x.query_shared,right:mode==='response'?[x.reference_response]:mode==='quantity'?x.reference_amount:x.reference_shared}));const lim=Math.max(.001,...values.flatMap(x=>x.left.concat(x.right).filter(y=>y!==null).map(Math.abs)));renderDerivedBars(values,mode);$('comparison-table').innerHTML='<tr><th>Feature</th><th>Query</th><th>Reference</th><th>Pair contribution</th></tr>'+values.map(x=>`<tr><td>${esc(x.lipid)}</td><td>${x.left.map(format).join(' / ')}</td><td>${x.right.map(format).join(' / ')}</td><td>${format(d.detail.pair.features.find(y=>y.lipid===x.lipid)?.contribution)}</td></tr>`).join('');$('score-inputs').hidden=view!=='acyls';$('score-inputs-table').innerHTML='<tr><th>Feature</th><th>Query response</th><th>Reference response</th></tr>'+rows.map(x=>`<tr><td>${esc(x.lipid)}</td><td>${format(x.query_response)}</td><td>${format(x.reference_response)}</td></tr>`).join('');$('acyl-heatmap').hidden=view!=='acyls';$('heatmap-legend').textContent='Signed feature response;missing data are not zero-filled.';$('heatmap-table').innerHTML='<tr><th>Feature</th><th>Query</th><th>Reference</th></tr>'+rows.map(x=>`<tr><td>${esc(x.lipid)}</td><td style="background:${x.query_response<0?'#ecd9d8':'#c8e7df'}">${format(x.query_response)}</td><td style="background:${x.reference_response<0?'#ecd9d8':'#c8e7df'}">${format(x.reference_response)}</td></tr>`).join('');$('pathway-context').hidden=view!=='classes';$('species-level-control').hidden=view!=='species';$('acyl-scope-control').hidden=$('acyl-grouping-control').hidden=view!=='acyls';
  }catch(e){$('explorer-context').textContent=e.message}finally{loading=false;if(rerender){rerender=false;render()}}}
-for(const tab of document.querySelectorAll('#study-detail [data-view]')){tab.onclick=()=>{view=tab.dataset.view;for(const t of document.querySelectorAll('#study-detail [data-view]'))t.setAttribute('aria-selected',String(t===tab));render()};tab.onkeydown=e=>{const a=[...document.querySelectorAll('#study-detail [data-view]')];const i=a.indexOf(tab);const n={ArrowRight:(i+1)%a.length,ArrowLeft:(i+a.length-1)%a.length,Home:0,End:a.length-1}[e.key];if(n!==undefined){e.preventDefault();a[n].click();a[n].focus()}}}
+for(const tab of document.querySelectorAll('#study-detail [data-view]')){tab.onclick=()=>{view=tab.dataset.view;for(const t of document.querySelectorAll('#study-detail [data-view]'))t.setAttribute('aria-selected',String(t===tab));render()};tab.onkeydown=e=>{const a=[...document.querySelectorAll('#study-detail [data-view]')];const i=a.indexOf(tab);const n={ArrowRight:(i+1)%a.length,ArrowLeft:(i+a.length-1)%a.length,Home:0,End:a.length-1}[e.key];if(n!==undefined){e.preventDefault();a[n].click();a[n].focus({preventScroll:true})}}}
 for(const id of ['species-level','acyl-scope','acyl-grouping','result-class','result-measure'])$(id).onchange=render;
 $('reference-rank').onclick=e=>{const b=e.target.closest('[data-reference]');if(b){reference=b.dataset.reference;render()}};
 export async function openMeasurementDetail(){await render()}
+
+if(new URLSearchParams(location.search).get('embedded')==='ranking'){
+ document.body.classList.add('lcm-embedded-ranking');
+ // Match the embedding frame to its content without a second document scroller.
+ // Use the body extent, not document.scrollHeight (which includes the viewport).
+ let pending=false,lastHeight=0;
+ const notify=()=>{if(pending)return;pending=true;requestAnimationFrame(()=>{
+  pending=false;
+  const height=Math.ceil(document.body.getBoundingClientRect().height)+40;
+  if(height!==lastHeight){lastHeight=height;parent.postMessage({type:'LCM-frame-height',height},location.origin)}
+ })};
+ new ResizeObserver(notify).observe(document.body);
+ window.addEventListener('load',notify);window.addEventListener('resize',notify);
+ document.fonts?.ready.then(notify);
+ window.addEventListener('message',event=>{if(event.origin===location.origin&&event.source===parent&&event.data?.type==='LCM-frame-measure'){lastHeight=0;notify()}});
+ notify();
+}

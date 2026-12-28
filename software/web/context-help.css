@@ -1,0 +1,40 @@
+/* Concise contextual help; expansion does not change the page flow. */
+.compact-context-help{display:inline-block;position:static;margin-left:8px;vertical-align:middle}.compact-context-help>summary{display:grid;place-items:center;width:26px;height:26px;border:1px solid #a6bfbc;border-radius:50%;color:#176d66;background:#f7fbfa;list-style:none;cursor:pointer;font-size:14px}.compact-context-help>summary::-webkit-details-marker{display:none}.compact-context-help>p{position:absolute;z-index:20;top:auto;left:16px;right:16px;margin:0;padding:14px;width:auto;background:#fff;border:1px solid #bdd2cd;border-radius:8px;box-shadow:0 4px 15px #183b3b20;font-size:14px;line-height:1.55;color:#36515a}.reference-picker-title{display:flex;align-items:center;gap:8px}.reference-picker-title h3{margin:0}.rv-reference-qc{font-size:14px}.rv-metric strong{overflow-wrap:normal}.rv-header:has(.rv-reference-qc) .rv-metric:last-child strong{font-size:clamp(16px,2vw,23px)}
+html{overflow-anchor:none}
+.brand-mark{background:#245c50 url('/lcm-mark.svg') center/contain no-repeat}.brand-mark::after{display:none}
+
+.analysis-settings,.lipid-reference-picker,.profile-selected-match-summary,.rv-header{position:relative}
+
+@media(max-width:640px){.profile-result-tablist{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:6px!important;overflow:visible!important}.profile-result-tablist button{min-width:0!important;padding:10px 5px!important;white-space:normal!important;font-size:13px!important;line-height:1.35}}
+
+@media(max-width:640px){.rv-header:has(.rv-reference-qc) .rv-metric:last-child{flex-direction:column;align-items:flex-start;gap:2px}.rv-header:has(.rv-reference-qc) .rv-metric:last-child strong{white-space:nowrap;font-size:16px}}
+
+.comparison-metadata,.rv-plot{position:relative}.fingerprint-detail-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:8px;background:#edf4f3;border:1px solid #d5e1df;border-radius:8px}.fingerprint-detail-tabs button{min-width:0;background:transparent;color:#2d5052;border:1px solid transparent}.fingerprint-detail-tabs [aria-selected=true]{background:#fff;border-color:#bcd0ce;color:#176c64;font-weight:600;box-shadow:0 1px 4px #173c3c15}.fingerprint-detail-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;padding:16px 0}.fingerprint-detail-fields label{display:flex;flex-direction:column;gap:7px;font-weight:600}.fingerprint-detail-fields select{width:100%;font-weight:400}.summary-filter-row>[data-fingerprint-controls]{flex:1 1 100%;min-width:0}.rv-plot>h4:has(+.compact-context-help){display:inline-block;margin-right:5px}@media(max-width:640px){.fingerprint-detail-tabs button{font-size:13px;padding:12px 5px}.fingerprint-detail-fields{grid-template-columns:1fr}}
+
+/* Match Explore fingerprint tabs, including within the upload form. */
+#analysis .fingerprint-detail-tabs{gap:5px;padding:8px;margin:0 0 13px;border:1px solid #d8e2e9;border-radius:6px;background:#edf4f6}
+#analysis .fingerprint-detail-tabs button{min-height:44px;min-width:0;padding:7px 9px;margin:0;border:1px solid transparent;border-radius:7px;font-size:.9rem;line-height:1.55;font-weight:700;background:transparent;color:#375361;white-space:normal}
+#analysis .fingerprint-detail-tabs button[aria-selected=true]{color:#005d52;border-color:#bfdad6;background:#fff;box-shadow:0 2px 4px #214b4e0d}
+@media(max-width:650px){#analysis .fingerprint-detail-tabs button{font-size:.79rem;padding:7px 9px}}
+
+/* Shared original-green interface; QC and response-direction colors retain their semantics. */
+:root{--accent:#176d66;--ink:#253b38;--muted:#596c65;--line:#d8e2dd;--paper:#f4f7f5}
+a{color:#176d66}.panel,.chart-card{border-color:#dce5e0;box-shadow:0 3px 14px #294c3c0b}
+.workspace-tabs,.browse-subtabs,.rv-tabs{background:#eef4f1;border-color:#d5e1db}
+.workspace-tabs button,.browse-subtabs button,.rv-tabs button{color:#375b51}
+.workspace-tabs button[aria-selected=true],.browse-subtabs button[aria-selected=true],.rv-tabs button[aria-pressed=true]{background:#19716d;color:#fff;border-color:#19716d}
+#analysis .fingerprint-detail-tabs,.explorer-fingerprint-tabs{background:#edf4f2;border-color:#d4e1db}
+#analysis .fingerprint-detail-tabs button[aria-selected=true],.explorer-fingerprint-tabs button[aria-selected=true]{color:#176d66;border-color:#b4cbc1;background:#fff}
+.analysis-selection{background:#f6f9f7;border-color:#d5e1db}.analysis-selection legend{color:#3b5d52}
+.lcm-results .rv-tabs,.rv-lipid-tabs{display:flex;flex-wrap:wrap;gap:8px;padding:8px;border-bottom:1px solid #d8e2dd;background:#edf4f2}
+.lcm-results .rv-tabs button,.rv-lipid-tabs button{min-height:44px;padding:7px 12px;border:1px solid #bdd1c6;border-radius:7px;font-size:.9rem;line-height:1.55}
+.rv-lipid-tabs{background:#f7faf8;border:0}.rv-lipid-tabs button{color:#3b5c51;background:#fff}.rv-lipid-tabs button[aria-pressed=true]{color:#fff;background:#497b69;border-color:#497b69}
+.lcm-results .rv-header{background:#f7faf8}.lcm-results .rv-metric{background:#eef4f1}.lcm-results h2,.lcm-results h3{color:#28473d}
+.lcm-results [data-section=evidence] .rv-evidence-row{border-color:#d8e4dc}
+#analysis-controls{position:relative}#analysis-controls>h3{display:flex;align-items:center;gap:8px}
+
+.site-tabs a[aria-current=page]{background:#e8f2ed;color:#176d66;border-color:#b4cbc1}.lcm-results .rv-metrics{display:flex;flex-wrap:wrap;gap:10px 24px}.lcm-results .rv-metric{display:flex;align-items:baseline;gap:8px;background:transparent;padding:0}.lcm-results .rv-metric strong{color:#19716d;font-size:1.2rem}.lcm-results .rv-metric span{font-size:.84rem}.lcm-results .rv-header{padding:16px}.lcm-results .rv-header .rv-eyebrow{font-size:.7rem}
+
+.results-tabs{background:#edf4f2;border-color:#d8e2dd}.results-tabs button{color:#375b51;border-color:#bcd0c5}.results-tabs button[aria-selected=true]{background:#19716d;color:white;border-color:#19716d}.results-tabs.explorer-fingerprint-tabs button[aria-selected=true]{background:#fff;color:#176d66;border-color:#b4cbc1}.comparison-section>.results-tabs{gap:8px}.rv-metrics strong{color:#19716d}
+
+.rv-input-qc{display:flex;align-items:center;gap:4px;margin-top:9px;font-size:.84rem;color:#596c65}.rv-input-qc .compact-context-help{margin-left:2px}.rv-input-qc .compact-context-help>summary{width:23px;height:23px}

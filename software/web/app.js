@@ -338,7 +338,7 @@ function showPage(hash, moveFocus = false) {
   }
   analysis.showInput(workspace);
   if (workspace === 'study-detail') openMeasurementDetail();
-  document.title = page.id === 'home' ? 'LCM · Lipidomic Connectivity Map' :
+  document.title = page.id === 'home' ? 'LCM (Lipid Connectivity Map)' :
     page.querySelector('h2').textContent + ' · LCM';
   for (const link of siteTabs) {
     if (link.hash === '#' + navId) link.setAttribute('aria-current', 'page');
