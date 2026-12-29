@@ -4,7 +4,7 @@
   "atlas_profiles": 480,
   "formal_S1": 206,
   "strict_S1": 180,
-  "technical_S1": 353,
+  "technical_S1": 434,
   "configurations": 58,
   "production_deployed": true,
   "previous_candidate": "1.1.0.dev1+response1",
@@ -27,5 +27,7 @@
   "reference_layers_sha256": "8a56977b1a0c35df29f8b4789bc1756eb905bfd797d20e8f9b74e6c04ef6979d",
   "extension_status": "CORRECTED_SCIENTIFIC_RELEASE",
   "extension_method_digest": "2aca9c710c2ab354e5acce9c50efad6e16310505cc50334a6f7f443ff92a4f4b",
-  "default_analysis": "S1|abundance"
+  "default_analysis": "S1|abundance",
+  "exploratory_S1": 354,
+  "technical_S1_definition": "All profiles with technical Species Amount support; distinct from genetic Exploratory membership"
 }
