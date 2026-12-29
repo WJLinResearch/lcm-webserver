@@ -1,3 +1,7 @@
+# 1.1.4 (2026-12-30)
+
+Website-only patch: correct Citation DOI/version mapping; bound network/JSON-body waits and preserve retry guidance after startup failures. Python/R packages remain byte-identical 1.1.3. Scientific engine 1.1.1+sourcefix1 and all scientific settings are unchanged.
+
 # 1.1.3 (2026-12-30)
 
 Correct stale Explore query metadata after dataset links and tab switches; preserve one selected profile across shared selectors and rankings. Show executed selected/all fingerprint scope in immutable result context. Add the original vector workflow schematic, mobile selector layout correction and current formal download metadata. Scientific engine, QC, reference membership and numerical package code are unchanged.
