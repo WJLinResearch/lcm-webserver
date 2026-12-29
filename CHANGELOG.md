@@ -1,3 +1,7 @@
+# 1.1.5 (2026-12-30)
+
+Include the request helper in the explicit static-asset whitelist. Stage browser startup and 45-gene DECR2 download parity passed. Version 1.1.4 was not deployed to production; retain its repository history. Website-only changes retain Python/R 1.1.3 artifacts and scientific engine 1.1.1+sourcefix1.
+
 # 1.1.4 (2026-12-30)
 
 Website-only patch: correct Citation DOI/version mapping; bound network/JSON-body waits and preserve retry guidance after startup failures. Python/R packages remain byte-identical 1.1.3. Scientific engine 1.1.1+sourcefix1 and all scientific settings are unchanged.

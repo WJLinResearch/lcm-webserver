@@ -1,8 +1,8 @@
-# LCM 1.1.4
+# LCM 1.1.5
 
 LCM (Lipid Connectivity Map) retrieves experimentally observed lipidomic perturbation signatures from 480 Atlas profiles and 112 source families using 58 measurement-compatible fingerprints.
 
-Website software: **1.1.4**. Python distribution and R client: **1.1.3**, unchanged. Scientific engine: **1.1.1+sourcefix1**. Website interface: **2026.12.30.4**. Canonical anonymous service: https://lcm-analysis-219891166919.asia-east1.run.app/ . Source release: https://github.com/WJLinResearch/lcm-webserver/releases/tag/v1.1.4 . The release manifest records exact package and archive hashes.
+Website software: **1.1.5**. Python distribution and R client: **1.1.3**, unchanged. Scientific engine: **1.1.1+sourcefix1**. Website interface: **2026.12.30.5**. Canonical anonymous service: https://lcm-analysis-219891166919.asia-east1.run.app/ . Source release: https://github.com/WJLinResearch/lcm-webserver/releases/tag/v1.1.5 . The release manifest records exact package and archive hashes.
 
 This website-only patch corrects the Citation DOI/version mapping and adds bounded JSON requests plus explicit initial-load retry guidance. It retains the previous website input/state handling, JSON display serialization, export provenance, route-to-profile synchronization and query-selector consistency. Executed result headers retain the selected fingerprint list. Scientific formulas, input preparation, QC thresholds, reference membership, cohorts, weights and scientific conclusions are unchanged. Species Amount remains primary; All eligible fingerprints and Integrated provide complementary views.
 
