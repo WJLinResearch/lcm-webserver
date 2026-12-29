@@ -121,6 +121,9 @@ def register_unified(app,model):
   b=request.get_json();o=b.get('options',{});text=b.get('csv','') or ('Atlas profile '+str(o.get('atlas_query_id')))
   with core._ANALYSIS_LOCK:
    p=prepare(model,text,o);d=plan(model,p,o)
+  # Immutable execution metadata: saved in the private job plan and exports.
+  # This does not change parsing, eligibility, QC, similarity or ranking.
+  d['input_snapshot']=dict(label=str(b.get('input_label') or 'Uploaded/pasted signature')[:160],csv_sha256=hashlib.sha256(text.encode()).hexdigest(),input_records=d['input_records'],options=copy.deepcopy(o))
   if not d['tasks']:return jsonify(error='No eligible configuration-context combinations',plan=d),400
   # 58 configuration batches maximum; each batch contains separately labelled
   # contexts. Existing task, object, lease and storage limits remain unchanged.

@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "revision": "lcm-analysis-ui49-closure2-20261229",
+  "image": "asia-east1-docker.pkg.dev/dauntless-bay-473301-q3/lcm-images/lcm-analysis@sha256:5c023d1913f8842d3c2308d17f61cf965c86d1f61a921a7d4653e53b5c2c6f41",
+  "base_release": "1.1.0",
+  "UI": "2026.12.27.49 + execution-context reliability patch closure2",
+  "scientific_engine": "1.1.0.dev1+response1",
+  "limits_before": {
+    "resources": {
+      "limits": {
+        "cpu": "1",
+        "memory": "2Gi"
+      }
+    },
+    "concurrency": 1,
+    "timeout": 600,
+    "scaling": {
+      "autoscaling.knative.dev/maxScale": "1"
+    },
+    "service_scaling": {
+      "run.googleapis.com/scalingMode": "automatic"
+    }
+  },
+  "limits_after": {
+    "resources": {
+      "limits": {
+        "cpu": "1",
+        "memory": "2Gi"
+      }
+    },
+    "concurrency": 1,
+    "timeout": 600,
+    "scaling": {
+      "autoscaling.knative.dev/maxScale": "1"
+    },
+    "service_scaling": {
+      "run.googleapis.com/scalingMode": "automatic"
+    }
+  },
+  "checks": [
+    {
+      "path": "/api/health",
+      "HTTP": 200
+    },
+    {
+      "path": "/result-context.mjs",
+      "HTTP": 200
+    },
+    {
+      "path": "/reviewer-guidance.mjs",
+      "HTTP": 200
+    },
+    {
+      "path": "/reviewer-validation.json",
+      "HTTP": 200
+    },
+    {
+      "path": "/unified-interface.mjs",
+      "HTTP": 200
+    },
+    {
+      "path": "/tutorial",
+      "HTTP": 200
+    },
+    {
+      "path": "/license",
+      "HTTP": 200
+    },
+    {
+      "path": "/catalog.json.gz",
+      "HTTP": 404
+    },
+    {
+      "path": "/../packages/python/lcm_v1/response_annotations.json",
+      "HTTP": 404
+    },
+    {
+      "path": "/metadata_snapshot.json",
+      "HTTP": 404
+    }
+  ],
+  "rollback_revision": "lcm-analysis-ui49-release110-20261229",
+  "new_science": false,
+  "manuscript_submitted": false,
+  "version": "1.1.0+ui49.closure2",
+  "software_base_commit": "5fcdfda345ace97ed30a9eae868b245dc695b68c",
+  "source_snapshot_scope": "Author-owned code/presentation update only. Numerical measurements, source-binding recipe data and private operational inputs excluded.",
+  "historical_records": "Earlier DEPLOYED_VERSION/PREPARED_RELEASE_STATUS files describe their historical preparation state. This file describes the 2026-12-29 deployment."
+}

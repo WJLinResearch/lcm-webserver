@@ -6,7 +6,7 @@ async function loadCase(key,run=false){
  if(!$('unified-scope')){$('analysis-scope').value='single';$('analysis-mode').value='manual';$('analysis-mode').dispatchEvent(new Event('change'));}
  $('input-mode').value=o.input_mode;$('species').value=o.species;$('direction').value=o.direction;if($('unified-scope')){$('unified-scope').value='selected';window.LCMSelection?.reset();$('unified-scope').dispatchEvent(new Event('change'));}$('quantification').value=o.quantification;
  $('configuration').value=o.configuration;$('reference').value=o.reference_mode;$('query-source').value=o.query_source;
- $('csv-input').value=e.csv;$('known-failed').checked=false;$('units-verified').checked=false;$('paired').checked=false;
+ window.LCMInputLabel=(key==='decr2'?'DECR2 example':'CERS2 example');$('csv-input').value=e.csv;$('known-failed').checked=false;$('units-verified').checked=false;$('paired').checked=false;
  $('controls').value='';$('treatments').value='';$('sample-metadata').value='';$('qc-seed').value='0';
  let note=$('loaded-example-note');if(!note){note=document.createElement('p');note.id='loaded-example-note';note.className='micro';$('csv-input').closest('label').after(note)}note.textContent='Illustrative example · '+(key==='decr2'?'DECR2 · Human · LOF':'CERS2 · Mouse · LOF')+' · Species Amount · '+(e.csv.trim().split(/\r?\n/).length-1)+' input lipid rows. The source study is excluded from matching.';
  if(key==='cers2'&&$('unified-scope')){$('unified-scope').value='all';$('unified-scope').dispatchEvent(new Event('change'));note.textContent=note.textContent.replace('Species Amount','All supported fingerprints');}

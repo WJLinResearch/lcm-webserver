@@ -1,3 +1,7 @@
+# 1.1.0 UI49 closure2 (2026-12-29)
+
+Persist executed input/settings identity in job plans, previous-result warnings, export provenance, and research interpretation guidance. Package and scientific computations remain 1.1.0 / 1.1.0.dev1+response1. Include source-reader code separately from restricted source inputs.
+
 # Changelog
 
 ## 1.1.0-rc1-ui20261227.49 — 2026-12-28

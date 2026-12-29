@@ -1,0 +1,5 @@
+// Immutable result context. Current editor settings never relabel completed output.
+export const stable=v=>JSON.stringify(v,(_,x)=>x&&typeof x==='object'&&!Array.isArray(x)?Object.fromEntries(Object.entries(x).sort(([a],[b])=>a.localeCompare(b))):x);
+export async function inputDigest(csv){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(csv))),x=>x.toString(16).padStart(2,'0')).join('')}
+export async function differs(snapshot,csv,options){if(!snapshot)return null;return snapshot.csv_sha256!==await inputDigest(csv)||stable(snapshot.options)!==stable(options)}
+export function contextText(snapshot){if(!snapshot)return 'Saved analysis · original input identity was not retained by this older job';const o=snapshot.options;return `${snapshot.label} · ${snapshot.input_records} input rows · ${o.organisms||o.species||'All organisms'} · ${o.directions||o.direction||'Both directions'} · ${o.reference_mode||'formal'} · ${o.fingerprint_scope||'single'} · ${o.configuration||'S1|abundance'} · input SHA256 ${snapshot.csv_sha256}`}
