@@ -1,89 +1,26 @@
 {
-  "status": "PASS",
-  "revision": "lcm-analysis-ui49-closure2-20261229",
-  "image": "asia-east1-docker.pkg.dev/dauntless-bay-473301-q3/lcm-images/lcm-analysis@sha256:5c023d1913f8842d3c2308d17f61cf965c86d1f61a921a7d4653e53b5c2c6f41",
-  "base_release": "1.1.0",
-  "UI": "2026.12.27.49 + execution-context reliability patch closure2",
-  "scientific_engine": "1.1.0.dev1+response1",
-  "limits_before": {
-    "resources": {
-      "limits": {
-        "cpu": "1",
-        "memory": "2Gi"
-      }
+  "status": "CORRECTED_RELEASE_PREPARED_ARCHIVE_NOT_PUBLISHED",
+  "software": "1.1.1",
+  "science": "1.1.1+sourcefix1",
+  "catalog_sha256": "154bdc27f1c61d8cd09eea54783c7554a26135225bd6aa8d84fb4c6601f1c568",
+  "previous_release": "1.1.0+ui49.closure2",
+  "previous_commit": "d64f059ba48e9149dd37726fe00f2595a4089d26",
+  "production_receipt": "PRODUCTION_CORRECTED_VERIFIED.json",
+  "archive_DOI": null,
+  "restricted_operational_catalog_included": false,
+  "author_approval_required": "Publication of new numerical QC/membership/results archive; exactfile list and licensing supplied",
+  "files": {
+    "lcm_research-1.1.1.tar.gz": {
+      "bytes": 2578444,
+      "sha256": "7d1cacae5594afca4874c25091abbdcf5c2ca633c9c2b8c45b5e6ac5e9b43361"
     },
-    "concurrency": 1,
-    "timeout": 600,
-    "scaling": {
-      "autoscaling.knative.dev/maxScale": "1"
+    "lcm_research-1.1.1-py3-none-any.whl": {
+      "bytes": 2861466,
+      "sha256": "012cb5c1bdf0a9d65de8b1108f757b6936268d42e9cf83c8a7f3c5355014af65"
     },
-    "service_scaling": {
-      "run.googleapis.com/scalingMode": "automatic"
+    "LCMresearch_1.1.1.tar.gz": {
+      "bytes": 5974,
+      "sha256": "26199e5a6000a1d79bcc61a6bfa22e701511c07033925b64c4f60927fb6c8246"
     }
-  },
-  "limits_after": {
-    "resources": {
-      "limits": {
-        "cpu": "1",
-        "memory": "2Gi"
-      }
-    },
-    "concurrency": 1,
-    "timeout": 600,
-    "scaling": {
-      "autoscaling.knative.dev/maxScale": "1"
-    },
-    "service_scaling": {
-      "run.googleapis.com/scalingMode": "automatic"
-    }
-  },
-  "checks": [
-    {
-      "path": "/api/health",
-      "HTTP": 200
-    },
-    {
-      "path": "/result-context.mjs",
-      "HTTP": 200
-    },
-    {
-      "path": "/reviewer-guidance.mjs",
-      "HTTP": 200
-    },
-    {
-      "path": "/reviewer-validation.json",
-      "HTTP": 200
-    },
-    {
-      "path": "/unified-interface.mjs",
-      "HTTP": 200
-    },
-    {
-      "path": "/tutorial",
-      "HTTP": 200
-    },
-    {
-      "path": "/license",
-      "HTTP": 200
-    },
-    {
-      "path": "/catalog.json.gz",
-      "HTTP": 404
-    },
-    {
-      "path": "/../packages/python/lcm_v1/response_annotations.json",
-      "HTTP": 404
-    },
-    {
-      "path": "/metadata_snapshot.json",
-      "HTTP": 404
-    }
-  ],
-  "rollback_revision": "lcm-analysis-ui49-release110-20261229",
-  "new_science": false,
-  "manuscript_submitted": false,
-  "version": "1.1.0+ui49.closure2",
-  "software_base_commit": "5fcdfda345ace97ed30a9eae868b245dc695b68c",
-  "source_snapshot_scope": "Author-owned code/presentation update only. Numerical measurements, source-binding recipe data and private operational inputs excluded.",
-  "historical_records": "Earlier DEPLOYED_VERSION/PREPARED_RELEASE_STATUS files describe their historical preparation state. This file describes the 2026-12-29 deployment."
+  }
 }

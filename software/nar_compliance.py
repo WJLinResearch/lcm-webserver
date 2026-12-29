@@ -17,7 +17,7 @@ def register_nar(app,model):
  def nar_js():return send_from_directory(WEB,'nar-tutorial.mjs')
  @app.get('/downloads/<name>')
  def nar_download(name):
-  if name in ['python_example.py','R_example.R','INPUT_OUTPUT_SCHEMAS.json','lcm_research-1.1.0-py3-none-any.whl','LCMresearch_1.1.0.tar.gz']:return send_from_directory(WEB/'nar_docs',name,as_attachment=True)
+  if name in ['python_example.py','R_example.R','INPUT_OUTPUT_SCHEMAS.json','lcm_research-1.1.0-py3-none-any.whl','lcm_research-1.1.1-py3-none-any.whl','LCMresearch_1.1.0.tar.gz','LCMresearch_1.1.1.tar.gz']:return send_from_directory(WEB/'nar_docs',name,as_attachment=True)
   if name in ['cers2.csv','decr2.csv','cers2_output.json','decr2_output.json']:return send_from_directory(EX,name,as_attachment=True)
   return jsonify(error='Download not available'),404
  @app.get('/api-doc')

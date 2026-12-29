@@ -615,7 +615,7 @@
       "SM",
       "TG"
     ],
-    "development_expansion|ADIPOR2_Diabetes2023|A_100µM PA": [
+    "development_expansion|ADIPOR2_Diabetes2023|A_100\u00b5M PA": [
       "LPC",
       "LPE",
       "PC",
@@ -623,7 +623,7 @@
       "PG",
       "PI"
     ],
-    "development_expansion|ADIPOR2_Diabetes2023|A_200µM PA": [
+    "development_expansion|ADIPOR2_Diabetes2023|A_200\u00b5M PA": [
       "LPC",
       "LPE",
       "PC",
@@ -647,7 +647,7 @@
       "PG",
       "PI"
     ],
-    "development_expansion|ADIPOR2_Diabetes2023|C_250µM PA": [
+    "development_expansion|ADIPOR2_Diabetes2023|C_250\u00b5M PA": [
       "LPC",
       "LPE",
       "PC",
@@ -655,7 +655,7 @@
       "PG",
       "PI"
     ],
-    "development_expansion|ADIPOR2_Diabetes2023|C_500µM PA": [
+    "development_expansion|ADIPOR2_Diabetes2023|C_500\u00b5M PA": [
       "LPC",
       "LPE",
       "PC",
@@ -6756,7 +6756,33 @@
     "LCM_FINAL_MERGED__0d00c781c079ecbd6a85": [],
     "LCM_FINAL_MERGED__77ef878d990215a8523f": [],
     "LCM_FINAL__b9b1655c13db37c3e490": [],
-    "LCM_FINAL_MERGED__c0dcae4347294638f118": [],
+    "LCM_FINAL_MERGED__c0dcae4347294638f118": [
+      "BMP",
+      "CAR",
+      "CL",
+      "Cer",
+      "DG",
+      "GD3",
+      "GM1",
+      "GM3",
+      "Hex2Cer",
+      "HexCer",
+      "LPC",
+      "LPE",
+      "LPI",
+      "LPS",
+      "MG",
+      "PA",
+      "PC",
+      "PE",
+      "PG",
+      "PI",
+      "PS",
+      "SM",
+      "SPB",
+      "Steryl esters",
+      "TG"
+    ],
     "LCM_FINAL__65f4c23aaea9268f9544": []
   }
 }

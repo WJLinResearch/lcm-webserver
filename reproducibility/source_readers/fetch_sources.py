@@ -20,7 +20,7 @@ def one(x):
    if transport_sha!=x['sha256'] and x.get('json_format'):
     obj=json.loads(b);canonical=hashlib.sha256(json.dumps(obj,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
     if canonical==x['json_canonical_sha256']:
-     f=x['json_format'];b=(json.dumps(obj,indent=f['indent'],ensure_ascii=f['ensure_ascii'])+f['tail']).encode()
+     f=x['json_format'];b=(json.dumps(obj,indent=f['indent'],ensure_ascii=f['ensure_ascii'],separators=(',',':') if f.get('compact') else (',',': '))+f['tail']).encode()
    h=hashlib.sha256(b).hexdigest();report['attempts'].append(dict(url=route['url'],members=route['members'],bytes=len(b),transport_sha256=transport_sha,serialization_normalized=transport_sha!=h,actual_sha256=h))
    if h==x['sha256']:dest.write_bytes(b);return dict(report,status='PASS_FRESH_DOWNLOAD',path=str(dest))
   except Exception as e:report['attempts'].append(dict(url=route['url'],error=type(e).__name__+': '+str(e)[:160]))

@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "9f521df162f12f78ebc96f37fb46f58ede3422a5e80db18389dbc073f8024242",
+  "catalog_sha256": "154bdc27f1c61d8cd09eea54783c7554a26135225bd6aa8d84fb4c6601f1c568",
   "profiles": 480,
   "source_families": 112,
   "eligible_analysis_lipid_groups": 108,
@@ -40,8 +40,8 @@
     "ST04",
     "ST05"
   ],
-  "unique_eligible_species": 6828,
-  "unique_eligible_molecular_species": 11461,
+  "unique_eligible_species": 6862,
+  "unique_eligible_molecular_species": 11550,
   "count_definitions": {
     "eligible_analysis_lipid_groups": "Exact nonoverlapping analysis headgroup groups; composition-defined glycan labels may be included; not a formalclass count",
     "mapped_LIPID_MAPS_main_classes": "Distinct mapped4character LMmain-class IDs among numerically eligible groups; ancestor metadata are not added to classaggregation",
