@@ -223,7 +223,7 @@ export function setupAnalysis({getUpload, downloadRows}) {
   }
 
   function sourceName(source) {
-    return readableText(studies.find(item => item.sourceId === source)?.name ?? source.replaceAll('_', ' '));
+    return readableText((parent!==window?parent.LCMDisplay?.source(source):null)||studies.find(item => item.sourceId === source)?.name||source.replaceAll('_', ' '));
   }
 
   function queryProfile() {

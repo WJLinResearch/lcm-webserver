@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Please cite this version of the LCM software and the manuscript when available."
 type: software
 title: "LCM: a web server for multiresolution lipidomic perturbation signature matching"
-version: "1.1.0"
-date-released: "2026-12-28"
+version: "1.1.2"
+date-released: "2026-12-30"
 authors:
   - family-names: Lin
     given-names: Wen-Jen

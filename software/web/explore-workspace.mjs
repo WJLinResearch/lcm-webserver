@@ -1,3 +1,4 @@
+import {searchableStudy} from './query-selector.mjs';
 import {escapeHTML as esc,describeConfiguration,independentResults,classify} from './fingerprint-summary.mjs';
 
 // One query, one reference scope, one results workspace. Atlas profiles keep
@@ -30,10 +31,12 @@ export function installExploreWorkspace({U,render,request,createUnified,run,priv
  controls.querySelector('.filter-grid').prepend($('ranking-study').closest('label'));advanced.hidden=true;scope.value='atlas';$('unified-atlas-scope').value='all';
  const plans=new Map(),loaded=new Map(),failures=new Map(),batchJobs=new Map();let epoch=0,paused=false,current=null,started='',formalBusy=false;
  const entries=pid=>{if(!loaded.has(pid))loaded.set(pid,new Map());return loaded.get(pid)};
- const metadata=()=>M.find(m=>m.id===query.value);
- function fillProfiles(pid){const m=M.find(m=>m.id===pid)||metadata()||M[0];if($('ranking-study').value&&$('ranking-study').value!==m.source_family)$('ranking-study').value='';query.innerHTML=families.filter(f=>!$('ranking-study').value||f===$('ranking-study').value).map(f=>`<optgroup label="${esc(window.LCMDisplay.source(f))}">${M.filter(x=>x.source_family===f).map(x=>`<option value="${esc(x.id)}">${esc(x.profile_display||x.display_name)}</option>`).join('')}</optgroup>`).join('');query.value=m.id;
+ const metadata=()=>M.find(m=>m.id===query.value);const onRanking=()=>document.querySelector('[data-browse-tab=ranking]')?.getAttribute('aria-selected')==='true';
+ function fillProfiles(pid){const m=M.find(m=>m.id===pid)||metadata()||M[0];window.LCMCurrentQueryProfile=m.id;if($('ranking-study').value&&$('ranking-study').value!==m.source_family)$('ranking-study').value='';query.innerHTML=families.filter(f=>!$('ranking-study').value||f===$('ranking-study').value).map(f=>`<optgroup label="${esc(window.LCMDisplay.source(f))}">${M.filter(x=>x.source_family===f).map(x=>`<option value="${esc(x.id)}">${esc(x.profile_display||x.display_name)}</option>`).join('')}</optgroup>`).join('');query.value=m.id;
   $('unified-atlas-organisms').value=m.species;$('unified-atlas-directions').value=['LOF','GOF'].includes(m.direction)?m.direction:'both';
-  note.innerHTML=`<p>${esc([window.LCMDisplay.species(m.species),m.context_display,m.perturbation_display].filter(Boolean).join(' · '))}</p>${window.LCMReferenceData.coverage_warning_profiles[m.id]?'<p class="warning">Observed lipid membership differs between groups; Amount and percentage changes may reflect coverage differences.</p>':''}`;
+  const src=window.LCMDisplay.sources[m.source_family]||{},coverage=!!window.LCMReferenceData.coverage_warning_profiles[m.id];
+  note.innerHTML=`<p>${esc([window.LCMDisplay.species(m.species),m.context_display,m.perturbation_display].filter(Boolean).join(' · '))}</p><p class="micro">QC: ${esc(({passed:'passed',failed:'QC not met',unknown:'unknown'}[m.QC_status]||m.QC_status))}${coverage?' · Coverage varies':''}</p><details class="query-details"><summary>Details</summary>${coverage?'<p>Observed lipid membership differs between groups; Amount and percentage changes may reflect coverage differences.</p>':''}<dl><dt>Study</dt><dd>${esc(window.LCMDisplay.source(m.source_family))}</dd><dt>Article</dt><dd>${esc(src.title||'Not reported')}</dd><dt>Profile</dt><dd>${esc(m.id)}</dd><dt>Source family</dt><dd>${esc(m.source_family)}</dd><dt>Measurement scale</dt><dd>${esc(m.quantification)}</dd><dt>QC</dt><dd>${esc(m.QC_reason||'See the recorded QC evidence.')}</dd></dl><p>${(src.urls||[]).filter(u=>/^https?:/.test(u)).map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">Original source${(src.urls||[]).length>1?' '+(i+1):''} ↗</a>`).join(' · ')}</p></details>`;
+  studySearch?.sync();
  }
  function settings(){const atlas=scope.value==='atlas';for(const id of ['unified-atlas-organisms','unified-atlas-directions','unified-atlas-integrated'])$(id).closest('label').hidden=atlas;$('summary-atlas-run').hidden=atlas;$('unified-atlas-integrated').disabled=scope.value!=='formal'||$('unified-atlas-scope').value==='single';if($('unified-atlas-integrated').disabled)$('unified-atlas-integrated').checked=false}
  function state(pid){const m=M.find(x=>x.id===pid),p=plans.get(pid),list=entries(pid),selected=$('unified-atlas-scope').value==='single'?[config.value]:p.configurations.filter(c=>c.compatible).map(c=>c.configuration);
@@ -73,7 +76,7 @@ export function installExploreWorkspace({U,render,request,createUnified,run,priv
   }catch(error){if(generation===epoch){started='';$('summary-atlas-progress').textContent=error.message+' Completed results remain available.'}}
  }
  root.requestConfiguration=cid=>{config.value=cid;paint(query.value)};
- function select(pid){const requested=M.find(m=>m.id===pid);if(requested&&query.value!==pid){fillProfiles(pid);started=''}if(scope.value==='atlas')return native(query.value);root.hidden=true;$('summary-atlas-progress').textContent='Query changed. Apply customized reference settings to load this scope.'}
+ function select(pid){const requested=M.find(m=>m.id===pid);if(requested&&query.value!==pid){fillProfiles(pid);started=''}window.LCMCurrentQueryProfile=query.value;if(onRanking()){U.ensureRanking(query.value);return}if(scope.value==='atlas')return native(query.value);root.hidden=true;$('summary-atlas-progress').textContent='Query changed. Apply customized reference settings to load this scope.'}
  $('ranking-study').onchange=()=>{const m=M.find(x=>!$('ranking-study').value||x.source_family===$('ranking-study').value);fillProfiles(m.id);started='';select(m.id)};
  query.onchange=()=>{fillProfiles(query.value);started='';select(query.value)};
  config.onchange=()=>{if(scope.value==='atlas'){root.selectConfiguration?.(config.value);root.requestConfiguration(config.value)}};
@@ -83,7 +86,11 @@ export function installExploreWorkspace({U,render,request,createUnified,run,priv
  $('summary-atlas-run').onclick=async()=>{if(formalBusy)return;formalBusy=true;++epoch;$('summary-atlas-run').disabled=true;try{const options={atlas_query_id:query.value,organisms:$('unified-atlas-organisms').value,directions:$('unified-atlas-directions').value,reference_mode:scope.value,fingerprint_scope:$('unified-atlas-scope').value,configuration:config.value,include_integrated:$('unified-atlas-integrated').checked};const job=await createUnified({options});privateLink(job,$('summary-atlas-private'));await run(job,root,(e,target,id)=>window.LCMExploreDetail(e,target,id))}catch(error){$('summary-atlas-progress').textContent=error.message}finally{formalBusy=false;$('summary-atlas-run').disabled=false}};
  
  window.LCMExploreRanking={select,cache:loaded};U.ensureFingerprintSummary=select;
+ const studySearch=searchableStudy($('ranking-study'));
+ const sharedHost=document.createElement('section');sharedHost.className='panel shared-query-panel';controls.before(sharedHost);sharedHost.append(controls);
+ function positionQuery(){const ranking=onRanking(),target=document.querySelector('[data-browse-panel="'+(ranking?'ranking':'fingerprints')+'"]');if(target&&sharedHost.parentElement!==target){target.prepend(sharedHost)}sharedHost.hidden=!ranking&&document.querySelector('[data-browse-tab=fingerprints]')?.getAttribute('aria-selected')!=='true';}
+ window.addEventListener('LCM:explore-route',positionQuery);positionQuery();
  const requested=new URLSearchParams(location.hash.split('?')[1]||'').get('profile');fillProfiles(requested||M.find(m=>m.source_family==='cers2_18tissues_2025'&&/bone marrow/i.test(m.context_display))?.id||M[0].id);settings();
- window.addEventListener('LCM:explore-route',()=>{const p=new URLSearchParams(location.hash.split('?')[1]||'');if(p.get('mode')==='fingerprints')select(p.get('profile')||window.LCMLastRankingProfile)});
+ window.addEventListener('LCM:explore-route',()=>{const p=new URLSearchParams(location.hash.split('?')[1]||'');if(p.get('mode')==='fingerprints')select(p.get('profile')||window.LCMCurrentQueryProfile||window.LCMLastRankingProfile)});
  if(location.hash.startsWith('#explore')&&/mode=fingerprints/.test(location.hash))select(requested);
 }

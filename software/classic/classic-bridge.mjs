@@ -17,5 +17,5 @@ window.addEventListener('message',async event=>{
 
 if(new URLSearchParams(location.search).get('embedded')==='ranking'){
  document.documentElement.classList.add('embedded-ranking');
- const style=document.createElement('style');style.textContent='.embedded-ranking .analysis-inputs,.embedded-ranking #analysis>.section-head,.embedded-ranking #explore>.section-head,.embedded-ranking #upload,.embedded-ranking footer{display:none!important}.embedded-ranking #analysis{padding-top:0}.embedded-ranking #atlas-profile-picker{margin-top:0}.embedded-ranking .wrap{width:100%;padding-left:0;padding-right:0}';document.head.append(style);
+ const style=document.createElement('style');style.textContent='.embedded-ranking .analysis-inputs,.embedded-ranking #analysis>.section-head,.embedded-ranking #explore>.section-head,.embedded-ranking #upload,.embedded-ranking footer{display:none!important}.embedded-ranking #analysis{padding-top:0}.embedded-ranking #atlas-profile-picker{display:none!important}.embedded-ranking .wrap{width:100%;padding-left:0;padding-right:0}';document.head.append(style);
 }

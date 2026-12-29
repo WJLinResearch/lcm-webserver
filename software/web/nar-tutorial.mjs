@@ -1,8 +1,20 @@
 const $=id=>document.getElementById(id);
 const defaultCase='decr2';
+let exampleEpoch=0;const exampleCache=new Map();
+window.addEventListener('LCM:clear',()=>{++exampleEpoch;});
+async function exampleData(key){
+ if(!exampleCache.has(key)){
+  const pending=(async()=>{const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),30000);try{const r=await fetch('/api/example?case='+key,{signal:controller.signal}),e=await r.json();if(!r.ok)throw Error(e.error||'Could not load the example. Try again.');return e}catch(e){throw Error(e.name==='AbortError'?'Example loading timed out. Select the example again to retry.':e.message)}finally{clearTimeout(timer)}})().catch(e=>{exampleCache.delete(key);throw e});
+  exampleCache.set(key,pending);
+ }return exampleCache.get(key);
+}
 async function loadCase(key,run=false){
- const r=await fetch('/api/example?case='+key),e=await r.json();if(!r.ok)throw Error(e.error);
- location.hash='analyze';const o=e.options;
+ const epoch=++exampleEpoch,originalInput=$('csv-input').value;
+ $('analysis-message').textContent='Loading '+key.toUpperCase()+' example…';
+ let e;try{e=await exampleData(key)}catch(error){if(epoch!==exampleEpoch)return;throw error}
+ if(epoch!==exampleEpoch||$('csv-input').value!==originalInput)return;
+ $('analysis-message').textContent='';
+ location.hash='analyze';const o=e.options;$('upload-file').value='';if($('upload-column-mapping'))$('upload-column-mapping').hidden=true;
  if(!$('unified-scope')){$('analysis-scope').value='single';$('analysis-mode').value='manual';$('analysis-mode').dispatchEvent(new Event('change'));}
  $('input-mode').value=o.input_mode;$('species').value=o.species;$('direction').value=o.direction;if($('unified-scope')){$('unified-scope').value='selected';window.LCMSelection?.reset();$('unified-scope').dispatchEvent(new Event('change'));}$('quantification').value=o.quantification;
  $('configuration').value=o.configuration;$('reference').value=o.reference_mode;$('query-source').value=o.query_source;

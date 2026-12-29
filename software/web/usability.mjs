@@ -7,7 +7,14 @@ import {qcLabel,qcText,qcTree} from './qc-display.mjs';
 const $=id=>document.getElementById(id),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 while(!window.LCMUI?.metadata?.length) await new Promise(r=>setTimeout(r,50));
 const U=window.LCMUI,M=U.metadata,A=U.atlas,V=U.validation,P=await U.api('/api/presentation');
-const species=id=>P.species[id]?.label||'Species not reported',source=id=>P.sources[id]?.short_citation||P.sources[id]?.name||id;
+for(const [id,src]of Object.entries(P.sources)){
+ if(/^(?:[^·]+et al\.,?\s*\d{4}|[^·]+\s+\d{4})$/.test(src.name||'')){
+  const targets=[...new Set(M.filter(m=>m.source_family===id).map(m=>m.display_name||m.gene).filter(Boolean))].sort();
+  if(targets.length)src.name+=' · '+targets.slice(0,3).join(', ')+(targets.length>3?' and '+(targets.length-3)+' more targets':'')+' perturbation'+(targets.length>1?'s':'');
+ }
+}
+const species=id=>P.species[id]?.label||'Species not reported',source=id=>P.sources[id]?.name||P.sources[id]?.short_citation||id;
+for(const m of M)m.source_display=source(m.source_family);
 window.LCMDisplay={species,source,sources:P.sources};
 const counts=(rows,key)=>{const d={};for(const r of rows)for(const x of (Array.isArray(r[key])?r[key]:[r[key]??'Not reported']))d[x]=(d[x]||0)+1;return d};
 const classNames=Object.fromEntries(Object.entries(P.lipid_groups).map(([id,r])=>[id,r.name]));
@@ -38,8 +45,8 @@ const classes=Object.keys(A.lipid_classes).sort();$('lipid-class-choice').innerH
 for(const id of Object.keys(P.sources).sort((a,b)=>source(a).localeCompare(source(b))))$('query-source').insertAdjacentHTML('beforeend',`<option value="${esc(id)}">${esc(source(id))} · ${esc(id)}</option>`);
 let lookupTimer;$('lipid-query').addEventListener('input',()=>{clearTimeout(lookupTimer);lookupTimer=setTimeout(async()=>{try{const d=await U.api('/api/lipid-options?query='+encodeURIComponent($('lipid-query').value));$('lipid-options').innerHTML=d.names.map(x=>`<option value="${esc(x)}"></option>`).join('')}catch{}},250)});
 function setTab(name){if(!['browse','gene','lipid'].includes(name))name='browse';document.querySelectorAll('[data-explore-panel]').forEach(x=>x.hidden=x.dataset.explorePanel!==name);document.querySelectorAll('[data-explore-tab]').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.exploreTab===name)))}
-function setBrowseTab(name){name=['ranking','fingerprints'].includes(name)?name:'comparison';document.querySelectorAll('[data-browse-panel]').forEach(x=>x.hidden=x.dataset.browsePanel!==name);document.querySelectorAll('[data-browse-tab]').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.browseTab===name)));if(name==='ranking')U.ensureRanking();if(name==='fingerprints')U.ensureFingerprintSummary?.(new URLSearchParams(location.hash.split('?')[1]||'').get('profile')||window.LCMLastRankingProfile)}
-function exploreRoute(){if(!location.hash.startsWith('#explore'))return;const p=new URLSearchParams(location.hash.split('?')[1]||'');setTab(p.get('view')||'browse');setBrowseTab(p.get('workspace')==='original'?'ranking':p.get('mode')||'comparison')}
+function setBrowseTab(name){name=['ranking','fingerprints'].includes(name)?name:'comparison';document.querySelectorAll('[data-browse-panel]').forEach(x=>x.hidden=x.dataset.browsePanel!==name);document.querySelectorAll('[data-browse-tab]').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.browseTab===name)));if(name==='ranking')U.ensureRanking(window.LCMCurrentQueryProfile);if(name==='fingerprints')U.ensureFingerprintSummary?.(new URLSearchParams(location.hash.split('?')[1]||'').get('profile')||window.LCMCurrentQueryProfile||window.LCMLastRankingProfile)}
+function exploreRoute(){if(!location.hash.startsWith('#explore'))return;const p=new URLSearchParams(location.hash.split('?')[1]||'');setTab(p.get('view')||'browse');setBrowseTab(p.get('workspace')==='original'?'ranking':p.get('mode')||'ranking')}
 function changeExplore(key,value){const p=new URLSearchParams(location.hash.split('?')[1]||'');p.set(key,value);p.delete('workspace');location.hash='explore?'+p}
 document.querySelectorAll('[data-explore-tab]').forEach(b=>b.onclick=()=>changeExplore('view',b.dataset.exploreTab));document.querySelectorAll('[data-browse-tab]').forEach(b=>b.onclick=()=>changeExplore('mode',b.dataset.browseTab));window.addEventListener('LCM:explore-route',exploreRoute);exploreRoute();
 function selectionTab(name){document.querySelectorAll('[data-selection-panel]').forEach(x=>x.hidden=x.dataset.selectionPanel!==name);document.querySelectorAll('[data-selection-tab]').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.selectionTab===name)))}
