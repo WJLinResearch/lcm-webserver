@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="866.4pt" height="420pt" viewBox="0 0 866.4 420" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-30T02:55:56.012604</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 420 
+L 866.4 420 
+L 866.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 22.82 158.533109 
+L 232.98 158.533109 
+Q 242.92 158.533109 242.92 148.98958 
+L 242.92 73.323025 
+Q 242.92 63.779496 232.98 63.779496 
+L 22.82 63.779496 
+Q 12.88 63.779496 12.88 73.323025 
+L 12.88 148.98958 
+Q 12.88 158.533109 22.82 158.533109 
+z
+" clip-path="url(#p9deb948240)" style="fill: #6f92b7; fill-opacity: 0.094118; stroke: #6f92b7; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 299.72 158.533109 
+L 566.68 158.533109 
+Q 576.62 158.533109 576.62 148.98958 
+L 576.62 73.323025 
+Q 576.62 63.779496 566.68 63.779496 
+L 299.72 63.779496 
+Q 289.78 63.779496 289.78 73.323025 
+L 289.78 148.98958 
+Q 289.78 158.533109 299.72 158.533109 
+z
+" clip-path="url(#p9deb948240)" style="fill: #278c84; fill-opacity: 0.094118; stroke: #278c84; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 633.42 158.533109 
+L 843.58 158.533109 
+Q 853.52 158.533109 853.52 148.98958 
+L 853.52 73.323025 
+Q 853.52 63.779496 843.58 63.779496 
+L 633.42 63.779496 
+Q 623.48 63.779496 623.48 73.323025 
+L 623.48 148.98958 
+Q 623.48 158.533109 633.42 158.533109 
+z
+" clip-path="url(#p9deb948240)" style="fill: #a083cb; fill-opacity: 0.094118; stroke: #a083cb; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 285.52 281.23563 
+L 580.88 281.23563 
+Q 590.82 281.23563 590.82 271.692101 
+L 590.82 196.025546 
+Q 590.82 186.482017 580.88 186.482017 
+L 285.52 186.482017 
+Q 275.58 186.482017 275.58 196.025546 
+L 275.58 271.692101 
+Q 275.58 281.23563 285.52 281.23563 
+z
+" clip-path="url(#p9deb948240)" style="fill: #6f92b7; fill-opacity: 0.094118; stroke: #6f92b7; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 242.92 386.896134 
+L 623.48 386.896134 
+Q 633.42 386.896134 633.42 377.352605 
+L 633.42 305.094454 
+Q 633.42 295.550924 623.48 295.550924 
+L 242.92 295.550924 
+Q 232.98 295.550924 232.98 305.094454 
+L 232.98 377.352605 
+Q 232.98 386.896134 242.92 386.896134 
+z
+" clip-path="url(#p9deb948240)" style="fill: #278c84; fill-opacity: 0.094118; stroke: #278c84; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23384b" x="433.2" y="29.013782" transform="rotate(-0 433.2 29.013782)">LCM: retrieve experimental perturbations from lipidomic responses</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23384b" x="127.9" y="102.984498" transform="rotate(-0 127.9 102.984498)">User lipidomics</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23384b" x="127.9" y="131.162199" transform="rotate(-0 127.9 131.162199)">Lipid responses or sample matrices</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23384b" x="433.2" y="102.933717" transform="rotate(-0 433.2 102.933717)">Compatible fingerprints</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23384b" x="433.2" y="131.162199" transform="rotate(-0 433.2 131.162199)">58 configurations across five structural families</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23384b" x="738.5" y="102.984498" transform="rotate(-0 738.5 102.984498)">Perturbation Atlas</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23384b" x="738.5" y="131.162199" transform="rotate(-0 738.5 131.162199)">480 profiles from 112 source families</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 247.049475 110.815462 
+Q 266.35108 110.815462 283.975633 110.815462 
+" style="fill: none; stroke: #64748b; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 279.975633 108.815462 
+L 283.975633 110.815462 
+L 279.975633 112.815462 
+" style="fill: none; stroke: #64748b; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23384b" x="433.2" y="225.636238" transform="rotate(-0 433.2 225.636238)">Interpretable matching</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23384b" x="433.2" y="253.86472" transform="rotate(-0 433.2 253.86472)">Reference context, QC and shared lipid evidence</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 433.2 162.579007 
+Q 433.2 172.508747 433.2 180.761435 
+" style="fill: none; stroke: #64748b; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 435.2 176.761435 
+L 433.2 180.761435 
+L 431.2 176.761435 
+" style="fill: none; stroke: #64748b; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 736.701057 161.462809 
+Q 665.722657 196.367539 596.24918 230.532199 
+" style="fill: none; stroke: #64748b; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 600.721218 230.561756 
+L 596.24918 230.532199 
+L 598.956049 226.972303 
+" style="fill: none; stroke: #64748b; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23384b" x="433.2" y="333.512205" transform="rotate(-0 433.2 333.512205)">Ranked perturbation hypotheses</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23384b" x="433.2" y="360.479577" transform="rotate(-0 433.2 360.479577)">Source-balanced gene ranks and profile comparisons</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 433.2 285.282776 
+Q 433.2 288.39254 433.2 289.825252 
+" style="fill: none; stroke: #64748b; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 435.2 285.825252 
+L 433.2 289.825252 
+L 431.2 285.825252 
+" style="fill: none; stroke: #64748b; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(21.4 170.494026)">Species 3  |  Molecular species 3</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(21.4 184.315119)">Class 4  |  Sum-chain 24</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(21.4 198.070588)">Individual-chain 24</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(646.2 232.467161)">Similarity supports</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(646.2 245.944505)">hypotheses for testing.</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #64748b" transform="translate(646.2 259.421849)">It does not establish causality.</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64748b" x="21.4" y="405.983193" transform="rotate(-0 21.4 405.983193)">Workflow schematic. Configuration counts describe available methods, not a guarantee of input eligibility.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9deb948240">
+   <rect x="7.2" y="7.2" width="852" height="405.6"/>
+  </clipPath>
+ </defs>
+</svg>

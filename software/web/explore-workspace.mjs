@@ -76,7 +76,7 @@ export function installExploreWorkspace({U,render,request,createUnified,run,priv
   }catch(error){if(generation===epoch){started='';$('summary-atlas-progress').textContent=error.message+' Completed results remain available.'}}
  }
  root.requestConfiguration=cid=>{config.value=cid;paint(query.value)};
- function select(pid){const requested=M.find(m=>m.id===pid);if(requested&&query.value!==pid){fillProfiles(pid);started=''}window.LCMCurrentQueryProfile=query.value;if(onRanking()){U.ensureRanking(query.value);return}if(scope.value==='atlas')return native(query.value);root.hidden=true;$('summary-atlas-progress').textContent='Query changed. Apply customized reference settings to load this scope.'}
+ function select(pid){const requested=M.find(m=>m.id===pid);if(requested){if(window.LCMCurrentQueryProfile!==pid)started='';fillProfiles(pid)}window.LCMCurrentQueryProfile=query.value;if(onRanking()){U.ensureRanking(query.value);return}if(scope.value==='atlas')return native(query.value);root.hidden=true;$('summary-atlas-progress').textContent='Query changed. Apply customized reference settings to load this scope.'}
  $('ranking-study').onchange=()=>{const m=M.find(x=>!$('ranking-study').value||x.source_family===$('ranking-study').value);fillProfiles(m.id);started='';select(m.id)};
  query.onchange=()=>{fillProfiles(query.value);started='';select(query.value)};
  config.onchange=()=>{if(scope.value==='atlas'){root.selectConfiguration?.(config.value);root.requestConfiguration(config.value)}};

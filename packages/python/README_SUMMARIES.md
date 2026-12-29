@@ -1,6 +1,6 @@
 # LCM local analysis and protected Atlas retrieval
 
-Scientific engine: `1.1.1+sourcefix1`. Python distribution: `1.1.2`. R package: `1.1.2`.
+Scientific engine: `1.1.1+sourcefix1`. Python distribution: `1.1.3`. R package: `1.1.3`.
 
 User-owned input preparation, fingerprints, pairwise comparisons with user-owned references, and existing-result summaries can run locally without an Atlas catalog or network connection. Atlas-associated retrieval uses `LCMClient` / `lcm_analyze_api` against the protected service. R local helpers call the same installed Python engine (`LCM_PYTHON`); they do not implement a separate scoring method.
 

@@ -1,3 +1,7 @@
+# 1.1.3 (2026-12-30)
+
+Correct stale Explore query metadata after dataset links and tab switches; preserve one selected profile across shared selectors and rankings. Show executed selected/all fingerprint scope in immutable result context. Add the original vector workflow schematic, mobile selector layout correction and current formal download metadata. Scientific engine, QC, reference membership and numerical package code are unchanged.
+
 # LCM 1.1.2 — 30 December 2026
 
 Formal website and software maintenance release. Scientific engine remains 1.1.1+sourcefix1.
