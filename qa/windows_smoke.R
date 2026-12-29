@@ -1,0 +1,12 @@
+stopifnot(.Platform$OS.type=="windows")
+library(LCMresearch)
+cat('R',as.character(getRversion()),'LCMresearch',as.character(packageVersion('LCMresearch')),'\n')
+q <- lcm_prepare_input('synthetic.csv', options=list(mode='log2FC'))
+stopifnot(is.list(q))
+cat('R local prepare_input PASS\n')
+f <- lcm_fingerprint_local('synthetic.csv',options=list(mode='log2FC'))
+s <- lcm_compare_local('synthetic.csv','synthetic.csv',options=list(mode='log2FC'))
+stopifnot(is.list(f), is.numeric(s$score), abs(s$score-1)<1e-12)
+cat('R local fingerprint and signed cosine comparison PASS; score=',s$score,'\n')
+
+stopifnot(as.character(packageVersion("LCMresearch"))=="1.1.1")
