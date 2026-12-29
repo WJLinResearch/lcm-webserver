@@ -1,3 +1,7 @@
+# 1.1.6 (2026-12-30)
+
+Unify both gene-ranking CSV controls through the existing completed-result exporter. Both retain the same job/input/settings/version metadata and are byte-identical. Staged browser downloads and 45-row frozen-output parity passed without rerunning the completed analysis. Scientific engine and byte-identical Python/R 1.1.3 packages are unchanged.
+
 # 1.1.5 (2026-12-30)
 
 Include the request helper in the explicit static-asset whitelist. Stage browser startup and 45-gene DECR2 download parity passed. Version 1.1.4 was not deployed to production; retain its repository history. Website-only changes retain Python/R 1.1.3 artifacts and scientific engine 1.1.1+sourcefix1.

@@ -1,18 +1,18 @@
 {
-  "software": "1.1.5",
+  "software": "1.1.6",
   "scientific_engine": "1.1.1+sourcefix1",
-  "website_interface": "2026.12.30.5",
+  "website_interface": "2026.12.30.6",
   "release_status": "FORMAL_RELEASE",
-  "source_url": "https://github.com/WJLinResearch/lcm-webserver/releases/tag/v1.1.5",
+  "source_url": "https://github.com/WJLinResearch/lcm-webserver/releases/tag/v1.1.6",
   "numerical_catalog_included": false,
   "original_measurements_included": false,
   "detailed_benchmark_included": false,
   "reviewer_archive_public": false,
-  "previous_release": "1.1.4",
+  "previous_release": "1.1.5",
   "publication_receipts": "Recorded separately after remote publication and hash verification.",
-  "zenodo_doi": "10.5281/zenodo.25769883",
+  "zenodo_doi": "10.5281/zenodo.25770367",
   "python_package": "1.1.3",
   "R_package": "1.1.3",
   "package_artifacts": "Byte-identical to software 1.1.3; website-only patch.",
-  "previous_production": "1.1.3"
+  "previous_production": "1.1.5"
 }
