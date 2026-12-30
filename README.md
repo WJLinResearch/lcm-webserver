@@ -1,8 +1,8 @@
-# LCM 1.1.7
+# LCM 1.1.8
 
 LCM (Lipid Connectivity Map) retrieves experimentally observed lipidomic perturbation signatures from 480 Atlas profiles and 112 source families using 58 measurement-compatible fingerprints.
 
-Website software: **1.1.7**. Python distribution and R client: **1.1.3**, unchanged. Scientific engine: **1.1.1+sourcefix1**. Website interface: **2026.12.30.7**. Canonical anonymous service: https://lcm-analysis-219891166919.asia-east1.run.app/ . Source release: https://github.com/WJLinResearch/lcm-webserver/releases/tag/v1.1.7 . The release manifest records exact package and archive hashes.
+Website software: **1.1.8**. Python distribution and R client: **1.1.3**, unchanged. Scientific engine: **1.1.1+sourcefix1**. Website interface: **2026.12.30.8**. Canonical anonymous service: https://lcm-analysis-219891166919.asia-east1.run.app/ . Source release: https://github.com/WJLinResearch/lcm-webserver/releases/tag/v1.1.8 . The release manifest records exact package and archive hashes.
 
 Scientific data **1.1.2+ins1efix1** corrects the organism of only `islet2023|INS1E` from mouse (10090) to rat (10116), based on the original study (PMID36543979; DOI10.1038/s41556-022-01027-2), source workbook and Cellosaurus CVCL_0351. The same study's mouse-islet profiles remain mouse. Organism-specific target keys, compatibility, saved results and display/export metadata are synchronized. All numerical lipid measurements,58fingerprint effects,QC values and computational source code remain unchanged. Benchmark cohort IDs,methods,thresholds and weights are retained; metadata-dependent results are corrected rather than forced to preserve old values. Species Amount remains the default.
 
@@ -10,7 +10,7 @@ Scientific data **1.1.2+ins1efix1** corrects the organism of only `islet2023|INS
 
 This schematic describes the analysis workflow. Similarity supports hypotheses for testing and does not establish causality. The final vector figure was assembled programmatically, with ChatGPT-assisted conceptual sketches and palette suggestions.
 
-Permanent software archive: https://doi.org/10.5281/zenodo.25785028 . Prior versions remain available.
+Permanent software archive: https://doi.org/10.5281/zenodo.25786456 . Prior versions remain available.
 
 ## Installation and use
 
@@ -23,3 +23,5 @@ Species Amount Standard/Strict/Exploratory contain 206/180/354 profiles; members
 Author-owned software is MIT licensed. Original source measurements retain their own terms and are obtained from cited repositories and publications. The public software includes definitions and versioned QC/reference metadata, but excludes the full operational numerical Atlas, original measurement arrays, detailed benchmark outcomes, private reviewer archives, user uploads, jobs and credentials. Confidential reviewer access and source reconstruction instructions are supplied separately in the submission materials. This software archive alone does not claim full data-inclusive offline reproduction.
 
 The illustrative website examples support trying the input/output workflow; they do not constitute independent validation. Research use only. Similarity is not causality or a calibrated target probability. OpenAI ChatGPT and Codex assisted with coding, testing and drafting; Wen-Jen Lin reviewed the work and retains responsibility.
+
+Website1.1.8 additionally corrects the two exact MTBLS81 fed/fasted profile display labels to source-verified mouse hepatocyte lipid droplets; raw context and numerical/scientific results are unchanged.

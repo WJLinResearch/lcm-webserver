@@ -1,3 +1,7 @@
+##1.1.8 — bounded display-context correction
+
+Correct only the two MTBLS81 ATGL-deficient mouse hepatocyte-lipid-droplet fed/fasted presentation labels, previously incorrectly displayed as CHO cells. The original study (PMID23740967, DOI10.1194/jlr.M037952) and exact source-factor metadata establish these contexts. The numerical catalogue, scientific data1.1.2+ins1efix1, engine1.1.1+sourcefix1, fingerprints, QC, all scores/ranks, benchmark and unchanged Python/R1.1.3 artifacts remain identical. This patch changes display/export metadata and release identifiers only. Previous1.1.7 is retained with its original DOI/hash.
+
 ## 1.1.7 — INS-1E organism correction
 
 Scientific data1.1.2+ins1efix1 changes exactly one source-supported organism/target key. Rat filtering and current metadata/derived-results manifests are synchronized. Lipid values,all58fingerprint effects,QC/mathematical functions and Python/R113distribution artifacts are unchanged. No benchmark cohort,QC threshold or integration weight is tuned. Existing private numerical data and reviewer materials remain controlled; the software archive does not contain the operational Atlas or detailed benchmark/case results.
