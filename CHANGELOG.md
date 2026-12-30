@@ -1,3 +1,7 @@
+## 1.1.9 — documentation benchmark-summary correction
+
+Correct only two stale Optional Integration MRR values in the Documentation page to the frozen final query-level results: development 0.335330 to 0.334824; external 0.306362 to 0.303030. Top-10 counts remain 43/98 and 17/39. No algorithm, numerical data, fingerprint, QC, scoring, membership, weights, package distribution or API contract changes. Scientific data remains 1.1.2+ins1efix1 and engine 1.1.1+sourcefix1. Website/interface identifiers advance solely because a shipped documentation asset changes; previous 1.1.8 DOI/hash are retained.
+
 ##1.1.8 — bounded display-context correction
 
 Correct only the two MTBLS81 ATGL-deficient mouse hepatocyte-lipid-droplet fed/fasted presentation labels, previously incorrectly displayed as CHO cells. The original study (PMID23740967, DOI10.1194/jlr.M037952) and exact source-factor metadata establish these contexts. The numerical catalogue, scientific data1.1.2+ins1efix1, engine1.1.1+sourcefix1, fingerprints, QC, all scores/ranks, benchmark and unchanged Python/R1.1.3 artifacts remain identical. This patch changes display/export metadata and release identifiers only. Previous1.1.7 is retained with its original DOI/hash.
