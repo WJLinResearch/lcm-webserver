@@ -69,7 +69,7 @@ function cell(tag, text, className) {
 
 function targetLabel(target) {
   const [taxon, ...parts] = target.split('|');
-  const species = {9606: 'Human', 10090: 'Mouse'}[taxon];
+  const species = {9606: 'Human', 10090: 'Mouse', 10116: 'Rat'}[taxon];
   return readableText(species ? parts.join(' · ') + ' · ' + species : parts.join(' · ') || target);
 }
 

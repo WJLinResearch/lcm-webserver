@@ -1,22 +1,21 @@
 {
-  "version": "1.1.1+sourcefix1",
-  "atlas_sha256": "154bdc27f1c61d8cd09eea54783c7554a26135225bd6aa8d84fb4c6601f1c568",
+  "version": "1.1.2+ins1efix1",
+  "atlas_sha256": "f34200cc343f4a750091172c531134b8f33278b77906eee0db901d8410309ed8",
   "atlas_profiles": 480,
   "formal_S1": 206,
   "strict_S1": 180,
   "technical_S1": 434,
   "configurations": 58,
-  "production_deployed": true,
   "previous_candidate": "1.1.0.dev1+response1",
-  "change_scope": "MTBLS16474 byte-identical artifact deduplication; frozen methods unchanged",
+  "change_scope": "One INS1E organism identity corrected10090to10116; no numerical/fingerprint/QC/method changes",
   "uploaded_query_signal_policy": "control_only_bootstrap_256_original_seed",
   "QC": {
     "passed": 218,
     "failed": 179,
     "unknown": 83
   },
-  "reference_membership_sha256": "f39f4aeeaee540fbdbd546fd1c236a3d92bf98c1223e4c91816d7612dda5dd6a",
-  "configuration_QC_sha256": "0380e8ca7c522e0d9bc4405e67b19c8927967ee76e18d1f83df81d5d80471307",
+  "reference_membership_sha256": "7e08adf23add2f36f4352946ba18e010adbd15737f6bd47af0d6f258410400aa",
+  "configuration_QC_sha256": "ae739486f1d594a076ed36c37fd2fa4e5d4fb337f84ac42b7e89cdfd7d00464b",
   "parsing_candidate_status": "Accepted; sourcefix1 correction",
   "pygoslin_version": "2.2.5",
   "scientific_acceptance_gates_sha256": "6528a8b74a0d80a1f17d2ffa6d760c34f0b1d8a9c75596ef0c8ca352d3f9b08e",
@@ -24,10 +23,13 @@
   "accepted_preparation_pipeline": "lcm-input-pipeline-1.1.0-accepted-002",
   "accepted_preparation_pipeline_digest": "6394f16c07c7be955bbb04862195eb6faa23771bf14c8c878183bbfa47f2091e",
   "local_scientific_runtime_acceptance_sha256": "36c078e6c73dc1dc73ccfeeb9a6e3c8c227a7d80426c353597a69052acd9c753",
-  "reference_layers_sha256": "8a56977b1a0c35df29f8b4789bc1756eb905bfd797d20e8f9b74e6c04ef6979d",
+  "reference_layers_sha256": "bf8fc3bf7068b5e9cfb78dd7a61040b7b1631d5364d6f23b7d82dbfafe53b382",
   "extension_status": "CORRECTED_SCIENTIFIC_RELEASE",
   "extension_method_digest": "2aca9c710c2ab354e5acce9c50efad6e16310505cc50334a6f7f443ff92a4f4b",
   "default_analysis": "S1|abundance",
   "exploratory_S1": 354,
-  "technical_S1_definition": "All profiles with technical Species Amount support; distinct from genetic Exploratory membership"
+  "technical_S1_definition": "All profiles with technical Species Amount support; distinct from genetic Exploratory membership",
+  "scientific_data_version": "1.1.2+ins1efix1",
+  "scientific_engine_version": "1.1.1+sourcefix1",
+  "previous_scientific_data_version": "1.1.1+sourcefix1"
 }

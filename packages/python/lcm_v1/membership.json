@@ -139,12 +139,12 @@
       "deletion 80%|CERS2|B11",
       "deletion 80%|FADS3|C02",
       "deletion 80%|GNPAT|A10",
-      "development_expansion|ADIPOR2_Diabetes2023|A_100\u00b5M PA",
-      "development_expansion|ADIPOR2_Diabetes2023|A_200\u00b5M PA",
+      "development_expansion|ADIPOR2_Diabetes2023|A_100µM PA",
+      "development_expansion|ADIPOR2_Diabetes2023|A_200µM PA",
       "development_expansion|ADIPOR2_Diabetes2023|A_BSA",
       "development_expansion|ADIPOR2_Diabetes2023|A_Full Medium",
-      "development_expansion|ADIPOR2_Diabetes2023|C_250\u00b5M PA",
-      "development_expansion|ADIPOR2_Diabetes2023|C_500\u00b5M PA",
+      "development_expansion|ADIPOR2_Diabetes2023|C_250µM PA",
+      "development_expansion|ADIPOR2_Diabetes2023|C_500µM PA",
       "development_expansion|ADIPOR2_Diabetes2023|C_BSA",
       "development_expansion|ADIPOR2_Diabetes2023|C_Full Medium",
       "development_expansion|ADIPOR2_Diabetes2023|F_eWAT",
@@ -6463,6 +6463,6 @@
       "v13_Ruiz|SREBF1"
     ]
   },
-  "catalog_sha256": "154bdc27f1c61d8cd09eea54783c7554a26135225bd6aa8d84fb4c6601f1c568",
-  "definition": "Configuration-specific fixed QC; sourcefix1"
+  "catalog_sha256": "f34200cc343f4a750091172c531134b8f33278b77906eee0db901d8410309ed8",
+  "definition": "Configuration-specific unchanged QC; INS1E organism-specific keys corrected"
 }

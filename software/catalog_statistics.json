@@ -1,5 +1,5 @@
 {
-  "catalog_sha256": "154bdc27f1c61d8cd09eea54783c7554a26135225bd6aa8d84fb4c6601f1c568",
+  "catalog_sha256": "f34200cc343f4a750091172c531134b8f33278b77906eee0db901d8410309ed8",
   "profiles": 480,
   "source_families": 112,
   "eligible_analysis_lipid_groups": 108,
@@ -49,5 +49,7 @@
     "profile_class_coverage": "Profiles containing each group; multiple groups perprofile,not a partition"
   },
   "measurement_contract": "LCM-source-contract-observed60-1-observed-sum-1",
-  "percentage_estimand": "Proportion of observed supported linear signal; missing values retained; not an imputed biological total"
+  "percentage_estimand": "Proportion of observed supported linear signal; missing values retained; not an imputed biological total",
+  "scientific_data_version": "1.1.2+ins1efix1",
+  "scientific_engine_version": "1.1.1+sourcefix1"
 }

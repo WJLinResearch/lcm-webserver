@@ -1,3 +1,7 @@
+## 1.1.7 — INS-1E organism correction
+
+Scientific data1.1.2+ins1efix1 changes exactly one source-supported organism/target key. Rat filtering and current metadata/derived-results manifests are synchronized. Lipid values,all58fingerprint effects,QC/mathematical functions and Python/R113distribution artifacts are unchanged. No benchmark cohort,QC threshold or integration weight is tuned. Existing private numerical data and reviewer materials remain controlled; the software archive does not contain the operational Atlas or detailed benchmark/case results.
+
 # 1.1.6 (2026-12-30)
 
 Unify both gene-ranking CSV controls through the existing completed-result exporter. Both retain the same job/input/settings/version metadata and are byte-identical. Staged browser downloads and 45-row frozen-output parity passed without rerunning the completed analysis. Scientific engine and byte-identical Python/R 1.1.3 packages are unchanged.
